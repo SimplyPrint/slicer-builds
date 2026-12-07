@@ -1,0 +1,2494 @@
+{
+  "schema_version": 1,
+  "locale": "fr",
+  "source_locale": "en",
+  "messages": {},
+  "settings": {
+    "accel_to_decel_enable": {
+      "label": "Activer accel_to_decel",
+      "tooltip": "La valeur max_accel_to_decel de Klipper va être ajustée automatiquement"
+    },
+    "accel_to_decel_factor": {
+      "label": "accel_to_decel",
+      "tooltip": "Le paramètre max_accel_to_decel de Klipper sera ajusté à ce pourcentage d'accélération"
+    },
+    "activate_air_filtration": {
+      "label": "Activate air filtration",
+      "tooltip": "Activez pour une meilleure filtration de l'air"
+    },
+    "additional_cooling_fan_speed": {
+      "label": "Vitesse du ventilateur",
+      "tooltip": "Vitesse du ventilateur de refroidissement des pièces auxiliaires. Le ventilateur auxiliaire fonctionnera à cette vitesse pendant l'impression, à l'exception des premières couches, qui ne sont définies par aucune couche de refroidissement"
+    },
+    "additional_cooling_fan_speed_unseal": {
+      "label": "Vitesse du ventilateur en mode déverrouillé",
+      "tooltip": "Vitesse du ventilateur de refroidissement de la pièce auxiliaire en mode déverrouillé. Le ventilateur auxiliaire fonctionnera à cette vitesse pendant l'impression, à l'exception des premières couches qui ne sont pas définies par des couches de refroidissement."
+    },
+    "additional_fan_full_speed_layer": {
+      "label": "Ventilateur à pleine vitesse pour la couche",
+      "tooltip": "La vitesse du ventilateur auxiliaire augmentera linéairement de la couche «Pour la première» à la vitesse maximale à la couche «Vitesse maximale du ventilateur à la couche». «Vitesse maximale du ventilateur à la couche» sera ignorée si elle est inférieure à «Pour la première», auquel cas le ventilateur fonctionnera à la vitesse maximale autorisée à la couche «Pour la première» + 1."
+    },
+    "alternate_extra_wall": {
+      "label": "Paroi supplémentaire alternée",
+      "tooltip": "Ajouter une paroi supplémentaire sur des couches alternées pour améliorer l’adhérence des couches et la résistance des pièces sans supporter le coût total d’une paroi supplémentaire permanente."
+    },
+    "apply_scarf_seam_on_circles": {
+      "label": "Jointure de l'écharpe sur les cercles de compensation",
+      "tooltip": "La jointure de l'écharpe sera appliquée sur les cercles pour une meilleure précision dimensionnelle."
+    },
+    "auxiliary_fan": {
+      "label": "Ventilateur auxiliaire",
+      "tooltip": "Activez cette option si la machine est équipée d'un ventilateur de refroidissement de pièce auxiliaire"
+    },
+    "avoid_crossing_wall_includes_support": {
+      "label": "Évitez de traverser le mur - Supports Inclus",
+      "tooltip": "Inclure les supports lors de l'évitement de traverser les parois."
+    },
+    "bed_custom_model": {
+      "label": "Modèle de plateau personnalisé"
+    },
+    "bed_custom_texture": {
+      "label": "Texture personnalisée du lit"
+    },
+    "bed_exclude_area": {
+      "label": "Zone d’exclusion du plateau",
+      "tooltip": "Zone non imprimable dans le plan XY. Par exemple, les imprimantes de la série X1 utilisent le coin avant gauche pour couper le filament lors du changement de filament. La zone est exprimée sous forme de polygone par des points au format suivant : \"XxY, XxY,... \""
+    },
+    "bed_temperature_formula": {
+      "label": "Type de température du plateau",
+      "tooltip": "Cette option détermine la façon dont la température du lit est réglée pendant le tranchage : sur la base de la température du premier filament ou de la température la plus élevée des filaments imprimés.",
+      "enum_labels": [
+        "Par le 1er filament",
+        "Par Température Maximale"
+      ]
+    },
+    "before_layer_change_gcode": {
+      "label": "G-Code avant changement de couche",
+      "tooltip": "Ce G-code est inséré à chaque changement de couche avant de lever Z"
+    },
+    "best_object_pos": {
+      "label": "Meilleure position de l'objet",
+      "tooltip": "Meilleure Agencement automatique dans la plage [0,1] par rapport à la forme du lit."
+    },
+    "bottom_color_penetration_layers": {
+      "label": "Couches de pénétration de la peinture inférieure",
+      "tooltip": "Il s'agit du nombre de couches de pénétration de la peinture inférieure."
+    },
+    "bottom_shell_layers": {
+      "label": "Couches inférieures",
+      "full_label": "Couches inférieures",
+      "tooltip": "Il s'agit du nombre de couches solides de coque inférieure, y compris la couche de surface inférieure. Lorsque l'épaisseur calculée par cette valeur est plus fine que l'épaisseur de la coque inférieure, les couches de la coque inférieure seront augmentées"
+    },
+    "bottom_shell_thickness": {
+      "label": "Épaisseur coque inf.",
+      "full_label": "Épaisseur coque inf.",
+      "tooltip": "Le nombre de couches solides inférieures est augmenté lors du tranchage si l'épaisseur calculée par les couches inférieures de la coque est inférieure à cette valeur. Cela permet d'éviter d'avoir une coque trop fine lorsque la hauteur de couche est faible. 0 signifie que ce paramètre est désactivé et que l'épaisseur de la coque inférieure est déterminée par les couches de coque inférieure."
+    },
+    "bottom_surface_density": {
+      "label": "Densité de la surface inférieure",
+      "tooltip": "Densité du remplissage de la surface inférieure, 100%% signifie une couche supérieure entièrement solide. Des valeurs plus basses créent une surface inférieure texturée. Destiné à des fins esthétiques ou fonctionnelles, pas pour corriger des problèmes tels que la surextrusion. AVERTISSEMENT : Réduire cette valeur peut nuire à l'adhérence au plateau."
+    },
+    "bottom_surface_pattern": {
+      "label": "Motif couche inférieure",
+      "tooltip": "Motif de ligne du remplissage de la surface inférieure, pas du remplissage du pont",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne",
+        "Monotone",
+        "Ligne monotone",
+        "Rectiligne Aligné",
+        "Courbe de Hilbert",
+        "Spirale d'Archimède",
+        "Spirale Octagramme"
+      ]
+    },
+    "box_temperature": {
+      "label": "Température du boîtier",
+      "full_label": "Température du boîtier",
+      "tooltip": "Réglez la température de l'enceinte pendant l'impression. Mettez à 0 (désactivé)."
+    },
+    "box_temperature_range_high": {
+      "label": "Maximum"
+    },
+    "box_temperature_range_low": {
+      "label": "Minimum"
+    },
+    "bridge_angle": {
+      "label": "Direction du pont",
+      "tooltip": "Remplacement de l’angle des ponts. S’il est laissé à zéro, l’angle des ponts sera calculé automatiquement. Dans le cas contraire l’angle fourni sera utilisé pour les ponts externes. Utilisez 180° pour un angle nul."
+    },
+    "bridge_flow": {
+      "label": "Débit des ponts",
+      "tooltip": "Diminuez légèrement cette valeur (p. ex. 0,9) pour réduire la quantité de matériaux pour le pont afin de réduire l'affaissement."
+    },
+    "bridge_no_support": {
+      "label": "Ne pas supporter les ponts",
+      "tooltip": "Ne pas soutenir toute la surface du pont afin d'utiliser moins de support. Les ponts plus courts peuvent généralement être imprimés directement sans support."
+    },
+    "bridge_speed": {
+      "label": "Pont",
+      "tooltip": "Vitesse du pont et du mur complètement en surplomb"
+    },
+    "brim_object_gap": {
+      "label": "Écart bord-objet",
+      "tooltip": "Cela crée un espace entre la ligne la plus intérieure du bord et l'objet et peut rendre le bord plus facile à enlever."
+    },
+    "brim_type": {
+      "label": "Type de bordure",
+      "tooltip": "Cela contrôle la génération de bordure extérieur et/ou intérieur des modèles. Auto signifie que la largeur de bordure est analysée et calculée automatiquement.",
+      "enum_labels": [
+        "Auto",
+        "Peint",
+        "Bordure extérieure uniquement",
+        "Bordure intérieure uniquement",
+        "Bordure extérieure et intérieure",
+        "Sans bord"
+      ]
+    },
+    "brim_width": {
+      "label": "Largeur de la bordure",
+      "tooltip": "Distance entre le modèle et la ligne de bord la plus extérieure"
+    },
+    "chamber_temperatures": {
+      "label": "Température de la chambre",
+      "full_label": "Température de la chambre",
+      "tooltip": "Higher chamber temperature can help suppress or reduce warping and potentially lead to higher interlayer bonding strength for high temperature materials like ABS, ASA, PC, PA and so on. At the same time, the air filtration of ABS and ASA will get worse.While for PLA, PETG, TPU, PVA and other low temperature materials, the actual chamber temperature should not be high to avoid clogs, so 0 (turned off) is highly recommended."
+    },
+    "change_filament_gcode": {
+      "label": "Changer le G-code du filament",
+      "tooltip": "Ce G-code est inséré lors du changement de filament en plus de la commande T pour déclencher le changement d'outil."
+    },
+    "circle_compensation_manual_offset": {
+      "label": "Décalage personnalisé par l'utilisateur",
+      "tooltip": "If you want to have tighter or looser assembly, you can set this value. When it is positive, it indicates a tighter fit, otherwise, it indicates a looser fit."
+    },
+    "circle_compensation_speed": {
+      "label": "Vitesse de Compensation du Cercle",
+      "tooltip": "vitesse_compensation_cercle"
+    },
+    "close_additional_fan_first_x_layers": {
+      "label": "Pour la première fois",
+      "tooltip": "Configurer un ventilateur de refroidissement auxiliaire spécial pour les premières couches définies."
+    },
+    "close_fan_the_first_x_layers": {
+      "label": "Pour la première fois",
+      "tooltip": "Définir un refroidissement particulier pour les premières couches. Le ventilateur de refroidissement de pièces est généralement éteint pour la première couche afin d'améliorer l'adhésion au plateau et suit ensuite la fonction de refroidissement automatique"
+    },
+    "compatible_printers": {
+      "label": "Dispositif compatible"
+    },
+    "compatible_printers_condition": {
+      "label": "État de la machine compatible"
+    },
+    "compatible_prints": {
+      "label": "Profils de traitement compatibles"
+    },
+    "compatible_prints_condition": {
+      "label": "Condition de profils de traitement compatibles"
+    },
+    "complete_print_exhaust_fan_speed": {
+      "label": "Vitesse du ventilateur",
+      "tooltip": "Vitesse du ventilateur d'extraction une fois l'impression terminée"
+    },
+    "cool_plate_temp": {
+      "label": "Autres couches",
+      "full_label": "Température du plateau",
+      "tooltip": "Il s'agit de la température du plateau pour toutes les couches à l'exception de la première. Une valeur à 0 signifie que ce filament ne peut pas être imprimé sur le plateau froid (\"Cool plate\")."
+    },
+    "cool_plate_temp_initial_layer": {
+      "label": "1ère couche",
+      "full_label": "Température plateau première couche",
+      "tooltip": "Il s'agit de la température du plateau pour la première couche. Une valeur à 0 signifie que ce filament ne peut pas être imprimé sur le plateau froid (\"Cool plate\")."
+    },
+    "cooling_filter_enabled": {
+      "label": "Utiliser le filtre de refroidissement",
+      "tooltip": "Activez cette option si l'imprimante prend en charge le filtre de refroidissement"
+    },
+    "cooling_perimeter_transition_distance": {
+      "label": "Distance de transition du périmètre",
+      "tooltip": "Distance, en millimètres, avant la fin des périmètres ralentis à partir de laquelle la vitesse d’impression d’origine est progressivement rétablie. Cela permet de réduire les problèmes de qualité lors de la transition entre les zones ralenties et l’impression rapide des périmètres externes.\n\nS’applique uniquement lorsque la logique de refroidissement « Surface cohérente » est sélectionnée.\nValeur recommandée : 5 à 10 mm. Régler sur 0 pour désactiver."
+    },
+    "cooling_slowdown_logic": {
+      "label": "Logique de ralentissement du refroidissement",
+      "tooltip": "Détermine la manière dont l’imprimante ralentit lorsque le temps de couche minimal n’est pas atteint.\n\n« Refroidissement uniforme » ralentit toutes les parties de l’impression de manière égale (comportement par défaut actuel).\n\n« Surface cohérente » privilégie le ralentissement du remplissage et des périmètres internes en priorité, tout en préservant la vitesse des périmètres externes afin d’obtenir une meilleure finition de surface sur les filaments brillants. Cela permet de réduire les VFA (artéfacts fins verticaux) et de maintenir une brillance de surface homogène.",
+      "enum_labels": [
+        "Refroidissement uniforme",
+        "Surface uniforme"
+      ]
+    },
+    "counter_coef_1": {
+      "label": "Compteur Coef 1"
+    },
+    "counter_limit_max": {
+      "label": "Limite du contour max"
+    },
+    "counter_limit_min": {
+      "label": "Limite du contour min"
+    },
+    "curr_bed_type": {
+      "label": "Type de plaque",
+      "tooltip": "Types de plaques supportés par l'imprimante",
+      "enum_labels": [
+        "Cool Plate / PLA Plate",
+        "Engineering Plate",
+        "Smooth PEI Plate / High Temp Plate",
+        "Textured PEI Plate",
+        "QIDI Cool Plate SuperTack"
+      ]
+    },
+    "default_acceleration": {
+      "label": "Impression normale",
+      "tooltip": "Accélération par défaut de l'impression et des déplacements, à l'exception de la première couche"
+    },
+    "default_filament_colour": {
+      "label": "Couleur par défaut",
+      "tooltip": "Couleur du filament par défaut"
+    },
+    "default_filament_profile": {
+      "label": "Profil de filament par défaut",
+      "tooltip": "Profil de filament par défaut lors du passage à ce profil de machine"
+    },
+    "default_jerk": {
+      "label": "Défaut",
+      "tooltip": "Jerk par défaut"
+    },
+    "default_nozzle_volume_type": {
+      "label": "Type de volume de buse par défaut",
+      "enum_labels": [
+        "Standard",
+        "Débit Élevé",
+        "Hybride",
+        "TPU High Flow"
+      ]
+    },
+    "default_print_profile": {
+      "label": "Profil de traitement par défaut",
+      "tooltip": "Profil de traitement par défaut lors du passage à ce profil de machine"
+    },
+    "deretraction_speed": {
+      "label": "Vitesse de réinsertion",
+      "full_label": "Vitesse de réinsertion",
+      "tooltip": "Vitesse de rechargement du filament dans l'extrudeur: 0 signifie la même vitesse que la rétraction"
+    },
+    "detect_floating_vertical_shell": {
+      "label": "Détecter les murs verticaux flottants",
+      "tooltip": "Détecter les trajectoires de surplomb dans les murs verticaux et les ralentir à la vitesse d’impression des ponts."
+    },
+    "detect_narrow_internal_solid_infill": {
+      "label": "Détecter un remplissage solide interne étroit",
+      "tooltip": "Cette option détectera automatiquement la zone de remplissage solide interne étroite. S'il est activé, un motif concentrique sera utilisé pour la zone afin d'accélérer l'impression. Dans le cas contraire, le motif rectiligne est utilisé par défaut."
+    },
+    "detect_overhang_wall": {
+      "label": "Détecter un mur en surplomb",
+      "tooltip": "Cela détecte le pourcentage de surplomb par rapport à la largeur de ligne et utilise une vitesse d'impression différente. Pour un surplomb de 100 %, la vitesse du pont est utilisée."
+    },
+    "detect_thin_wall": {
+      "label": "Détecter les parois fines",
+      "tooltip": "Détecter et imprimer une mur qui ne peut contenir deux parois afin de l'imprimer avec une seule ligne. La qualité d'impression peut-être faible à cet endroit car la paroi pourrait ne pas être fusionnée avec ses voisines"
+    },
+    "diameter_limit": {
+      "label": "Limite de diamètre"
+    },
+    "draft_shield": {
+      "enum_labels": [
+        "Désactivé",
+        "Limited",
+        "Activé"
+      ]
+    },
+    "during_print_exhaust_fan_speed": {
+      "label": "Vitesse du ventilateur",
+      "tooltip": "Vitesse du ventilateur d'extraction pendant l'impression. Cette vitesse remplacera la vitesse du G-code personnalisé du filament"
+    },
+    "elefant_foot_compensation": {
+      "label": "Compensation de l'effet patte d'éléphant",
+      "tooltip": "Contracte la première couche pour compenser l'effet de pied d'éléphant"
+    },
+    "embedding_wall_into_infill": {
+      "label": "Incrustation de la paroi dans le remplissage",
+      "tooltip": "L'intégration de la paroi dans les parties où les boucles de paroi sont absentes garantit que la paroi se connecte parfaitement au remplissage."
+    },
+    "enable_arc_fitting": {
+      "label": "Raccord en arc",
+      "tooltip": "Activez cette option pour obtenir un fichier de G-code contenant des mouvements G2 et G3. La tolérance de montage est la même que la résolution"
+    },
+    "enable_circle_compensation": {
+      "label": "Compensation automatique du contour du cercle et du trou",
+      "tooltip": "Fonction expérimentale pour compenser les trous et le contour des cercles. Cette fonction est utilisée pour améliorer la précision des trous et des contours du cercle dans un diamètre inférieur à 50 mm. Prend uniquement en charge le PLA Basic, le PLA CF, le PET CF, le PETG CF et le PETG HF."
+    },
+    "enable_height_slowdown": {
+      "label": "Ralentir en fonction de la hauteur",
+      "tooltip": "Enable this option to set the upper bound of printing speed and acceleration. This upper bound is a function of printing height (z), e.g. the upper bound of printing speed at z is: \"starting speed\" when z is less than \"starting height\"; \"ending speed\" when z is larger than \"ending height\"; a linear interpolation between (\"starting height\", \"starting speed\")  and (\"ending height\", \"ending speed\" ) by z otherwisely."
+    },
+    "enable_mixed_color_sublayer": {
+      "label": "Sous-couche couleur mélangée",
+      "tooltip": "Activer la division des sous-couches en couleurs mélangées. Lorsqu'elle est activée, les couches contenant des filaments de couleurs mélangées seront divisées en sous-couches pour obtenir des effets de mélange de couleurs."
+    },
+    "enable_order_independent_overlap_carving": {
+      "label": "Découpe par chevauchement indépendante de l'ordre",
+      "tooltip": "Lorsque cette option est activée, les parties de modèle qui se chevauchent sont découpées en fonction de la taille de la boîte englobante afin que les petites pièces intégrées ne soient pas supprimées par les pièces plus grandes en raison de l'ordre du volume."
+    },
+    "enable_overhang_bridge_fan": {
+      "label": "Forcer la ventilation pour les surplombs et ponts",
+      "tooltip": "Activez cette option pour optimiser la vitesse du ventilateur de refroidissement des pièces pour le surplomb et le pont afin d'obtenir un meilleur refroidissement"
+    },
+    "enable_overhang_speed": {
+      "label": "Ralentir pour le surplomb",
+      "tooltip": "Activez cette option pour ralentir l'impression pour différents degrés de surplomb."
+    },
+    "enable_pressure_advance": {
+      "label": "Activer l'avance à la pression"
+    },
+    "enable_prime_tower": {
+      "label": "Activer",
+      "tooltip": "La tour d'essuyage peut être utilisée pour nettoyer les résidus sur la buse et stabiliser la pression de la chambre à l'intérieur de la buse afin d'éviter les défauts d'apparence lors de l'impression d'objets."
+    },
+    "enable_support": {
+      "label": "Activer les supports",
+      "tooltip": "Activer la génération de supports."
+    },
+    "enable_support_ironing": {
+      "label": "Activer lissage de l'interface de support",
+      "tooltip": "Le lissage consiste à utiliser un faible débit pour réimprimer à la même hauteur sur la surface afin de la rendre plus lisse. Ce paramètre détermine si l'interface de support ou l'interface du radeau sera lissée. Le lissage des supports ne fonctionne que sur les interfaces solides, c'est-à-dire lorsque `support_interface_spacing` est égal à zéro et que `support_interface_pattern` n'est pas une grille"
+    },
+    "enable_tower_interface_features": {
+      "label": "Activer les fonctionnalités de l'interface de tour",
+      "tooltip": "Lorsque cette option est activée, utilisez des paramètres dédiés de température, de pré-extrusion et de purge pour les couches d'interface de la tour d'amorçage (là où les différents matériaux se rencontrent), afin d'améliorer la qualité des changements d'outils multi-matériaux."
+    },
+    "enable_wrapping_detection": {
+      "label": "Activer la détection d'encrassement",
+      "tooltip": "Activer la détection d'encrassement"
+    },
+    "eng_plate_temp": {
+      "label": "Autres couches",
+      "full_label": "Température du plateau",
+      "tooltip": "Il s'agit de la température du plateau pour toutes les couches à l'exception de la première. Une valeur à 0 signifie que ce filament ne peut pas être imprimé sur la Engineering Plate."
+    },
+    "eng_plate_temp_initial_layer": {
+      "label": "1ère couche",
+      "full_label": "Température plateau première couche",
+      "tooltip": "Il s'agit de la température du plateau pour la première couche. Une valeur à 0 signifie que ce filament ne peut pas être imprimé sur la Engineering Plate."
+    },
+    "ensure_vertical_shell_thickness": {
+      "label": "Assurer l'épaisseur verticale de la coque",
+      "tooltip": "Ajoutez du remplissage solide à proximité des surfaces inclinées pour garantir l'épaisseur verticale de la coque (couches solides supérieure+inférieure).",
+      "enum_labels": [
+        "Désactivé",
+        "Partiel",
+        "Activé"
+      ]
+    },
+    "exclude_object": {
+      "label": "Exclure objets",
+      "tooltip": "Activez cette option pour ajouter une commande EXCLUDE OBJECT dans le G-code pour les imprimantes exécutant le firmware Klipper."
+    },
+    "expert_mode": {
+      "label": "Mode Expert",
+      "tooltip": "Lorsqu'il est activé, utilisez l'ancienne interface web Fluidd pour les appareils locaux compatibles MQTT. Lorsqu'il est désactivé, utilisez l'interface de statut intégrée."
+    },
+    "extruder": {
+      "label": "Extrudeur"
+    },
+    "extruder_clearance_dist_to_rod": {
+      "label": "Distance par rapport à l’axe",
+      "tooltip": "Distance horizontale entre l'extrémité de la buse et le bord le plus éloigné de la tige. Utilisée pour éviter les collisions lors de l'impression par objet."
+    },
+    "extruder_clearance_height_to_lid": {
+      "label": "Hauteur au couvercle",
+      "tooltip": "Distance entre la pointe de la buse et le capot. Utilisé pour éviter les collisions lors de l'impression \"par objets\"."
+    },
+    "extruder_clearance_height_to_rod": {
+      "label": "Hauteur à la tige",
+      "tooltip": "Distance entre la pointe de la buse et la tige de carbone inférieure. Utilisé pour éviter les collisions lors de l'impression \"par objets\"."
+    },
+    "extruder_clearance_max_radius": {
+      "label": "Rayon maximum",
+      "tooltip": "Rayon de dégagement maximal autour de l'extrudeuse. Utilisé pour éviter les collisions lors de l'impression \"par objets\"."
+    },
+    "extruder_colour": {
+      "label": "Couleur de l'extrudeur",
+      "tooltip": "Utilisé uniquement comme aide visuelle sur l'interface utilisateur"
+    },
+    "extruder_nozzle_volume_type": {
+      "enum_labels": [
+        "Standard",
+        "Débit Élevé",
+        "TPU High Flow"
+      ]
+    },
+    "extruder_offset": {
+      "label": "Décalage de l'extrudeur"
+    },
+    "extruder_printable_area": {
+      "label": "Zone imprimable de l'extrudeuse"
+    },
+    "extruder_printable_height": {
+      "label": "Hauteur imprimable de l'extrudeuse",
+      "tooltip": "Hauteur maximale d'impression de l'extrudeuse, limitée par le mécanisme de l'imprimante"
+    },
+    "extruder_type": {
+      "label": "Type",
+      "enum_labels": [
+        "Direct Drive",
+        "Bowden"
+      ]
+    },
+    "fan_cooling_layer_time": {
+      "label": "Temps de couche",
+      "tooltip": "Le ventilateur de refroidissement partiel sera activé pour les couches dont le temps estimé est inférieur à cette valeur. La vitesse du ventilateur est interpolée entre les vitesses minimale et maximale du ventilateur en fonction du temps d'impression de la couche"
+    },
+    "fan_direction": {
+      "label": "Sens du ventilateur",
+      "tooltip": "Direction du ventilateur de refroidissement de l'imprimante",
+      "enum_labels": [
+        "Non défini",
+        "Gauche",
+        "Droite",
+        "Les deux"
+      ]
+    },
+    "fan_max_speed": {
+      "label": "Vitesse du ventilateur",
+      "tooltip": "La vitesse du ventilateur de refroidissement partiel peut être augmentée lorsque le refroidissement automatique est activé. Il s'agit de la limitation de vitesse maximale du ventilateur de refroidissement partiel"
+    },
+    "fan_min_speed": {
+      "label": "Vitesse du ventilateur",
+      "tooltip": "Vitesse min. ventilateur de pièce"
+    },
+    "filament_adaptive_volumetric_speed": {
+      "label": "Vitesse volumétrique adaptative",
+      "tooltip": "Lorsque cette option est activée, le débit d'extrusion est limité par la plus petite valeur entre la valeur ajustée (calculée à partir de la largeur de ligne et de la hauteur de couche) et le débit maximal défini par l'utilisateur. Lorsqu'elle est désactivée, seul le débit maximal défini par l'utilisateur est appliqué."
+    },
+    "filament_adhesiveness_category": {
+      "label": "Catégorie d’Adhésivité",
+      "tooltip": "Catégorie de filament"
+    },
+    "filament_bridge_speed": {
+      "label": "Pont",
+      "tooltip": "Vitesse du pont et du mur complètement en surplomb"
+    },
+    "filament_change_length": {
+      "label": "Changement d'extrudeur",
+      "tooltip": "Lors du changement d'extrudeuse, il est recommandé d'extruder une certaine longueur de filament à partir de l'extrudeuse d'origine. Cela permet de minimiser le suintement de la buse."
+    },
+    "filament_change_length_nc": {
+      "label": "Changement de Hotend",
+      "tooltip": "Lors du remplacement du hotend, il est recommandé d'extruder une certaine longueur de filament à partir de la buse d'origine. Cela permet de minimiser la bavure de la buse."
+    },
+    "filament_colour": {
+      "label": "Couleur",
+      "tooltip": "Utilisé uniquement comme aide visuelle sur l'interface utilisateur"
+    },
+    "filament_cooling_before_tower": {
+      "label": "Refroidissement de la tour de purge",
+      "tooltip": "Baisse de température avant l’entrée sur la tour de filament"
+    },
+    "filament_cost": {
+      "label": "Prix",
+      "tooltip": "Prix du filament. À des fins statistiques uniquement"
+    },
+    "filament_density": {
+      "label": "Densité",
+      "tooltip": "Densité Filament. À des fins statistiques uniquement"
+    },
+    "filament_deretraction_speed": {
+      "label": "Vitesse de réinsertion",
+      "full_label": "Vitesse de réinsertion",
+      "tooltip": "Vitesse de rechargement du filament dans l'extrudeur: 0 signifie la même vitesse que la rétraction"
+    },
+    "filament_diameter": {
+      "label": "Diamètre",
+      "tooltip": "Le diamètre du filament est utilisé pour calculer l'extrusion dans le G-code, c'est une donnée importante qui doit être précise."
+    },
+    "filament_enable_overhang_speed": {
+      "label": "Ralentir pour le surplomb",
+      "tooltip": "Activez cette option pour ralentir l'impression pour différents degrés de surplomb."
+    },
+    "filament_end_gcode": {
+      "label": "G-code de fin",
+      "tooltip": "G-code de fin lorsque l'impression de ce filament est terminée"
+    },
+    "filament_extruder_compatibility": {
+      "label": "Compatibilité filament-extrudeur",
+      "tooltip": "Un entier de 32 bits codant le niveau de compatibilité d'un filament sur tous les extrudeurs (jusqu'à 10). Chaque groupe de 3 bits représente un extrudeur (bits [3*i, 3*i+2] pour l'extrudeur i). 0 : imprimable, 1 : erreur, 2 : avertissement critique, 3 : avertissement, 4-7 : réservé"
+    },
+    "filament_flow_ratio": {
+      "label": "Rapport de débit",
+      "tooltip": "Le matériau peut présenter un changement volumétrique après le passage de l'état fondu à l'état cristallin. Ce paramètre modifie proportionnellement tous les flux d'extrusion de ce filament en code G. La valeur recommandée se situe entre 0,95 et 1,05. Il est possible d'ajuster cette valeur pour obtenir une belle surface plate s'il y a un léger débordement ou un sous-débordement."
+    },
+    "filament_flush_temp": {
+      "label": "Température de rinçage",
+      "tooltip": "température lors du rinçage du filament. Si elle est définie sur 0, la température maximale du filament sera sélectionnée."
+    },
+    "filament_flush_temp_fast": {
+      "label": "Température de rinçage",
+      "tooltip": "Température de rinçage utilisée en mode de purge rapide."
+    },
+    "filament_flush_volumetric_speed": {
+      "label": "Vitesse volumétrique de rinçage",
+      "tooltip": "Vitesse volumétrique lors du rinçage du filament. 0 indique la vitesse volumétrique maximale"
+    },
+    "filament_is_mixed": {
+      "label": "Filament mélangé",
+      "tooltip": "Indique si cet emplacement de filament est un filament mélangé composé de plusieurs filaments physiques"
+    },
+    "filament_is_support": {
+      "label": "Supports",
+      "tooltip": "Le matériau de support est généralement utilisé pour imprimer le support et les interfaces de support."
+    },
+    "filament_long_retractions_when_cut": {
+      "label": "Rétraction longue lors de la coupe (expérimental)",
+      "tooltip": "Fonctionnalité expérimentale : Rétracter et couper plus prêt de sa pointe lors des changements de filament afin de minimiser la purge. Bien que ce procédé permette de réduire sensiblement le rinçage, il augmente le risque de bouchage des buses ou d'autres complications liées à l'impression."
+    },
+    "filament_map": {
+      "label": "Association filament à l’extrudeur",
+      "tooltip": "Association filament à l’extrudeur"
+    },
+    "filament_map_mode": {
+      "label": "mode d’association du filament",
+      "enum_labels": [
+        "Auto Pour Rinçage",
+        "Auto Pour Association",
+        "Manuel",
+        "Défaut",
+        "Manuel de Bu﻿se"
+      ]
+    },
+    "filament_max_volumetric_speed": {
+      "label": "Vitesse volumétrique maximale",
+      "tooltip": "Ce paramètre correspond au volume de filament qui peut être fondu et extrudé par seconde. La vitesse d'impression sera limitée par la vitesse volumétrique maximale en cas de réglage de vitesse déraisonnablement trop élevé. Cette valeur ne peut pas être nulle."
+    },
+    "filament_metal_stickiness": {
+      "label": "Adhésion au métal",
+      "tooltip": "Indique la force avec laquelle le filament a tendance à adhérer à la buse métallique et à laisser des résidus. \"Aucun\" signifie non testé ou filament personnalisé, se comporte de la même manière que Faible. Faible : par exemple, PLA - la rétraction peut être omise en toute sécurité dans les zones de remplissage. Moyen : adhérence modérée - à utiliser avec prudence. Élevé : par exemple, PETG - la rétraction ne doit pas être omise pour éviter les artefacts de coulure sur les parois extérieures.",
+      "enum_labels": [
+        "Aucun",
+        "Faible",
+        "Moyen",
+        "Élevé"
+      ]
+    },
+    "filament_minimal_purge_on_wipe_tower": {
+      "label": "Purge minimale sur la tour d'essuyage"
+    },
+    "filament_mixed_components": {
+      "label": "Composants de filament mélangé",
+      "tooltip": "Indices des filaments composants séparés par des virgules, à partir de 1, par exemple \"1,3\""
+    },
+    "filament_mixed_gradient": {
+      "label": "Gradient de filament mélangé",
+      "tooltip": "Activez le mode de gradient selon l'axe Z pour les sous-couches de filaments mélangés. Lorsqu'il est activé, les proportions des sous-couches varient linéairement d'une couche à l'autre."
+    },
+    "filament_mixed_gradient_curve": {
+      "label": "Courbe de dégradé du filament mixte",
+      "tooltip": "Mappage facultatif par courbe personnalisée de type Photoshop, associant la progression de l’axe Z jusqu’au rapport du premier composant. Encodée sous forme de points de contrôle séparés par une barre verticale, soit « x,y » (hérité), soit « x,y,m_in,m_out » lorsqu’une dérivée personnalisée est nécessaire (un champ vide ou « nan » signifie l’utilisation de la valeur par défaut de PCHIP). x est compris entre [0,1]; y est limité à la plage de rapports configurée, par exemple « 0,0.15|0.5,0.50|1,0.85 ». Si ce champ est vide, la plage de dégradé linéaire est utilisée."
+    },
+    "filament_mixed_gradient_per_part": {
+      "label": "Dégradé de mélange de filaments par pièce",
+      "tooltip": "Lorsque le mode Dégradé est activé, appliquez le dégradé à chaque partie d’un assemblage indépendamment plutôt que de traiter l’ensemble de l’assemblage comme une seule plage Z."
+    },
+    "filament_mixed_gradient_range": {
+      "label": "Plage de gradient de filament mélangé",
+      "tooltip": "Ratios de début et de fin pour le premier composant en mode dégradé. Paire séparée par des virgules, par exemple \"0.10,0.90\" signifie 10% à 90%."
+    },
+    "filament_mixed_sublayer_ratios": {
+      "label": "Ratios de sous-couche de filament mélangé",
+      "tooltip": "Valeurs de ratio séparées par des virgules et dont la somme est égale à 1.0, par ex. \"0.7,0.3\""
+    },
+    "filament_notes": {
+      "label": "Notes sur le Filament",
+      "tooltip": "Vous pouvez mettre vos notes concernant le filament ici."
+    },
+    "filament_overhang_totally_speed": {
+      "label": "100%",
+      "full_label": "100%",
+      "tooltip": "Vitesse d'un surplomb à 100%% avec aucun recouvrement avec la couche inférieure."
+    },
+    "filament_pre_cooling_temperature": {
+      "label": "Changement d'extrudeur",
+      "tooltip": "Pour éviter tout suintement, la température de la buse sera réduite pendant l'éperonnage. Par conséquent, le temps d'éperonnage doit être supérieur au temps de refroidissement. 0 signifie désactivé."
+    },
+    "filament_pre_cooling_temperature_nc": {
+      "label": "Changement de Hotend",
+      "tooltip": "Pour éviter les coulures, la température de la buse sera refroidie pendant l'éperonnage. Remarque : seule une commande de refroidissement et l'activation du ventilateur sont déclenchées, l'obtention de la température cible n'est pas garantie. 0 signifie désactivé."
+    },
+    "filament_preheat_temperature_delta": {
+      "label": "Écart de température de préchauffage",
+      "tooltip": "Écart de température appliqué lors du préchauffage avant un changement d'outil."
+    },
+    "filament_prime_volume": {
+      "label": "Changement de filament",
+      "tooltip": "Le volume de matériau nécessaire pour amorcer l'extrudeur sur la tour, excluant un changement de hotend."
+    },
+    "filament_prime_volume_nc": {
+      "label": "Changement de Hotend",
+      "tooltip": "Le volume de matériau nécessaire pour amorcer l'extrudeur lors d'un changement de hotend sur la tourelle."
+    },
+    "filament_printable": {
+      "label": "Filament imprimable",
+      "tooltip": "Le filament est imprimable dans l'extrudeuse"
+    },
+    "filament_ramming_travel_time": {
+      "label": "Changement d'extrudeur",
+      "tooltip": "Pour éviter le suintement, la buse effectue un mouvement inverse pendant un certain temps après la fin de l'éperonnage. Le réglage définit le temps de déplacement."
+    },
+    "filament_ramming_travel_time_nc": {
+      "label": "Changement de Hotend",
+      "tooltip": "Pour éviter le suintement, la buse effectue un mouvement inverse pendant un certain temps après la fin de l'éperonnage. Le réglage définit le temps de déplacement."
+    },
+    "filament_ramming_volumetric_speed": {
+      "label": "Changement d'extrudeur",
+      "tooltip": "La vitesse volumétrique maximale pour l'éperonnage avant le changement d'extrudeuse, où -1 signifie utiliser la vitesse volumétrique maximale."
+    },
+    "filament_ramming_volumetric_speed_nc": {
+      "label": "Changement de Hotend",
+      "tooltip": "La vitesse volumétrique maximale pour l'éperonnage avant un changement de Hotend, où -1 signifie utiliser la vitesse volumétrique maximale."
+    },
+    "filament_retract_before_wipe": {
+      "label": "Quantité de rétraction avant essuyage",
+      "tooltip": "La longueur de la rétraction rapide avant l'essuyage, relatif à la longueur de rétraction"
+    },
+    "filament_retract_length_nc": {
+      "label": "longueur lors du changement de hotend",
+      "tooltip": "Lorsque cette valeur de rétraction est modifiée, elle sera utilisée comme la quantité de filament rétractée à l'intérieur du hotend avant de changer de hotend."
+    },
+    "filament_retract_lift_above": {
+      "label": "Z-hop à partir de",
+      "tooltip": "Le Z-hop ne sera effectif que si la valeur actuelle de Z est supérieur à cette valeur et inférieur au paramètre définissant la hauteur maximale du Z-hop"
+    },
+    "filament_retract_lift_below": {
+      "label": "Z-hop jusqu'à",
+      "tooltip": "Si cette valeur est positive, le Z-hop ne sera effectif que lorsque Z se situera dans le rang de hauteur défini (à partir de X mm et jusqu'à X mm)"
+    },
+    "filament_retract_restart_extra": {
+      "label": "Surplus de réinsertion",
+      "tooltip": "Lorsque la rétraction est compensée après le déplacement de déplacement, l'extrudeuse poussera cette quantité supplémentaire de filament. Ce réglage est rarement nécessaire."
+    },
+    "filament_retract_when_changing_layer": {
+      "label": "Rétracter lors d’un changement de couche",
+      "tooltip": "Forcer une rétraction lors d'un changement de couche"
+    },
+    "filament_retraction_distances_when_cut": {
+      "label": "Distance de rétraction pour la coupe",
+      "tooltip": "Fonctionnalité expérimentale. Longueur de rétraction avant la coupe lors du changement de filament"
+    },
+    "filament_retraction_length": {
+      "label": "Longueur",
+      "full_label": "Longueur de Rétraction",
+      "tooltip": "Une quantité de matériau est remontée dans l'extrudeur pour éviter le suintement lors d'un long déplacement. Régler à 0 pour désactiver la rétraction"
+    },
+    "filament_retraction_minimum_travel": {
+      "label": "Seuil de distance parcourue",
+      "tooltip": "Ne rétracter que lorsque la distance parcourue est supérieure à ce seuil"
+    },
+    "filament_retraction_speed": {
+      "label": "Vitesse de rétraction",
+      "full_label": "Vitesse de rétraction",
+      "tooltip": "Vitesse des rétractions"
+    },
+    "filament_scarf_gap": {
+      "label": "Fente de l'écharpe",
+      "tooltip": "Afin de réduire la visibilité de la jointure en boucle fermée, les parois intérieure et extérieure sont raccourcies d'une certaine quantité."
+    },
+    "filament_scarf_height": {
+      "label": "Hauteur de départ",
+      "tooltip": "Cette quantité peut être spécifiée en millimètres ou en pourcentage de la hauteur de la couche actuelle."
+    },
+    "filament_scarf_length": {
+      "label": "Longueur d'écharpe",
+      "tooltip": "Longueur de l'écharpe La mise à zéro de ce paramètre désactive la jointure en écharpe."
+    },
+    "filament_scarf_seam_type": {
+      "label": "Type de jointure de l'écharpe",
+      "tooltip": "Définit le type de jointure de l'écharpe pour ce filament. Ce réglage peut réduire la visibilité de la jointure.",
+      "enum_labels": [
+        "Aucun",
+        "Contour",
+        "Contour et trou"
+      ]
+    },
+    "filament_shrink": {
+      "label": "Rétrécissement",
+      "tooltip": "Entrez le pourcentage de rétrécissement que le filament obtiendra après refroidissement (94% isi vous mesurez 94mm au lieu de 100mm). La pièce sera mise à l'échelle en xy pour compenser. Seul le filament utilisé pour le périmètre est pris en compte.\nVeillez à laisser suffisamment d'espace entre les objets, car cette compensation est effectuée après les contrôles."
+    },
+    "filament_soluble": {
+      "label": "Matériau soluble",
+      "tooltip": "Le matériau soluble est couramment utilisé pour imprimer les supports ainsi que leurs interfaces"
+    },
+    "filament_start_gcode": {
+      "label": "G-code de début",
+      "tooltip": "G-code de début lors du démarrage de l'impression de ce filament"
+    },
+    "filament_tower_interface_pre_extrusion_dist": {
+      "label": "Distance de pré-extrusion de la couche d'interface",
+      "tooltip": "Distance de pré-extrusion pour la couche d'interface de la tour d'amorçage (interface entre matériaux)."
+    },
+    "filament_tower_interface_pre_extrusion_length": {
+      "label": "Distance de pré-extrusion de la couche d'interface",
+      "tooltip": "Longueur de pré-extrusion pour la couche d'interface de la tour d'amorçage (interface entre matériaux)."
+    },
+    "filament_tower_interface_print_temp": {
+      "label": "Température d'impression de la couche d'interface",
+      "tooltip": "Température d'impression pour la couche d'interface de la tour d'amorçage (interface entre matériaux). Si réglé à -1, utiliser la température max de la buse."
+    },
+    "filament_tower_interface_purge_volume": {
+      "label": "Longueur de purge de la couche d'interface",
+      "tooltip": "Longueur de purge pour la couche d'interface de la tour d'amorçage (interface entre matériaux)."
+    },
+    "filament_tower_ironing_area": {
+      "label": "Zone de repassage de la tour",
+      "tooltip": "Zone de repassage pour la couche d'interface de la tour d'amorçage (interface entre matériaux)."
+    },
+    "filament_type": {
+      "label": "Type",
+      "tooltip": "Matériau du filament"
+    },
+    "filament_velocity_adaptation_factor": {
+      "label": "Facteur d'Adaptation de la Vitesse",
+      "tooltip": "Ce paramètre reflète la vitesse à laquelle un matériau passe d’un état à un autre. Combiné au coefficient de lissage, il détermine la longueur finale de la zone de transition. Une valeur plus élevée implique une zone de transition plus courte. Une valeur plus faible nécessite une zone de transition plus longue afin d’éviter les instabilités d’écoulement."
+    },
+    "filament_vendor": {
+      "label": "Fabricant",
+      "tooltip": "Marque du filament (Juste pour info)"
+    },
+    "filament_wipe": {
+      "label": "Essuyer lors des rétractions",
+      "tooltip": "Déplacez la buse le long de la dernière trajectoire d'extrusion lors de la rétraction pour nettoyer le matériau qui fuit sur la buse. Cela permet de minimiser les taches lors de l'impression de nouvelles pièces après un voyage."
+    },
+    "filament_wipe_distance": {
+      "label": "Distance d'Essuyage",
+      "tooltip": "Décrivez la durée pendant laquelle la buse se déplacera le long de la dernière trajectoire lors de la rétraction"
+    },
+    "filament_z_hop": {
+      "label": "Levée Z lors de rétraction",
+      "tooltip": "Chaque fois qu'il y a une rétraction, la buse est légèrement soulevée pour créer un espace entre la buse et l'impression. Cela empêche la buse de toucher l'impression lors des déplacements. L'utilisation d'un Z-hop en mode Spirale peut empêcher le stringing."
+    },
+    "filament_z_hop_types": {
+      "label": "Type de Z Hop",
+      "enum_labels": [
+        "Auto",
+        "Normal",
+        "Pente",
+        "Spirale"
+      ]
+    },
+    "filename_format": {
+      "label": "Format du nom de fichier",
+      "tooltip": "L'utilisateur peut définir lui-même le nom du fichier de projet lors de l'exportation"
+    },
+    "fill_multiline": {
+      "label": "Remplissage multi-lignes",
+      "tooltip": "Utilisation de plusieurs lignes pour le motif de remplissage, si ce motif le permet."
+    },
+    "filter_out_gap_fill": {
+      "label": "Filtrez les petits trous",
+      "tooltip": "Filtrer les vides inférieurs au seuil spécifié. Les vides inférieurs à ce seuil seront ignorés"
+    },
+    "first_layer_print_sequence": {
+      "label": "Séquence d'impression de la première couche"
+    },
+    "first_layer_sequence_choice": {
+      "label": "Séquence de filament de première couche",
+      "enum_labels": [
+        "Auto",
+        "Personnalisez"
+      ]
+    },
+    "first_x_layer_fan_speed": {
+      "label": "Vitesse du ventilateur",
+      "tooltip": "Définir une vitesse de ventilateur auxiliaire particulière, effective uniquement pour les X premières couches"
+    },
+    "first_x_layer_part_fan_speed": {
+      "label": "Vitesse du ventilateur",
+      "tooltip": "Vitesse du ventilateur de refroidissement de la pièce pour les premières couches. Définissez sur 0 pour désactiver le ventilateur de refroidissement de la pièce sur les couches initiales pour une meilleure adhérence au plateau"
+    },
+    "flush_into_infill": {
+      "label": "Rincer dans le remplissage d'objet",
+      "tooltip": "La purge après le changement de filament sera effectuée à l'intérieur des matériaux de remplissage des objets. Cela peut réduire la quantité de déchets et le temps d'impression. Si les murs sont imprimés avec un filament transparent, le remplissage de couleurs mélangées sera visible. Cela ne prendra effet que si la tour d'amorçage est activée."
+    },
+    "flush_into_objects": {
+      "label": "Rincer dans cet objet",
+      "tooltip": "Cet objet sera utilisé pour purger la buse après un changement de filament afin d'économiser du filament et de réduire le temps d'impression. Les couleurs des objets seront mélangées en conséquence. Cela ne prendra effet que si la tour d'amorçage est activée."
+    },
+    "flush_into_support": {
+      "label": "Rincer dans les supports de l'objet",
+      "tooltip": "La purge après le changement de filament se fera à l'intérieur du support des objets. Cela peut réduire la quantité de déchets et le temps d'impression. Cela ne prendra effet que si une tour d'amorçage est activée."
+    },
+    "flush_multiplier": {
+      "label": "Multiplicateur de purge",
+      "tooltip": "Le volume de rinçage final est égal au produit du multiplicateur par le volume de rinçage du tableau."
+    },
+    "flush_multiplier_fast": {
+      "label": "Multiplicateur de rinçage (mode Rapide)",
+      "tooltip": "Le multiplicateur de rinçage utilisé en mode de purge rapide."
+    },
+    "flush_volumes_matrix": {
+      "label": "Volumes de purge"
+    },
+    "full_fan_speed_layer": {
+      "label": "Ventilateur à pleine vitesse pour la couche"
+    },
+    "fuzzy_skin": {
+      "label": "Surface Irrégulière",
+      "tooltip": "Des vibrations aléatoires apparaissent lors de l'impression du mur de sorte que la surface ait un aspect rugueux. Ce réglage défini où s'applique la surface irrégulière.",
+      "enum_labels": [
+        "Aucun (peinture autorisée)",
+        "Contour",
+        "Contour et trou",
+        "Toutes les parois",
+        "Désactivé"
+      ]
+    },
+    "fuzzy_skin_first_layer": {
+      "label": "Appliquer Surface Irrégulière sur la première couche",
+      "tooltip": "Appliquer Surface Irrégulière sur la première couche."
+    },
+    "fuzzy_skin_mode": {
+      "label": "Mode de génération de surface irrégulière",
+      "tooltip": "Déplacement : le motif est formé en décalant la buse latéralement par rapport au trajet d'origine.\nExtrusion : le motif est formé en variant la quantité de plastique extrudé (le trajet de la buse reste droit).\nCombiné : Déplacement + Extrusion. Aspect similaire au Déplacement mais remplit les espaces entre les périmètres.\nRemarque : l'Extrusion et le mode Combiné ne fonctionnent que si l'épaisseur de la surface irrégulière n'est pas supérieure à la largeur de ligne imprimée.",
+      "enum_labels": [
+        "Déplacement",
+        "Extrusion",
+        "Combiné"
+      ]
+    },
+    "fuzzy_skin_noise_type": {
+      "label": "Type de bruit de surface irrégulière",
+      "tooltip": "Type de bruit à utiliser pour la génération de surface irrégulière :\nClassique : Bruit aléatoire uniforme classique.\nPerlin : Bruit Perlin, qui donne une texture plus cohérente.\nBillow : Similaire au bruit Perlin, mais plus grumeleux.\nRidged Multifractal : Bruit strié avec des caractéristiques nettes et déchiquetées. Crée des textures marbrées.\nVoronoi : Divise la surface en cellules de Voronoi et déplace chacune d'elles d'une quantité aléatoire. Crée une texture patchwork.",
+      "enum_labels": [
+        "Classique",
+        "Perlin",
+        "Billow",
+        "Ridged Multifractal",
+        "Voronoi"
+      ]
+    },
+    "fuzzy_skin_octaves": {
+      "label": "Octaves de bruit de surface irrégulière",
+      "tooltip": "Le nombre d'octaves de bruit cohérent à utiliser. Des valeurs plus élevées augmentent le détail du bruit, mais augmentent également le temps de calcul."
+    },
+    "fuzzy_skin_persistence": {
+      "label": "Persistance du bruit de la peau floue",
+      "tooltip": "Le taux de déclin pour les octaves supérieures du bruit cohérent. Des valeurs plus faibles entraîneront un bruit plus lisse."
+    },
+    "fuzzy_skin_point_distance": {
+      "label": "Distance de point de la surface irrégulière",
+      "tooltip": "La distance moyenne entre les points aléatoires introduits sur chaque segment de ligne"
+    },
+    "fuzzy_skin_scale": {
+      "label": "Taille des caractéristiques de la surface irrégulière",
+      "tooltip": "La taille de base des structures de bruit cohérent, en mm. Des valeurs plus élevées donneront des structures plus grandes."
+    },
+    "fuzzy_skin_thickness": {
+      "label": "Épaisseur de la surface Irrégulière",
+      "tooltip": "La largeur de l'irrégularité : il est recommandé de la maintenir plus basse que le mur extérieur du mur extérieur."
+    },
+    "gap_infill_speed": {
+      "label": "Remplissage d'espace",
+      "tooltip": "Vitesse de remplissage des petits interstices. Ceux-ci ont généralement une largeur de ligne irrégulière et doivent être imprimés plus lentement."
+    },
+    "gcode_add_line_number": {
+      "label": "Ajouter un numéro de ligne",
+      "tooltip": "Activez cette option pour ajouter un numéro de ligne (Nx) au début de chaque ligne G-Code."
+    },
+    "gcode_flavor": {
+      "label": "Version du G-code",
+      "tooltip": "Avec quel type de G-code l'imprimante est-elle compatible",
+      "enum_labels": [
+        "Marlin(legacy)",
+        "Klipper"
+      ]
+    },
+    "grab_length": {
+      "label": "Longueur de la pince"
+    },
+    "hole_coef_1": {
+      "label": "Trou Coef 1"
+    },
+    "hole_coef_2": {
+      "label": "Trou Coef 2"
+    },
+    "hole_coef_3": {
+      "label": "Trou Coef 3"
+    },
+    "hole_limit_max": {
+      "label": "Limite du trou max"
+    },
+    "hole_limit_min": {
+      "label": "Limite du trou min"
+    },
+    "host_type": {
+      "label": "Type d'hôte",
+      "tooltip": "Slic3r peut téléverser des fichiers G-code sur une imprimante hôte. Ce champ doit contenir le type d'hôte.",
+      "enum_labels": [
+        "PrusaLink",
+        "OctoPrint",
+        "Duet",
+        "FlashAir",
+        "AstroBox",
+        "Repetier",
+        "MKS"
+      ]
+    },
+    "hot_plate_temp": {
+      "label": "Autres couches",
+      "full_label": "Température du plateau",
+      "tooltip": "Il s'agit de la température du plateau pour toutes les couches à l'exception de la première. Une valeur à 0 signifie que ce filament ne peut pas être imprimé sur le plateau haute température (\"High Temp plate\")."
+    },
+    "hot_plate_temp_initial_layer": {
+      "label": "1ère couche",
+      "full_label": "Température plateau première couche",
+      "tooltip": "Il s'agit de la température du plateau pour la première couche. Une valeur à 0 signifie que ce filament ne peut pas être imprimé sur le plateau haute température (\"High Temp plate\")."
+    },
+    "impact_strength_z": {
+      "label": "Résistance aux chocs Z"
+    },
+    "independent_support_layer_height": {
+      "label": "Hauteur de la couche de support indépendante",
+      "tooltip": "La couche de support utilise la hauteur de la couche indépendamment de la couche objet. Cela permet de personnaliser l'espace Z et de gagner du temps d'impression. Cette option ne sera pas valide lorsque la tour d'amorçage sera activée."
+    },
+    "infill_combination": {
+      "label": "Combinaison de remplissage",
+      "tooltip": "Combine automatiquement les remplissages sur plusieurs couches pour les imprimer ensemble afin de réduire le temps d'impression. Les murs sont toujours imprimés avec la hauteur de couche d'origine."
+    },
+    "infill_direction": {
+      "label": "Angle de remplissage",
+      "tooltip": "Il s'agit de l'angle du motif de remplissage interne, qui contrôle le début ou la direction principale des lignes."
+    },
+    "infill_instead_top_bottom_surfaces": {
+      "label": "Utiliser le remplissage au lieu des surfaces supérieures et inférieures",
+      "tooltip": "Utilisation du remplissage à la place des surfaces supérieures et inférieures."
+    },
+    "infill_jerk": {
+      "label": "Remplissage",
+      "tooltip": "Mouvements brusques remplissage"
+    },
+    "infill_lock_depth": {
+      "label": "Profondeur de verrouillage de remplissage",
+      "tooltip": "Le paramètre définit la profondeur de chevauchement entre l'intérieur et la peau."
+    },
+    "infill_rotate_step": {
+      "label": "Pas de rotation du remplissage",
+      "tooltip": "Ce paramètre ajoute une légère rotation à chaque couche de remplissage pour créer une texture croisée."
+    },
+    "infill_shift_step": {
+      "label": "Pas de décalage du remplissage",
+      "tooltip": "Ce paramètre ajoute un léger déplacement à chaque couche de remplissage pour créer une texture croisée."
+    },
+    "infill_wall_overlap": {
+      "label": "Chevauchement de Remplissage/Mur",
+      "tooltip": "Le remplissage est légèrement agrandi pour chevaucher le mur pour une meilleure adhérence. La valeur en pourcentage est relative à la largeur de ligne du remplissage."
+    },
+    "initial_layer_acceleration": {
+      "label": "1ère couche",
+      "tooltip": "Accélération de la couche initiale. L'utilisation d'une valeur plus basse peut favoriser l'adhérence au plateau."
+    },
+    "initial_layer_flow_ratio": {
+      "label": "Débit de la première couche",
+      "tooltip": "Ce facteur affecte la quantité de matériau pour la première couche."
+    },
+    "initial_layer_infill_speed": {
+      "label": "Remplissage première couche",
+      "tooltip": "Vitesse de remplissage de la première couche"
+    },
+    "initial_layer_jerk": {
+      "label": "Couche initiale",
+      "tooltip": "Mouvements brusques première couche"
+    },
+    "initial_layer_line_width": {
+      "label": "1ère couche",
+      "tooltip": "Largeur d'extrusion première couche"
+    },
+    "initial_layer_print_height": {
+      "label": "Hauteur de première couche",
+      "tooltip": "Hauteur de la première couche. Une hauteur plus élevée peut aider à améliorer l'adhérence sur le plateau."
+    },
+    "initial_layer_speed": {
+      "label": "1ère couche",
+      "tooltip": "Vitesse de la première couche à l'exception du remplissage"
+    },
+    "initial_layer_travel_acceleration": {
+      "label": "Déplacement de la couche initiale",
+      "tooltip": "L'accélération du déplacement de la couche initiale"
+    },
+    "inner_wall_acceleration": {
+      "label": "Mur intérieur",
+      "tooltip": "Accélération des parois intérieures. 0 signifie une accélération normale de l'impression"
+    },
+    "inner_wall_jerk": {
+      "label": "Mur intérieur",
+      "tooltip": "Mouvements brusques murs internes"
+    },
+    "inner_wall_line_width": {
+      "label": "Mur intérieur",
+      "tooltip": "Largeur d'extrusion murs intérieurs"
+    },
+    "inner_wall_speed": {
+      "label": "Mur intérieur",
+      "tooltip": "Vitesse de la paroi intérieure"
+    },
+    "interface_shells": {
+      "label": "Coques d'interface",
+      "tooltip": "Forcer la génération de coques solides entre les matériaux/volumes adjacents. Utile pour les impressions multi-extrudeuses avec des matériaux translucides ou un support soluble manuellement"
+    },
+    "interlocking_beam": {
+      "label": "Utiliser l'emboîtement des poutres",
+      "tooltip": "Génère une structure de poutres imbriquées aux endroits où les différents filaments se touchent. Cela améliore l'adhérence entre les filaments, en particulier pour les modèles imprimés dans des matériaux différents."
+    },
+    "interlocking_beam_layer_count": {
+      "label": "Couches de faisceaux d’emboîtement",
+      "tooltip": "La hauteur des poutres de la structure d'emboîtement, mesurée en nombre de couches. Moins il y a de couches, plus la structure est solide, mais plus elle est sujette aux défauts."
+    },
+    "interlocking_beam_width": {
+      "label": "Largeur du faisceau d'emboîtement",
+      "tooltip": "La largeur des poutres de la structure d'emboîtement."
+    },
+    "interlocking_boundary_avoidance": {
+      "label": "Éviter les limites d’emboitement",
+      "tooltip": "La distance à partir de l'extérieur d'un modèle où les structures imbriquées ne seront pas générées, mesurée en cellules."
+    },
+    "interlocking_depth": {
+      "label": "Profondeur d'emboîtement",
+      "tooltip": "La distance de la limite entre les filaments pour générer une structure enchevêtrée, mesurée en cellules. Un nombre insuffisant de cellules entraîne une mauvaise adhérence."
+    },
+    "interlocking_orientation": {
+      "label": "Sens d'emboîtement",
+      "tooltip": "Orientation des faisceaux de verrouillage."
+    },
+    "internal_bridge_support_thickness": {
+      "label": "Épaisseur du support interne du pont",
+      "tooltip": "Lorsque la densité de remplissage est faible, le remplissage solide interne ou le pont interne peuvent ne pas avoir d'ancrage à l'extrémité des lignes. Cela entraîne une baisse et une diminution de la qualité lors de l'impression d'un remplissage solide interne. Lorsque cette fonctionnalité est activée, des boucles sont ajoutées au remplissage des couches inférieures pour atteindre une épaisseur spécifique, afin de fournir un meilleur ancrage pour les ponts internes. 0 désactive cette fonctionnalité."
+    },
+    "internal_solid_infill_line_width": {
+      "label": "Remplissage solide interne",
+      "tooltip": "Largeur d'extrusion remplissage solide interne"
+    },
+    "internal_solid_infill_pattern": {
+      "label": "Motif de remplissage solide",
+      "tooltip": "Modèle de ligne de remplissage interne. Si la détection d'un remplissage interne étroit est activée, le modèle concentrique sera utilisé pour la petite zone.",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne",
+        "Monotone",
+        "Ligne monotone",
+        "Rectiligne Aligné",
+        "Courbe de Hilbert",
+        "Spirale d'Archimède",
+        "Spirale Octagramme"
+      ]
+    },
+    "internal_solid_infill_speed": {
+      "label": "Remplissage solide interne",
+      "tooltip": "Vitesse du remplissage solide interne uniquement, pas de la surface supérieure et inférieure"
+    },
+    "ironing_direction": {
+      "label": "angle de lissage",
+      "tooltip": "Angle de lissage qui sera l'angle entre le lissage et la surface supérieure"
+    },
+    "ironing_fan_speed": {
+      "label": "Vitesse de refroidissement de lissage",
+      "tooltip": "Cette vitesse de ventilation est appliquée durant le lissage. Régler ce paramètre à une vitesse inférieure à la vitesse normale réduit la possibilité de bouchage de la buse en raison du faible débit volumétrique, rendant l'interface plus fluide. Réglez sur -1 pour le désactiver."
+    },
+    "ironing_flow": {
+      "label": "Débit de repassage",
+      "tooltip": "La quantité de matière à extruder lors du lissage. La valeur est un pourcentage par rapport à la hauteur de couche, une valeur trop élevée mènerait à une sur-extrusion sur la surface."
+    },
+    "ironing_inset": {
+      "label": "Marge de lissage",
+      "tooltip": "La distance à respecter entre les bords de la ligne de repassage. 0 signifie sans objet."
+    },
+    "ironing_pattern": {
+      "label": "Modèle de repassage",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne"
+      ]
+    },
+    "ironing_spacing": {
+      "label": "Espacement des lignes de repassage",
+      "tooltip": "La distance entre les lignes de lissage"
+    },
+    "ironing_speed": {
+      "label": "Vitesse de repassage",
+      "tooltip": "Vitesse d'impression des lignes de lissage"
+    },
+    "ironing_type": {
+      "label": "Type de lissage",
+      "tooltip": "Le reboisement utilise un faible débit pour imprimer à nouveau sur la même hauteur de surface pour rendre la surface plate plus lisse. Ce paramètre contrôle la couche à repasser",
+      "enum_labels": [
+        "Pas de repassage",
+        "Surfaces Sup.",
+        "Surface la plus haute",
+        "Ttes les couches pleines"
+      ]
+    },
+    "is_infill_first": {
+      "label": "Remplissage en premier",
+      "tooltip": "Ordre d'impression des murs et du remplissage. Si cette case n'est pas cochée, les murs seront imprimés avant le remplissage."
+    },
+    "layer_change_gcode": {
+      "label": "G-code de changement de couche",
+      "tooltip": "Ce G-code est insérée à chaque changement de couche après la levée Z"
+    },
+    "layer_height": {
+      "label": "Hauteur de couche",
+      "tooltip": "Hauteur de tranchage de chaque couche. Une hauteur de couche plus petite implique une meilleure précision mais également un temps d'impression plus important"
+    },
+    "line_width": {
+      "label": "Défaut",
+      "tooltip": "Largeur d'extrusion par défaut si la valeur est définie sur zéro"
+    },
+    "locked_skeleton_infill_pattern": {
+      "label": "Motif de remplissage du squelette",
+      "tooltip": "Motif de ligne squelette",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne",
+        "Grille",
+        "Ligne",
+        "Cubique",
+        "Triangles",
+        "Tri-hexagone",
+        "Gyroïde",
+        "Nid d'abeille",
+        "Rectiligne Aligné",
+        "Nid d'abeille 3D",
+        "Courbe de Hilbert",
+        "Spirale d'Archimède",
+        "Spirale Octagramme",
+        "Hachures Croisées",
+        "Zig Zag",
+        "Croix Zag"
+      ]
+    },
+    "locked_skin_infill_pattern": {
+      "label": "Motif de remplissage pourtour",
+      "tooltip": "Motif de lignes pour la peau",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne",
+        "Grille",
+        "Ligne",
+        "Cubique",
+        "Triangles",
+        "Tri-hexagone",
+        "Gyroïde",
+        "Nid d'abeille",
+        "Rectiligne Aligné",
+        "Nid d'abeille 3D",
+        "Courbe de Hilbert",
+        "Spirale d'Archimède",
+        "Spirale Octagramme",
+        "Hachures Croisées",
+        "Zig Zag",
+        "Croix Zag"
+      ]
+    },
+    "long_retractions_when_cut": {
+      "label": "Rétraction longue lors de la coupe (expérimental)",
+      "tooltip": "Fonctionnalité expérimentale : Rétracter et couper plus prêt de sa pointe lors des changements de filament afin de minimiser la purge. Bien que ce procédé permette de réduire sensiblement le rinçage, il augmente le risque de bouchage des buses ou d'autres complications liées à l'impression."
+    },
+    "long_retractions_when_ec": {
+      "label": "Longue rétraction lors du changement d’extrudeur"
+    },
+    "machine_bed_mass_Y": {
+      "full_label": "Masse du plateau de l'axe Y",
+      "tooltip": "Charge massique du plateau de la machine sur l'axe Y"
+    },
+    "machine_end_gcode": {
+      "label": "G-code de fin",
+      "tooltip": "G-code de fin lorsque l'impression est terminée"
+    },
+    "machine_hotend_change_time": {
+      "label": "Temps de changement du Hotend",
+      "tooltip": "Il est temps de changer le Hotend."
+    },
+    "machine_load_filament_time": {
+      "label": "Temps de chargement du filament",
+      "tooltip": "Temps de chargement d'un nouveau filament. À des fins statistiques uniquement"
+    },
+    "machine_max_acceleration_e": {
+      "full_label": "Accélérations maximum E",
+      "tooltip": "Accélération maximum de l'axe E"
+    },
+    "machine_max_acceleration_extruding": {
+      "full_label": "Accélération maximale pour l'extrusion",
+      "tooltip": "Accélération maximale pour l'extrusion (M204 P)"
+    },
+    "machine_max_acceleration_retracting": {
+      "full_label": "Accélération maximale pour la rétraction",
+      "tooltip": "Accélération maximale pour la rétraction (M204 R)"
+    },
+    "machine_max_acceleration_travel": {
+      "full_label": "Accélération maximale pour le déplacement",
+      "tooltip": "Accélération maximale pour le déplacement (M204 T)"
+    },
+    "machine_max_acceleration_x": {
+      "full_label": "Accélérations maximum X",
+      "tooltip": "Accélération maximum de l'axe X"
+    },
+    "machine_max_acceleration_y": {
+      "full_label": "Accélérations maximum Y",
+      "tooltip": "Accélération maximum de l'axe Y"
+    },
+    "machine_max_acceleration_z": {
+      "full_label": "Accélérations maximum Z",
+      "tooltip": "Accélération maximum de l'axe Z"
+    },
+    "machine_max_force_Y": {
+      "full_label": "Force maximale de l'axe Y",
+      "tooltip": "Force de sortie maximale autorisée sur l'axe Y"
+    },
+    "machine_max_jerk_e": {
+      "full_label": "Jerk E max",
+      "tooltip": "Jerk max de l'axe E"
+    },
+    "machine_max_jerk_x": {
+      "full_label": "Jerk X max",
+      "tooltip": "Jerk max de l'axe X"
+    },
+    "machine_max_jerk_y": {
+      "full_label": "Jerk Y max",
+      "tooltip": "Jerk max de l'axe Y"
+    },
+    "machine_max_jerk_z": {
+      "full_label": "Jerk Z max",
+      "tooltip": "Jerk max de l'axe Z"
+    },
+    "machine_max_printed_mass": {
+      "full_label": "Masse maximale imprimée autorisée",
+      "tooltip": "Masse maximale imprimée autorisée sur une plaque"
+    },
+    "machine_max_speed_e": {
+      "full_label": "Vitesse maximale E"
+    },
+    "machine_max_speed_x": {
+      "full_label": "Vitesse maximale X"
+    },
+    "machine_max_speed_y": {
+      "full_label": "Vitesse maximale Y"
+    },
+    "machine_max_speed_z": {
+      "full_label": "Vitesse maximale Z"
+    },
+    "machine_min_extruding_rate": {
+      "full_label": "Vitesse minimale d'extrusion",
+      "tooltip": "Vitesse minimale d'extrusion (M205 S)"
+    },
+    "machine_min_travel_rate": {
+      "full_label": "Vitesse de déplacement minimale",
+      "tooltip": "Vitesse de déplacement minimale (M205 T)"
+    },
+    "machine_pause_gcode": {
+      "label": "G-code de Pause",
+      "tooltip": "Ce G-code sera utilisé comme code pour la pause d'impression. Les utilisateurs peuvent insérer un G-code de pause dans la visionneuse de G-code."
+    },
+    "machine_start_gcode": {
+      "label": "G-code de début",
+      "tooltip": "G-code de début lors du démarrage de l'impression"
+    },
+    "machine_switch_extruder_time": {
+      "label": "Temps de commutation de l'extrudeuse",
+      "tooltip": "Il est temps de changer d'extrudeuse. Pour les statistiques uniquement"
+    },
+    "machine_unload_filament_time": {
+      "label": "Temps de déchargement du filament",
+      "tooltip": "Temps de déchargement d'un filament. À des fins statistiques uniquement"
+    },
+    "max_bridge_length": {
+      "label": "Longueur max des ponts",
+      "tooltip": "Il s'agit de la longueur maximale des ponts qui n'ont pas besoin de support. Mettez 0 si vous souhaitez que tous les ponts soient pris en charge, ou mettez une valeur très élevée si vous souhaitez qu'aucun pont ne soit pris en charge."
+    },
+    "max_layer_height": {
+      "label": "Maximum",
+      "tooltip": "La plus grande hauteur de couche imprimable pour l'extrudeur. Utilisé pour limiter la hauteur de couche maximale lors de l'utilisation de la hauteur de couche adaptative"
+    },
+    "max_resonance_avoidance_speed": {
+      "label": "Maximum"
+    },
+    "max_travel_detour_distance": {
+      "label": "Évitez de traverser les périmètres - Longueur maximale du détour",
+      "tooltip": "Distance maximale de détour pour éviter le franchissement d'un mur. Ne pas faire de détour si la distance de détour est supérieure à cette valeur. La longueur de la déviation peut être spécifiée soit en valeur absolue, soit en pourcentage (par exemple 50 %) d'un trajet direct. 0 désactive cette fonction."
+    },
+    "min_bead_width": {
+      "label": "Largeur minimale du mur",
+      "tooltip": "Largeur du mur qui remplacera les éléments fins (selon la taille minimale des éléments) du modèle. Si la largeur minimale du mur est inférieure à l'épaisseur de l'élément, le mur deviendra aussi épais que l'élément lui-même. Il est exprimé en pourcentage par rapport au diamètre de la buse"
+    },
+    "min_feature_size": {
+      "label": "Taille minimale de l'élément",
+      "tooltip": "Épaisseur minimale des éléments fins. Les caractéristiques du modèle qui sont plus fines que cette valeur ne seront pas imprimées, tandis que les entités plus épaisses que la taille minimale seront élargies jusqu'à la largeur de paroi minimale. Il est exprimé en pourcentage par rapport au diamètre de la buse"
+    },
+    "min_layer_height": {
+      "label": "Minimum",
+      "tooltip": "Plus petite hauteur de couche imprimable par l'extrudeur. Utilisé pour limiter la hauteur de couche minimale lors de l'utilisation de la hauteur de couche adaptative"
+    },
+    "min_resonance_avoidance_speed": {
+      "label": "Minimum"
+    },
+    "minimum_sparse_infill_area": {
+      "label": "Seuil minimum de remplissage",
+      "tooltip": "Un remplissage solide remplacera le remplissage classique si la surface à remplir est inférieure au seuil défini."
+    },
+    "mmu_segmented_region_interlocking_depth": {
+      "label": "Profondeur d’emboîtement d’une région segmentée",
+      "tooltip": "Profondeur d’emboîtement d’une région segmentée. Zéro désactive cette fonctionnalité."
+    },
+    "mmu_segmented_region_max_width": {
+      "label": "Largeur maximale d’une région segmentée",
+      "tooltip": "Largeur maximale d'une région segmentée. Une valeur de 0 désactive cette fonctionnalité."
+    },
+    "monotonic_travel_into_wall": {
+      "label": "Extension de la ligne monotonique",
+      "tooltip": "Activez cette option pour augmenter la distance de déplacement entre les lignes, améliorant ainsi l'adhérence entre le remplissage monotone des lignes et les parois.(pourcentage de la largeur de ligne)"
+    },
+    "no_slow_down_for_cooling_on_outwalls": {
+      "label": "Ne pas ralentir les parois externes",
+      "tooltip": "Si activé, ce paramètre garantit que les périmètres externes ne sont pas ralentis afin de respecter le temps minimum de couche. Cela est particulièrement utile dans les scénarios suivants :\n1. Éviter les variations de brillance/teinte lors de l'impression avec des filaments brillants\n2. Éviter les modifications de la vitesse des parois externes qui pourraient créer de légers artefacts ressemblant à des bandes Z\n3. Éviter d'imprimer à des vitesses causant des VFAs (artefacts fins) sur les parois externes"
+    },
+    "nozzle_diameter": {
+      "label": "Diamètre de la buse",
+      "tooltip": "Diamètre"
+    },
+    "nozzle_height": {
+      "label": "Hauteur de buse",
+      "tooltip": "La hauteur de la pointe de la buse."
+    },
+    "nozzle_temperature": {
+      "label": "Autres couches",
+      "full_label": "Température de la buse",
+      "tooltip": "Température de la buse après la première couche"
+    },
+    "nozzle_temperature_initial_layer": {
+      "label": "1ère couche",
+      "full_label": "Température buse de la première couche",
+      "tooltip": "Température buse de la première couche lors de l'utilisation de ce filament"
+    },
+    "nozzle_temperature_range_high": {
+      "label": "Maximum"
+    },
+    "nozzle_temperature_range_low": {
+      "label": "Minimum"
+    },
+    "nozzle_type": {
+      "label": "Type",
+      "tooltip": "Le matériau métallique de la buse. Cela détermine la résistance à l'abrasion de la buse et le type de filament pouvant être imprimé",
+      "enum_labels": [
+        "Non défini",
+        "Acier trempé",
+        "Acier inoxydable",
+        "Carbure de tungstène",
+        "Laiton"
+      ]
+    },
+    "nozzle_volume": {
+      "label": "Volume de la buse",
+      "tooltip": "Volume de la buse entre le coupeur de filament et l'extrémité de la buse"
+    },
+    "nozzle_volume_type": {
+      "label": "Volume de la buse Type",
+      "enum_labels": [
+        "Standard",
+        "Débit Élevé",
+        "Hybride",
+        "TPU High Flow"
+      ]
+    },
+    "only_one_wall_first_layer": {
+      "label": "Une seule paroi sur la première couche",
+      "tooltip": "N'utilisez qu'un seul mur sur la première couche des modèles"
+    },
+    "ooze_prevention": {
+      "label": "Activer"
+    },
+    "other_layers_print_sequence": {
+      "label": "Séquence d'impression des autres couches"
+    },
+    "other_layers_print_sequence_nums": {
+      "label": "Le nombre d'autres couches (séquence d'impression)"
+    },
+    "other_layers_sequence_choice": {
+      "label": "Autres couches séquence de filaments",
+      "enum_labels": [
+        "Auto",
+        "Personnalisez"
+      ]
+    },
+    "outer_wall_acceleration": {
+      "label": "Mur extérieur",
+      "tooltip": "Accélération du mur extérieur : l'utilisation d'une valeur inférieure peut améliorer la qualité"
+    },
+    "outer_wall_jerk": {
+      "label": "Mur extérieur",
+      "tooltip": "Mouvements brusques murs extérieurs"
+    },
+    "outer_wall_line_width": {
+      "label": "Mur extérieur",
+      "tooltip": "Largeur d'extrusion mur extérieur"
+    },
+    "outer_wall_speed": {
+      "label": "Mur extérieur",
+      "tooltip": "Vitesse du mur extérieur qui est le plus à l'extérieur et visible. Il est utilisé pour être plus lent que la vitesse de la paroi interne pour obtenir une meilleure qualité."
+    },
+    "overhang_fan_speed": {
+      "label": "Vitesse du ventilateur pour les surplombs",
+      "tooltip": "Forcez le ventilateur de refroidissement des pièces à atteindre cette vitesse lors de l'impression de ponts ou de murs en surplomb présentant un degré de surplomb élevé. Le refroidissement forcé des surplombs et des ponts peut améliorer la qualité de ces pièces."
+    },
+    "overhang_fan_threshold": {
+      "label": "Ventiler les surplombs dépassant",
+      "tooltip": "Forcer le ventilateur de refroidissement à atteindre une vitesse spécifique lorsque le degré de surplomb de la pièce imprimée dépasse cette valeur. Ceci est exprimé en pourcentage qui indique la largeur de la ligne sans support provenant de la couche inférieure. 0%% signifie un refroidissement forcé de toutes les parois extérieures, quel que soit le degré de surplomb.",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "95%"
+      ]
+    },
+    "overhang_threshold_participating_cooling": {
+      "label": "Seuil de dépassement pour le refroidissement actif",
+      "tooltip": "Décider quelle partie en surplomb rejoint la fonction de refroidissement pour ralentir la vitesse. Exprimé en pourcentage, il indique la largeur de la ligne sans le soutien de la couche inférieure. 100%% signifie que le refroidissement est forcé pour toutes les parois extérieures, quel que soit le degré de surplomb.",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ]
+    },
+    "overhang_totally_speed": {
+      "label": "100%",
+      "full_label": "100%",
+      "tooltip": "Vitesse d'un surplomb à 100%% avec aucun recouvrement avec la couche inférieure."
+    },
+    "override_filament_scarf_seam_setting": {
+      "label": "Remplacer le réglage de la jointure de l'écharpe de filament",
+      "tooltip": "Supplante le paramètre de couture en écharpe et permettre le contrôle des paramètres via un modificateur."
+    },
+    "override_process_overhang_speed": {
+      "label": "Remplacer la vitesse de surplomb",
+      "tooltip": "Remplacer la vitesse de surplomb sur la page de processus"
+    },
+    "post_process": {
+      "label": "Scripts de post-traitement",
+      "tooltip": "Si vous souhaitez traiter le G-code de sortie via des scripts personnalisés, listez simplement leurs chemins absolus ici. Séparez les différents scripts par un point-virgule. Les scripts seront transmis via le chemin absolu vers le fichier G-code comme premier argument, et les variables des paramètres peuvent également être lues"
+    },
+    "pre_start_fan_time": {
+      "label": "Temps de pré-démarrage du ventilateur",
+      "tooltip": "Forcer le ventilateur à démarrer plus tôt (0-5 secondes) lorsqu'il rencontre des surplombs. En effet, le ventilateur a besoin de temps pour augmenter physiquement sa vitesse."
+    },
+    "precise_outer_wall": {
+      "label": "Mur précis",
+      "tooltip": "Améliorez la précision des murs en ajustant l'espacement des parois extérieures. Cela améliore également la consistance des couches."
+    },
+    "precise_z_height": {
+      "label": "Hauteur Z précise",
+      "tooltip": "Activez cette option pour obtenir une hauteur précise de l'objet après le tranchage. Il obtiendra la hauteur précise de l'objet en ajustant la hauteur des dernières couches. Notez qu'il s'agit d'un paramètre expérimental."
+    },
+    "preset_names": {
+      "label": "Noms des configurations de l'imprimante",
+      "tooltip": "Noms des configurations associées à l'imprimante physique"
+    },
+    "pressure_advance": {
+      "label": "Avance à la pression"
+    },
+    "prime_tower_brim_width": {
+      "label": "Largeur de la bordure",
+      "tooltip": "Largeur du bord de la tour d'amorçage, un nombre négatif signifie que la largeur est calculée automatiquement sur la base de la hauteur de la tour."
+    },
+    "prime_tower_enable_framework": {
+      "label": "Nervures internes",
+      "tooltip": "Les nervures internes permettent d'augmenter la stabilité de la tour de purge."
+    },
+    "prime_tower_extra_rib_length": {
+      "label": "Longueur de côte supplémentaire",
+      "tooltip": "Des valeurs positives peuvent augmenter la taille de la paroi de la nervure, tandis que des valeurs négatives peuvent en réduire la taille, mais la taille de la paroi de la nervure ne peut être inférieure à celle déterminée par le volume de nettoyage."
+    },
+    "prime_tower_fillet_wall": {
+      "label": "Murs Arrondis",
+      "tooltip": "Le mur de la tour d'amorçage aura des filets"
+    },
+    "prime_tower_infill_gap": {
+      "label": "Remplissage trou",
+      "tooltip": "Remplissage trou"
+    },
+    "prime_tower_max_speed": {
+      "label": "Vitesse max",
+      "tooltip": "Vitesse d'impression maximale sur la tour d'amorçage, hors éperonnage."
+    },
+    "prime_tower_rib_wall": {
+      "label": "Paroi nervurée",
+      "tooltip": "Le mur de la tour d'amorçage ajoutera quatre côtes et rendra sa section aussi proche que possible d'un carré de sorte que sa largeur sera fixée."
+    },
+    "prime_tower_rib_width": {
+      "label": "Largeur de nervure",
+      "tooltip": "La largeur des nervures est toujours inférieure à la moitié de la longueur du côté de la tour principale."
+    },
+    "prime_tower_skip_points": {
+      "label": "Sauter des points",
+      "tooltip": "Le mur de la tour d'amorçage sautera les points de départ du mouvement d'essuyage"
+    },
+    "prime_tower_width": {
+      "label": "Largeur",
+      "tooltip": "Largeur de la tour d'amorçage"
+    },
+    "prime_volume_mode": {
+      "enum_labels": [
+        "Défaut",
+        "Économe",
+        "Rapide"
+      ]
+    },
+    "print_flow_ratio": {
+      "label": "Ratio de débit de l'objet",
+      "tooltip": "Le taux de débit défini par objet, la signification est la même que le rapport de débit."
+    },
+    "print_host": {
+      "label": "Nom d'hôte, adresse IP ou URL",
+      "tooltip": "Slic3r peut téléverser des fichiers G-code sur une imprimante hôte. Ce champ doit contenir le nom d'hôte, l'adresse IP ou l'URL de l'instance hôte de l'imprimante. L'hôte d'impression derrière HAProxy avec l'authentification de base activée est accessible en saisissant le nom d'utilisateur et le mot de passe dans l'URL au format suivant : https://username:password@your-octopi-address/"
+    },
+    "print_host_webui": {
+      "label": "UI Dispositif",
+      "tooltip": "Spécifiez l'URL de l'interface utilisateur de votre périphérique si elle n'est pas identique à print_host"
+    },
+    "print_in_clockwise": {
+      "label": "Imprimez les boucles dans le sens horaire",
+      "tooltip": "Impression dans le sens horaire si activé, ou dans le sens antihoraire si désactivé ; ne fonctionne pas en mode vase spirale"
+    },
+    "print_sequence": {
+      "label": "Séquence d'impression",
+      "tooltip": "Séquence d'impression, couche par couche ou objet par objet",
+      "enum_labels": [
+        "Par couche",
+        "Par objet"
+      ]
+    },
+    "printable_area": {
+      "label": "Zone imprimable"
+    },
+    "printable_height": {
+      "label": "Hauteur imprimable",
+      "tooltip": "Hauteur imprimable max. dont la limite est fixée par la mécanique de l'imprimante"
+    },
+    "printer_notes": {
+      "label": "Notes relatives à l'imprimante",
+      "tooltip": "Vous pouvez mettre vos notes concernant l'imprimante ici."
+    },
+    "printer_structure": {
+      "label": "Format Imprimante",
+      "tooltip": "L'agencement physique et les composants d'un périphérique d'impression",
+      "enum_labels": [
+        "Non défini",
+        "CoreXY",
+        "I3",
+        "Hbot",
+        "Delta"
+      ]
+    },
+    "printhost_apikey": {
+      "label": "Clé API / Mot de passe",
+      "tooltip": "Slic3r peut téléverser des fichiers G-code sur une imprimante hôte. Ce champ doit contenir la clé API ou le mot de passe requis pour l'authentification."
+    },
+    "printhost_authorization_type": {
+      "label": "Type d'Autorisation",
+      "enum_labels": [
+        "Clé API",
+        "Résumé HTTP"
+      ]
+    },
+    "printhost_cafile": {
+      "label": "Fichier HTTPS CA",
+      "tooltip": "Un fichier de certificat CA personnalisé peut être spécifié pour les connexions HTTPS OctoPrint, au format crt/pem. Si ce champ est laissé vide, le référentiel de certificats OS CA par défaut est utilisé."
+    },
+    "printhost_password": {
+      "label": "Mot de passe"
+    },
+    "printhost_port": {
+      "label": "Imprimante",
+      "tooltip": "Nom de l'imprimante"
+    },
+    "printhost_ssl_ignore_revoke": {
+      "label": "Ignorer les contrôles de révocation des certificats HTTPS",
+      "tooltip": "Ignorez les contrôles de révocation des certificats HTTPS en cas de points de distribution manquants ou hors ligne. Il peut être utile d'activer cette option pour les certificats auto-signés en cas d'échec de la connexion."
+    },
+    "printhost_user": {
+      "label": "Utilisateur"
+    },
+    "printing_by_object_gcode": {
+      "label": "G-code entre Objets",
+      "tooltip": "Insérez le G-code entre les objets. Ce paramètre n'entre en vigueur que lorsque vous imprimez vos modèles Objet par Objet."
+    },
+    "process_notes": {
+      "label": "Notes de processus",
+      "tooltip": "Vous pouvez mettre vos notes concernant le processus ici."
+    },
+    "raft_contact_distance": {
+      "label": "Distance Z de contact du raft",
+      "tooltip": "Espace Z entre l'objet et le radeau. Ignoré si interface soluble"
+    },
+    "raft_expansion": {
+      "label": "Agrandissement du raft",
+      "tooltip": "Expansion de toutes les couches du radeau dans le plan XY"
+    },
+    "raft_first_layer_density": {
+      "label": "Densité de première couche",
+      "tooltip": "Densité du premier radeau ou couche de support"
+    },
+    "raft_first_layer_expansion": {
+      "label": "Expansion de la première couche",
+      "tooltip": "Expansion du premier radeau ou de la première couche de support pour améliorer l'adhérence de la plaque de lit, -1 signifie auto."
+    },
+    "raft_layers": {
+      "label": "Couches du radeau",
+      "tooltip": "L'objet sera soulevé par ce nombre de couches de support. Cette fonction permet d'éviter les déformations lors de l'impression d'ABS"
+    },
+    "reduce_crossing_wall": {
+      "label": "Évitez de traverser les périmètres",
+      "tooltip": "Contournez et évitez de traverser un mur lors du déplacement afin d'éviter les bavures sur la surface (lorsque la longueur de déplacement est supérieure au seuil de distance de déplacement)"
+    },
+    "reduce_fan_stop_start_freq": {
+      "label": "Ventilation toujours active",
+      "tooltip": "L'activation de ce réglage signifie que le ventilateur de refroidissement des pièces fonctionnera en continu à la vitesse minimale au lieu de s'arrêter afin de réduire la fréquence de démarrage et d'arrêt."
+    },
+    "reduce_infill_retraction_mode": {
+      "label": "Réduire la rétraction du remplissage",
+      "tooltip": "Contrôle si la rétraction est ignorée lors des déplacements dans la zone de remplissage. \"Auto\" active cette optimisation pour les filaments à faible adhérence métallique (par exemple, PLA) et la désactive pour les filaments à adhérence métallique moyenne/élevée (par exemple, PETG) afin d'éviter les artefacts de coulure. \"Activé\" ignore toujours la rétraction dans les zones de remplissage, quel que soit le type de filament. \"Désactivé\" rétracte toujours normalement.",
+      "enum_labels": [
+        "Désactivé",
+        "Auto",
+        "Activé"
+      ]
+    },
+    "required_nozzle_HRC": {
+      "label": "Buse HRC requise",
+      "tooltip": "Dureté HRC minimum de la buse requis pour imprimer le filament. Une valeur de 0 signifie qu'il n'y a pas de vérification de la dureté HRC de la buse."
+    },
+    "resolution": {
+      "label": "Résolution",
+      "tooltip": "Le chemin du G-code est généré après avoir simplifié le contour du modèle pour éviter d'avoir trop de ligne dans le fichier tranché. Des valeurs plus faibles signifient une résolution plus élevée et des temps de tranchage plus longs."
+    },
+    "resonance_avoidance": {
+      "label": "Évitement de la résonance",
+      "tooltip": "En réduisant la vitesse de la paroi externe pour éviter la zone de résonance de l'imprimante, les vibrations à la surface du modèle sont évitées.\nVeuillez désactiver cette option lors des tests de vibration."
+    },
+    "retract_before_wipe": {
+      "label": "Quantité de rétraction avant essuyage",
+      "tooltip": "La longueur de la rétraction rapide avant l'essuyage, relatif à la longueur de rétraction"
+    },
+    "retract_length_toolchange": {
+      "label": "Longueur"
+    },
+    "retract_lift_above": {
+      "label": "Z-hop à partir de",
+      "tooltip": "Le Z-hop ne sera effectif que si la valeur actuelle de Z est supérieur à cette valeur et inférieur au paramètre définissant la hauteur maximale du Z-hop"
+    },
+    "retract_lift_below": {
+      "label": "Z-hop jusqu'à",
+      "tooltip": "Si cette valeur est positive, le Z-hop ne sera effectif que lorsque Z se situera dans le rang de hauteur défini (à partir de X mm et jusqu'à X mm)"
+    },
+    "retract_restart_extra": {
+      "label": "Surplus de réinsertion",
+      "tooltip": "Lorsque la rétraction est compensée après le déplacement de déplacement, l'extrudeuse poussera cette quantité supplémentaire de filament. Ce réglage est rarement nécessaire."
+    },
+    "retract_restart_extra_toolchange": {
+      "label": "Surplus de réinsertion",
+      "tooltip": "Lorsque la rétraction est compensée après le changement d'outil, l'extrudeur poussera cette quantité supplémentaire de filament."
+    },
+    "retract_when_changing_layer": {
+      "label": "Rétracter lors d’un changement de couche",
+      "tooltip": "Forcer une rétraction lors d'un changement de couche"
+    },
+    "retraction_distances_when_cut": {
+      "label": "Distance de rétraction pour la coupe",
+      "tooltip": "Fonctionnalité expérimentale. Longueur de rétraction avant la coupe lors du changement de filament"
+    },
+    "retraction_distances_when_ec": {
+      "label": "Distance de rétraction lors du changement d'extrudeuse"
+    },
+    "retraction_length": {
+      "label": "Longueur",
+      "full_label": "Longueur de Rétraction",
+      "tooltip": "Une quantité de matériau est remontée dans l'extrudeur pour éviter le suintement lors d'un long déplacement. Régler à 0 pour désactiver la rétraction"
+    },
+    "retraction_minimum_travel": {
+      "label": "Seuil de distance parcourue",
+      "tooltip": "Ne rétracter que lorsque la distance parcourue est supérieure à ce seuil"
+    },
+    "retraction_speed": {
+      "label": "Vitesse de rétraction",
+      "full_label": "Vitesse de rétraction",
+      "tooltip": "Vitesse des rétractions"
+    },
+    "role_base_wipe_speed": {
+      "label": "Vitesse d'essuyage automatique",
+      "tooltip": "La vitesse d'essuyage est déterminée par la vitesse du rôle d'extrusion en cours. Par exemple, si une action d'essuyage est exécutée immédiatement après une extrusion de la paroi extérieure, la vitesse de l'extrusion de la paroi extérieure sera utilisée pour l'action d'essuyage."
+    },
+    "scan_first_layer": {
+      "label": "Numériser la première couche",
+      "tooltip": "Activez cette option pour permettre à la caméra de l'imprimante de vérifier la qualité de la première couche."
+    },
+    "scarf_angle_threshold": {
+      "label": "Seuil de l'angle d'application de l'écharpe",
+      "tooltip": "Cette option définit l'angle seuil pour appliquer une jointure en écharpe conditionnelle.\nSi l'angle de jointure à l'intérieur de la boucle périphérique dépasse cette valeur (indiquant l'absence d'angles vifs), une jointure en écharpe sera utilisé. La valeur par défaut est 155°."
+    },
+    "seam_gap": {
+      "label": "Écart de jointure",
+      "tooltip": "Afin de réduire la visibilité de la jointure dans une extrusion en boucle fermée, la boucle est interrompue et raccourcie d'une quantité spécifiée.\nCette quantité est exprimée en pourcentage du diamètre de la buse actuelle. La valeur par défaut de ce paramètre est 15."
+    },
+    "seam_placement_away_from_overhangs": {
+      "label": "Coutures éloignées des surplombs (expérimental)",
+      "tooltip": "S'assure de positionner les coutures à l'écart des surplombs pour les modes d'alignement et de renfort."
+    },
+    "seam_position": {
+      "label": "Position de la jointure",
+      "tooltip": "La position de départ pour imprimer chaque partie du mur extérieur",
+      "enum_labels": [
+        "La plus proche",
+        "Alignée",
+        "Arrière",
+        "Aléatoire"
+      ]
+    },
+    "seam_slope_conditional": {
+      "label": "Jointure en écharpe intelligente",
+      "tooltip": "Appliquez des jointures en écharpe uniquement sur des périmètres lisses là où les jointures traditionnelles ne masquent pas efficacement les angles vifs."
+    },
+    "seam_slope_entire_loop": {
+      "label": "Écharpe sur tout le mur",
+      "tooltip": "L’écharpe s’étend sur toute la longueur du mur."
+    },
+    "seam_slope_gap": {
+      "label": "Fente de l'écharpe",
+      "tooltip": "Afin de réduire la visibilité de la jointure en boucle fermée, les parois intérieure et extérieure sont raccourcies d'une certaine quantité."
+    },
+    "seam_slope_inner_walls": {
+      "label": "Joint en écharpe pour les murs intérieurs",
+      "tooltip": "Utiliser également une jointure en écharpe pour les murs intérieurs."
+    },
+    "seam_slope_min_length": {
+      "label": "Longueur d'écharpe",
+      "tooltip": "Longueur de l'écharpe La mise à zéro de ce paramètre désactive la jointure en écharpe."
+    },
+    "seam_slope_start_height": {
+      "label": "Hauteur de départ",
+      "tooltip": "Cette quantité peut être spécifiée en millimètres ou en pourcentage de la hauteur de la couche actuelle."
+    },
+    "seam_slope_steps": {
+      "label": "Pas d'écharpe",
+      "tooltip": "Nombre minimum de segments de chaque écharpe."
+    },
+    "seam_slope_type": {
+      "label": "Type de jointure de l'écharpe",
+      "tooltip": "Définit le type de jointure de l'écharpe pour ce filament. Ce réglage peut réduire la visibilité de la jointure.",
+      "enum_labels": [
+        "Aucun",
+        "Contour",
+        "Contour et trou"
+      ]
+    },
+    "silent_mode": {
+      "label": "Supporte le mode silencieux",
+      "tooltip": "Si la machine prend en charge le mode silencieux dans lequel la machine utilise une accélération plus faible pour imprimer"
+    },
+    "skeleton_infill_density": {
+      "label": "Densité de remplissage du squelette",
+      "tooltip": "La partie restante du contour du modèle après avoir retiré une certaine profondeur de la surface est appelée squelette. Ce paramètre est utilisé pour ajuster la densité de cette section. Lorsque deux régions ont les mêmes paramètres de remplissage mais des densités de squelette différentes, leurs zones de squelette développeront des sections qui se chevauchent. La valeur par défaut est la même que la densité de remplissage."
+    },
+    "skeleton_infill_line_width": {
+      "label": "Largeur de la ligne du squelette",
+      "tooltip": "Ajustez la largeur de ligne des tracés du squelette sélectionnés."
+    },
+    "skin_infill_density": {
+      "label": "Densité de remplissage de peau",
+      "tooltip": "La partie de la surface extérieure du modèle située dans une certaine plage de profondeur est appelée peau. Ce paramètre est utilisé pour ajuster la densité de cette section. Lorsque deux régions ont les mêmes paramètres de remplissage clairsemé mais des densités de peau différentes, cette zone ne sera pas divisée en deux régions distinctes. La valeur par défaut est la même que la densité de remplissage."
+    },
+    "skin_infill_depth": {
+      "label": "Profondeur de remplissage de la peau",
+      "tooltip": "Le paramètre définit la profondeur de la peau."
+    },
+    "skin_infill_line_width": {
+      "label": "Largeur de la ligne de peau",
+      "tooltip": "Ajustez la largeur de ligne des tracés de peau sélectionnés."
+    },
+    "skirt_distance": {
+      "label": "Distance jupe",
+      "tooltip": "Distance entre la jupe et le bord ou l'objet"
+    },
+    "skirt_height": {
+      "label": "Hauteur de la jupe",
+      "tooltip": "Nombre de couches de jupe, généralement une seule"
+    },
+    "skirt_loops": {
+      "label": "Boucles de jupe",
+      "full_label": "Boucles de jupe",
+      "tooltip": "Nombre de boucles pour la jupe. Zéro signifie désactiver la jupe"
+    },
+    "skirt_per_object": {
+      "label": "Jupe par objet",
+      "tooltip": "En mode d’impression séquentielle, générer une jupe indépendante autour de chaque objet. Si cette option est désactivée, une seule jupe est générée autour de tous les objets."
+    },
+    "slice_closing_radius": {
+      "label": "Rayon de fermeture du trou",
+      "tooltip": "Les fissures inférieures à 2 fois le rayon de fermeture de trou sont comblées lors du découpage à mailles triangulaires. L'opération de fermeture des espaces peut réduire la résolution finale d'impression. Il est donc conseillé de maintenir la valeur à un niveau raisonnablement bas."
+    },
+    "slicing_mode": {
+      "label": "Mode de tranchage",
+      "tooltip": "Utilisez « Pair-impair » pour les modèles d'avion 3DLabPrint. Utilisez « Fermer les trous » pour fermer tous les trous du modèle.",
+      "enum_labels": [
+        "Standard",
+        "Pair-impair",
+        "Fermez les trous"
+      ]
+    },
+    "slow_down_for_layer_cooling": {
+      "label": "Ralentir pour laisser refroidir les couches",
+      "tooltip": "Activez cette option pour ralentir la vitesse d'impression afin que le temps de couche final ne soit pas inférieur au seuil de temps de couche indiqué dans « Seuil de vitesse maximale du ventilateur » afin que la couche puisse être refroidie plus longtemps. Cela peut améliorer la qualité des détails fins"
+    },
+    "slow_down_layer_time": {
+      "label": "Temps de couche",
+      "tooltip": "La vitesse d'impression dans le G-code exporté sera ralentie lorsque le temps de couche calculé est plus court que cette valeur. Cela permet d'obtenir un meilleur refroidissement pour ces couches"
+    },
+    "slow_down_min_speed": {
+      "label": "Vitesse d'impression minimale",
+      "tooltip": "La vitesse d'impression minimale en cas de ralentissement pour refroidissement"
+    },
+    "slowdown_end_acc": {
+      "label": "Accélération à la hauteur finale"
+    },
+    "slowdown_end_height": {
+      "label": "Hauteur de fin",
+      "tooltip": "“Ending height” should be larger than “Starting height”, or the slowing down will not work!"
+    },
+    "slowdown_end_speed": {
+      "label": "Vitesse à la hauteur de fin"
+    },
+    "slowdown_start_acc": {
+      "label": "Accélération à la hauteur de départ"
+    },
+    "slowdown_start_height": {
+      "label": "Hauteur de départ",
+      "tooltip": "Hauteur de début de ralentissement"
+    },
+    "slowdown_start_speed": {
+      "label": "Vitesse à la hauteur de départ"
+    },
+    "small_perimeter_speed": {
+      "label": "Périmètres courts",
+      "tooltip": "Ce réglage affectera la vitesse des périmètres dont le rayon <= au seuil (ce sont généralement des trous). Si elle est exprimée en pourcentage (par exemple : 80 %), elle sera calculée sur la base du réglage de vitesse de la paroi extérieure ci-dessus. Réglez sur zéro pour le mode automatique."
+    },
+    "small_perimeter_threshold": {
+      "label": "Seuil périmètre court",
+      "tooltip": "Cela définit le seuil pour une petite longueur de périmètre. Le seuil par défaut est de 0 mm"
+    },
+    "smooth_coefficient": {
+      "label": "Coefficient de lissage",
+      "tooltip": "Plus le chiffre est petit, plus le chemin de transition de la vitesse est long. 0 signifie sans objet."
+    },
+    "smooth_speed_discontinuity_area": {
+      "label": "Zone de discontinuité de la vitesse",
+      "tooltip": "Ajouter la transition de vitesse entre les zones de discontinuité."
+    },
+    "solid_infill_filament": {
+      "label": "Filament de remplissage solide",
+      "tooltip": "Filament pour impression de remplissage solide"
+    },
+    "sparse_infill_acceleration": {
+      "label": "Remplissage",
+      "tooltip": "Accélération d'un remplissage interne. Si la valeur est exprimée en pourcentage (par exemple 100 %), elle sera calculée en fonction de l'accélération par défaut."
+    },
+    "sparse_infill_anchor": {
+      "label": "Longueur de l'ancre de remplissage",
+      "tooltip": "Cela relie une ligne de remplissage à un périmètre interne avec un court segment d'un périmètre supplémentaire. S'il est exprimé en pourcentage (exemple : 15%), il est calculé sur une faible largeur de ligne de remplissage. QIDI essaie de relier deux lignes de remplissage étroites à un court segment périmétrique. Si aucun segment de périmètre plus court que infill_anchor_max n'est trouvé, la ligne de remplissage est connectée à un segment de périmètre d'un seul côté et la longueur du segment de périmètre pris est limitée à ce paramètre, mais pas plus que anchor_length_max. Définissez ce paramètre sur zéro pour désactiver les périmètres d'ancrage connectés à une seule ligne de remplissage."
+    },
+    "sparse_infill_anchor_max": {
+      "label": "Longueur maximale de l'ancre de remplissage",
+      "tooltip": "Cela relie une ligne de remplissage à un périmètre interne avec un court segment d'un périmètre supplémentaire. S'il est exprimé en pourcentage (exemple : 15%), il est calculé sur une faible largeur de ligne de remplissage. QIDI essaie de relier deux lignes de remplissage étroites à un court segment périmétrique. Si aucun segment de périmètre plus court que ce paramètre n'est trouvé, la ligne de remplissage est connectée à un segment de périmètre d'un seul côté et la longueur du segment de périmètre pris est limitée à infill_anchor, mais pas plus que ce paramètre. Définissez ce paramètre sur zéro pour désactiver l'ancrage."
+    },
+    "sparse_infill_density": {
+      "label": "Densité de remplissage",
+      "tooltip": "Densité du remplissage interne, 100%% signifie plein"
+    },
+    "sparse_infill_filament": {
+      "label": "Filament de remplissage interne",
+      "tooltip": "Filament pour imprimer le remplissage."
+    },
+    "sparse_infill_lattice_angle_1": {
+      "label": "Angle de réseau 1",
+      "tooltip": "L'angle du premier ensemble d'éléments du réseau 2D dans la direction Z. Zéro correspond à la verticale."
+    },
+    "sparse_infill_lattice_angle_2": {
+      "label": "Angle de réseau 2",
+      "tooltip": "L'angle du second ensemble d'éléments du réseau 2D dans la direction Z. Zéro correspond à la verticale."
+    },
+    "sparse_infill_line_width": {
+      "label": "Remplissage",
+      "tooltip": "Largeur d'extrusion remplissage"
+    },
+    "sparse_infill_pattern": {
+      "label": "Motif de remplissage",
+      "tooltip": "Motif de ligne du remplissage interne",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne",
+        "Grille",
+        "Ligne",
+        "Cubique",
+        "Triangles",
+        "Tri-hexagone",
+        "Gyroïde",
+        "Nid d'abeille",
+        "Cubique Adaptatif",
+        "Rectiligne Aligné",
+        "Nid d'abeille 3D",
+        "Courbe de Hilbert",
+        "Spirale d'Archimède",
+        "Spirale Octagramme",
+        "Support Cubique",
+        "Lightning",
+        "Hachures Croisées",
+        "Zig Zag",
+        "Croix Zag",
+        "Zag Verrouillé",
+        "Réseau 2D"
+      ]
+    },
+    "sparse_infill_speed": {
+      "label": "Remplissage",
+      "tooltip": "Vitesse de remplissage"
+    },
+    "spiral_mode": {
+      "label": "Vase spirale",
+      "tooltip": "L'impression se fera de manière continue tout en élevant le Z, contrairement à l'impression classique couche par couche. Cela transformera un modèle solide en une impression à paroi unique sans remplissage et sans jointure."
+    },
+    "spiral_mode_max_xy_smoothing": {
+      "label": "Lissage Max XY",
+      "tooltip": "Distance maximale de déplacement des points dans l'axe XY pour tenter d'obtenir une spirale régulière. Si elle est exprimée en %, elle sera calculée sur le diamètre de la buse"
+    },
+    "spiral_mode_smooth": {
+      "label": "Spirale lisse",
+      "tooltip": "La spirale lisse atténue également les mouvements en X et en Y, ce qui permet d'éviter toute jointure visible, même dans les directions XY sur les murs qui ne sont pas verticaux."
+    },
+    "standby_temperature_delta": {
+      "label": "Variation de température"
+    },
+    "start_end_points": {
+      "label": "Points de départ et d'arrivée",
+      "tooltip": "Les points de debut et de fin qui vont de la zone du cutter à la goulotte."
+    },
+    "supertack_plate_temp": {
+      "label": "Autres couches",
+      "full_label": "Température du plateau",
+      "tooltip": "Il s'agit de la température du plateau pour toutes les couches à l'exception de la première. Une valeur à 0 signifie que ce filament ne peut pas être imprimé sur le plateau froid (\"Cool plate\")."
+    },
+    "supertack_plate_temp_initial_layer": {
+      "label": "1ère couche",
+      "full_label": "Température plateau première couche",
+      "tooltip": "Température du plateau pour la couche initiale. La valeur 0 signifie que le filament ne peut pas être imprimé sur la QIDI Cool Plate SuperTack"
+    },
+    "support_air_filtration": {
+      "label": "Amélioration filtration de l'air",
+      "tooltip": "Activez cette option si l'imprimante prend en charge l'amélioration de la filtration de l'air."
+    },
+    "support_angle": {
+      "label": "Angle du motif",
+      "tooltip": "Utilisez ce paramètre pour faire pivoter le motif de support sur le plan horizontal."
+    },
+    "support_base_pattern": {
+      "label": "Motif de base",
+      "tooltip": "Motif de ligne de support",
+      "enum_labels": [
+        "Défaut",
+        "Rectiligne",
+        "Grille rectiligne",
+        "Nid d'abeille",
+        "Lightning",
+        "Creux"
+      ]
+    },
+    "support_base_pattern_spacing": {
+      "label": "Espacement du motif de base",
+      "tooltip": "Espacement entre les lignes de support"
+    },
+    "support_bottom_interface_spacing": {
+      "label": "Espacement de l'interface inférieure",
+      "tooltip": "Espacement des lignes d'interface inférieures. Zéro signifie une interface solide"
+    },
+    "support_bottom_z_distance": {
+      "label": "Distance Z inférieure",
+      "tooltip": "L'espace Z entre l'interface du support inférieur et l'objet"
+    },
+    "support_box_temp_control": {
+      "label": "Température du boîtier de contrôle des supports"
+    },
+    "support_chamber_temp_control": {
+      "label": "Régulation de la Chambre",
+      "tooltip": "Cette option est activée si la machine supporte le contrôle de la température de la chambre"
+    },
+    "support_critical_regions_only": {
+      "label": "Ne supporter que les régions critiques",
+      "tooltip": "Créez un support uniquement pour les zones critiques notamment les pointes, les surplombs, etc."
+    },
+    "support_expansion": {
+      "label": "Expansion Normale du support",
+      "tooltip": "Augmenter (+) ou réduire (-) la portée horizontale du support normal"
+    },
+    "support_fast_purge_mode": {
+      "label": "Prise en charge du mode de purge rapide",
+      "tooltip": "Si cette imprimante prend en charge le mode de purge rapide avec température et multiplicateur optimisés."
+    },
+    "support_filament": {
+      "label": "Support/base du radeau",
+      "tooltip": "Filament pour imprimer les supports et radeaux. « Par défaut » signifie qu'aucun filament spécifique n'est utilisé comme support et que le filament actuel est utilisé"
+    },
+    "support_interface_bottom_layers": {
+      "label": "Couches d'interface inférieures",
+      "tooltip": "Nombre de couches d'interface inférieures"
+    },
+    "support_interface_filament": {
+      "label": "Support/base d'interface",
+      "tooltip": "Filament pour l'impression des interfaces de support. \"Défaut\" signifie qu'il n'y a pas de filament spécifique pour l'interface de support et que le filament actuel est utilisé"
+    },
+    "support_interface_loop_pattern": {
+      "label": "Utiliser un motif de boucle pour l'interface",
+      "tooltip": "Couvrir la couche de contact supérieure des supports avec des boucles. Désactivé par défaut."
+    },
+    "support_interface_not_for_body": {
+      "label": "Pas de filament d'interface pour la base",
+      "tooltip": "Dans la mesure du possible, évitez d'utiliser un filament d'interface de support pour imprimer la base de support."
+    },
+    "support_interface_pattern": {
+      "label": "Motif d'interface",
+      "tooltip": "Modèle de ligne de l'interface de support. Le motif par défaut de l'interface de support est entrelacé rectiligne",
+      "enum_labels": [
+        "Défaut",
+        "Rectiligne",
+        "Concentrique",
+        "Rectiligne Entrelacé",
+        "Grille"
+      ]
+    },
+    "support_interface_spacing": {
+      "label": "Espacement de l'interface supérieure",
+      "tooltip": "Espacement des lignes d'interface. Zéro signifie une interface solide. Et un espacement zéro est nécessaire pour accéder à l'option activer le lissage du support"
+    },
+    "support_interface_speed": {
+      "label": "Interface de support",
+      "tooltip": "Vitesse de l'interface des supports"
+    },
+    "support_interface_top_layers": {
+      "label": "Couches d'interface supérieures",
+      "tooltip": "Nombre de couches d'interface supérieures"
+    },
+    "support_ironing_direction": {
+      "label": "Direction du lissage de support",
+      "tooltip": "Angle de lissage qui sera l'angle entre le lissage et la surface supérieure"
+    },
+    "support_ironing_flow": {
+      "label": "Débit de lissage de support",
+      "tooltip": "La quantité de matière à extruder lors du lissage. La valeur est un pourcentage par rapport à la hauteur de couche, une valeur trop élevée mènerait à une sur-extrusion sur la surface."
+    },
+    "support_ironing_inset": {
+      "label": "Inset du lissage de support",
+      "tooltip": "La distance à respecter entre les bords de la ligne de repassage. 0 signifie sans objet."
+    },
+    "support_ironing_pattern": {
+      "label": "Motif de lissage de support",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne"
+      ]
+    },
+    "support_ironing_spacing": {
+      "label": "Espacement des lignes de lissage",
+      "tooltip": "La distance entre les lignes de lissage"
+    },
+    "support_ironing_speed": {
+      "label": "Vitesse du lissage de support",
+      "tooltip": "Vitesse d'impression des lignes de lissage"
+    },
+    "support_line_width": {
+      "label": "Supports",
+      "tooltip": "Largeur d'extrusion support"
+    },
+    "support_multi_bed_types": {
+      "label": "Support de plusieurs types de lits"
+    },
+    "support_object_first_layer_gap": {
+      "label": "Support/obje écart de première couche",
+      "tooltip": "Séparation XY entre un objet et son support au niveau de la première couche."
+    },
+    "support_object_xy_distance": {
+      "label": "Distance support/objet xy",
+      "tooltip": "Distance de séparation entre un objet et ses supports sur le plan XY"
+    },
+    "support_on_build_plate_only": {
+      "label": "Sur plateau uniquement",
+      "tooltip": "Ne pas créer de support sur la surface du modèle, mais uniquement sur la surface d'impression"
+    },
+    "support_remove_small_overhang": {
+      "label": "Éliminer les petits surplombs",
+      "tooltip": "Éliminer les petits porte-à-faux qui peuvent se passer de support."
+    },
+    "support_speed": {
+      "label": "Supports",
+      "tooltip": "Vitesse pour les supports"
+    },
+    "support_style": {
+      "label": "Style",
+      "tooltip": "Style et forme du support. Pour un support normal, la projection des supports dans une grille régulière créera des supports plus stables (par défaut), tandis que des tours de support serrées permettront d'économiser du matériau et de réduire les cicatrices de l'objet.\nPour les supports arborescents, le style mince fusionnera les branches de manière plus agressive et économisera beaucoup de matériau, le style fort créera une structure de support plus grande et plus solide et utilisera plus de matériaux, tandis que le style hybride est une combinaison de support arborescent mince et de support normal avec des nœuds normaux sous de grands surplombs plats. Le style organique produit une structure arborescente de forme plus organique et moins d'interfaces, ce qui facilite son enlèvement. Le style par défaut est l'arbre organique dans la plupart des cas, et l'arbre hybride si la hauteur de couche adaptative ou l'interface soluble est activée.",
+      "enum_labels": [
+        "Défaut",
+        "Grille",
+        "Ajusté",
+        "Arborescent Fin",
+        "Arborescent Fort",
+        "Arborescent Hybride",
+        "Arborescent"
+      ]
+    },
+    "support_threshold_angle": {
+      "label": "Angle de seuil",
+      "tooltip": "Un support sera généré pour les surplombs dont l'angle d'inclinaison est inférieur au seuil."
+    },
+    "support_top_z_distance": {
+      "label": "Distance Z supérieure",
+      "tooltip": "L'espace Z entre l'interface des supports et l'objet"
+    },
+    "support_type": {
+      "label": "Type",
+      "tooltip": "Classiques (auto) et Arborescents (auto) sont utilisés pour générer les supports automatiquement. Si vous sélectionnez Classiques (manuel) ou Arborescents (manuel), seuls les support forcés sont générés",
+      "enum_labels": [
+        "Classiques (auto)",
+        "Arborescents (auto)",
+        "Classiques (manuel)",
+        "Arborescents (manuel)"
+      ]
+    },
+    "symmetric_infill_y_axis": {
+      "label": "Remplissage symétrique axe y",
+      "tooltip": "Si le modèle comporte deux parties symétriques par rapport à l'axe y, et que vous souhaitez que ces parties aient des textures symétriques, cliquez sur cette option sur l'une des parties."
+    },
+    "temperature_vitrification": {
+      "label": "T°C de ramollissement",
+      "tooltip": "Le matériau ramollit à cette température, donc lorsque la température du plateau est égale ou supérieure, il est fortement recommandé d'ouvrir la porte avant et/ou de retirer la vitre supérieure pour éviter les obstructions. Avertissement : Avec le refroidisseur polaire activé, maintenez la température de la chambre PLA ≤45°C pour garantir la qualité d'impression et éviter les problèmes de filament."
+    },
+    "template_custom_gcode": {
+      "label": "G-code personnalisé",
+      "tooltip": "Ce G-code sera utilisé comme code personnalisé"
+    },
+    "textured_plate_temp": {
+      "label": "Autres couches",
+      "full_label": "Température du plateau",
+      "tooltip": "Température du lit après la première couche. 0 signifie que le filament n'est pas supporté par la plaque Textured PEI Plate."
+    },
+    "textured_plate_temp_initial_layer": {
+      "label": "1ère couche",
+      "full_label": "Température plateau première couche",
+      "tooltip": "La température du lit à la première couche. La valeur 0 signifie que le filament n'est pas supporté sur la plaque Textured PEI Plate."
+    },
+    "thick_bridges": {
+      "label": "Ponts épais",
+      "tooltip": "Si activé, les ponts sont plus fiables, peuvent couvrir de plus longues distances, mais leur apparence peut être dégradée. S'ils sont désactivés, les ponts ont une meilleure apparence mais sont fiables uniquement pour les courtes distances."
+    },
+    "thumbnail_size": {
+      "label": "Vignettes G-code",
+      "tooltip": "Tailles des images à enregistrer dans des fichiers .gcode et .sl1 / .sl1s, dans le format suivant : \"XxY, XxY, ...\""
+    },
+    "thumbnails_formats": {
+      "label": "Format des miniatures G-code",
+      "tooltip": "Format des miniatures G-code : PNG pour la meilleure qualité, JPG pour la taille la plus petite"
+    },
+    "time_lapse_gcode": {
+      "label": "G-cde Timelapse"
+    },
+    "timelapse_type": {
+      "label": "Timelapse",
+      "tooltip": "Si le mode fluide ou traditionnel est sélectionné, une vidéo en timelapse sera générée pour chaque impression. À chaque couche imprimée, un instantané est pris avec la caméra intégrée. Tous ces instantanés seront assemblés dans une vidéo timelapse une fois l'impression terminée. Si le mode lisse est sélectionné, l'extrudeur se déplace vers la goulotte d'évacuation à chaque couche imprimée, puis prend un cliché. Étant donné que le filament fondu peut s'échapper de la buse pendant la prise de vue, une tour d'amorçage est requise en mode lisse pour essuyer la buse.",
+      "enum_labels": [
+        "Traditionnel",
+        "Lisse"
+      ]
+    },
+    "top_area_threshold": {
+      "label": "Seuil de surface supérieure",
+      "tooltip": "Largeur minimale des zones supérieures en pourcentage de la largeur de la ligne de périmètre."
+    },
+    "top_color_penetration_layers": {
+      "label": "Couches de pénétration de la peinture supérieure",
+      "tooltip": "Il s'agit du nombre de couches de pénétration de la peinture supérieure."
+    },
+    "top_one_wall_type": {
+      "label": "Un seul mur sur les surfaces supérieures",
+      "tooltip": "N'utilisez qu'un seul mur sur une surface supérieure plane pour donner plus d'espace au motif de remplissage supérieur. Peut être appliqué sur la surface la plus haute ou sur toutes les surfaces supérieures",
+      "enum_labels": [
+        "Désactiver",
+        "Surfaces Sup.",
+        "Surface la plus haute"
+      ]
+    },
+    "top_shell_layers": {
+      "label": "Couches supérieures",
+      "full_label": "Couches supérieures solides",
+      "tooltip": "Il s'agit du nombre de couches solides de la coque supérieure, y compris la couche de surface supérieure. Lorsque l'épaisseur calculée par cette valeur est plus fine que l'épaisseur de la coque supérieure, les couches de la coque supérieure seront augmentées"
+    },
+    "top_shell_thickness": {
+      "label": "Épaisseur coque sup.",
+      "full_label": "Épaisseur coque sup.",
+      "tooltip": "Le nombre de couches solides supérieures est augmenté lors du découpage si l'épaisseur calculée par les couches de coque supérieures est inférieure à cette valeur. Cela peut éviter d'avoir une coque trop fine lorsque la hauteur de couche est faible. 0 signifie que ce paramètre est désactivé et que l'épaisseur de la coque supérieure est absolument déterminée par les couches de coque supérieures"
+    },
+    "top_solid_infill_flow_ratio": {
+      "label": "Débit sur la surface supérieure",
+      "tooltip": "Ce facteur affecte la quantité de matériau pour le remplissage solide supérieur. Vous pouvez le diminuer légèrement pour obtenir une finition de surface lisse."
+    },
+    "top_surface_acceleration": {
+      "label": "Surface supérieure",
+      "tooltip": "Il s'agit de l'accélération de la surface supérieure du remplissage. Utiliser une valeur plus petite pourrait améliorer la qualité de la surface supérieure."
+    },
+    "top_surface_density": {
+      "label": "Densité de la surface supérieure",
+      "tooltip": "Densité du remplissage de la surface supérieure, 100 % signifie une couche supérieure entièrement solide. Des valeurs plus basses créent une surface supérieure texturée, à 0 %, seules les parois sont créées à la couche supérieure. Destiné à des fins esthétiques ou fonctionnelles, pas pour corriger des problèmes tels que la surextrusion."
+    },
+    "top_surface_jerk": {
+      "label": "Surface supérieure",
+      "tooltip": "Mouvements brusques surfaces supérieures"
+    },
+    "top_surface_line_width": {
+      "label": "Surface supérieure",
+      "tooltip": "Largeur d'extrusion surfaces supérieures"
+    },
+    "top_surface_pattern": {
+      "label": "Motif couche supérieure",
+      "tooltip": "Motif de ligne du remplissage de la surface supérieure",
+      "enum_labels": [
+        "Concentrique",
+        "Rectiligne",
+        "Monotone",
+        "Ligne monotone",
+        "Rectiligne Aligné",
+        "Courbe de Hilbert",
+        "Spirale d'Archimède",
+        "Spirale Octagramme"
+      ]
+    },
+    "top_surface_speed": {
+      "label": "Surface supérieure",
+      "tooltip": "Vitesse de remplissage de la surface supérieure qui est solide"
+    },
+    "top_z_overrides_xy_distance": {
+      "label": "Z a la priorité sur X/Y",
+      "tooltip": "Lorsque la distance Z supérieure a la priorité sur la distance support/objet XY, il est prioritaire de s'assurer que les supports sont générés sous les porte-à-faux, et un espace de la même taille que la distance Z supérieure est laissé avec le modèle. Dans le cas inverse, l'écart entre les supports et le modèle suit toujours la distance support/objet XY. Il est recommandé d'activer cette option uniquement lors de l'utilisation des supports Arborescents Hybrides."
+    },
+    "travel_acceleration": {
+      "label": "Déplacement",
+      "tooltip": "L'accélération du déplacement à l'exception de la couche initiale"
+    },
+    "travel_jerk": {
+      "label": "Déplacement",
+      "tooltip": "Mouvements brusques déplacements"
+    },
+    "travel_short_distance_acceleration": {
+      "label": "Déplacement court",
+      "tooltip": "Accélération utilisée pour les déplacements courts à proximité des périmètres externes. Les déplacements courts sont des mouvements dont la longueur est inférieure à la distance minimale de déplacement définie pour la rétraction.\n\nDes valeurs plus faibles (par exemple 250 à 500 mm/s²) permettent de réduire les artéfacts de résonance sur les angles vifs, sans impact significatif sur le temps d’impression.\n\nRégler sur 0 pour désactiver (utilise l’accélération normale des déplacements)."
+    },
+    "travel_speed": {
+      "label": "Déplacement",
+      "tooltip": "Vitesse de déplacement plus rapide et sans extrusion"
+    },
+    "tree_support_branch_angle": {
+      "label": "Angle de la branche",
+      "tooltip": "Ce paramètre détermine l'angle de surplomb maximum que les branches du support de l'arbre sont autorisées à faire. Si l'angle est augmenté, les branches peuvent être imprimées plus horizontalement, ce qui leur permet d'atteindre une plus grande distance."
+    },
+    "tree_support_branch_diameter": {
+      "label": "Diamètre de la branche",
+      "tooltip": "Ce paramètre détermine le diamètre initial des nœuds de support."
+    },
+    "tree_support_branch_diameter_angle": {
+      "label": "Angle du diamètre de la branche",
+      "tooltip": "L'angle du diamètre des branches lorsqu'elles deviennent progressivement plus épaisses vers le bas. Un angle de 0 signifie que les branches ont une épaisseur uniforme sur toute leur longueur. Un angle un peu plus prononcé peut augmenter la stabilité du support de l'arbre."
+    },
+    "tree_support_branch_distance": {
+      "label": "Distance entre les branches",
+      "tooltip": "Ce paramètre détermine la distance entre les nœuds de support arborescents voisins."
+    },
+    "tree_support_wall_count": {
+      "label": "Parois des supports",
+      "tooltip": "Ce paramètre spécifie le nombre de parois de support comprises entre [-1,2]. -1 signifie automatique et 0 signifie l'activation du mode de remplissage uniquement lorsque le support est suffisamment épais."
+    },
+    "upward_compatible_machine": {
+      "label": "machine à compatibilité ascendante"
+    },
+    "use_firmware_retraction": {
+      "label": "Utiliser la rétraction du firmware",
+      "tooltip": "Convertir la rétraction en G-code G10 et G11"
+    },
+    "use_relative_e_distances": {
+      "label": "Utiliser des distances E relatives",
+      "tooltip": "Si votre firmware nécessite des valeurs E relatives cochez cette case, sinon laissez-la décochée. Il faut utiliser la distance E relative pour les imprimantes QIDI."
+    },
+    "vertical_shell_speed": {
+      "label": "Vitesse verticale de la coquille",
+      "tooltip": "Vitesse pour les coques verticales avec des zones de surplomb. Si elle est exprimée en pourcentage (par exemple : 80%), elle sera calculée sur la vitesse du remplissage interne solide au-dessus de la vitesse de la coque"
+    },
+    "volumetric_speed_coefficients": {
+      "label": "Coefficients multinomiaux de la vitesse volumétrique maximale"
+    },
+    "wall_distribution_count": {
+      "label": "Nombre de distributions murales",
+      "tooltip": "Nombre de murs, comptés à partir du centre, sur lesquels la variation doit être répartie. Des valeurs plus faibles signifient que la largeur des parois extérieures ne change pas"
+    },
+    "wall_filament": {
+      "label": "Filament des parois",
+      "tooltip": "Filament pour imprimer les parois"
+    },
+    "wall_generator": {
+      "label": "Générateur de mur",
+      "tooltip": "Le générateur de murs classique produit des murs avec une largeur d'extrusion constante,  les zones très fines seront remplies. Le générateur Arachne produit des murs avec une largeur d'extrusion variable.",
+      "enum_labels": [
+        "Classique",
+        "Arachné"
+      ]
+    },
+    "wall_loops": {
+      "label": "Nombre de parois",
+      "tooltip": "Nombre de murs de chaque couche"
+    },
+    "wall_sequence": {
+      "label": "Ordre des murs",
+      "tooltip": "Séquence d'impression des murs intérieurs et extérieurs. ",
+      "enum_labels": [
+        "int/ ext",
+        "ext./int.",
+        "int/ ext/ int"
+      ]
+    },
+    "wall_transition_angle": {
+      "label": "Angle seuil de transition du mur",
+      "tooltip": "Quand créer des transitions entre les nombres pairs et impairs de murs. Une forme cunéiforme dont l'angle est supérieur à ce paramètre n'aura pas de transitions et aucun mur ne sera imprimé au centre pour remplir l'espace restant. En réduisant ce paramètre, vous réduisez le nombre et la longueur de ces murs centraux, mais vous risquez de laisser des vides ou de surextruder les murs."
+    },
+    "wall_transition_filter_deviation": {
+      "label": "Marge filtre de transition de mur",
+      "tooltip": "Empêchez les allers-retours entre un mur supplémentaire et un mur de moins. Cette marge étend la plage de largeurs d'extrusion qui suit jusqu'à [Largeur de paroi minimale - marge, 2* Largeur de paroi minimale + marge]. L'augmentation de cette marge réduit le nombre de transitions, ce qui réduit le nombre de démarrages/arrêts d'extrusion et le temps de trajet. Cependant, une variation importante de la largeur d'extrusion peut entraîner des problèmes de sous-extrusion ou de surextrusion. Il est exprimé en pourcentage par rapport au diamètre de la buse"
+    },
+    "wall_transition_length": {
+      "label": "Longueur de la transition murale",
+      "tooltip": "Lorsque vous passez d'un nombre différent de murs à un autre lorsque la pièce s'amincit, un certain espace est alloué pour séparer ou joindre les segments du mur. Il est exprimé en pourcentage par rapport au diamètre de la buse."
+    },
+    "wipe": {
+      "label": "Essuyer lors des rétractions",
+      "tooltip": "Déplacez la buse le long de la dernière trajectoire d'extrusion lors de la rétraction pour nettoyer le matériau qui fuit sur la buse. Cela permet de minimiser les taches lors de l'impression de nouvelles pièces après un voyage."
+    },
+    "wipe_distance": {
+      "label": "Distance d'Essuyage",
+      "tooltip": "Décrivez la durée pendant laquelle la buse se déplacera le long de la dernière trajectoire lors de la rétraction"
+    },
+    "wipe_speed": {
+      "label": "Vitesse d'essuyage",
+      "tooltip": "La vitesse d'essuyage est déterminée par le paramètre de vitesse spécifié dans ce paramètre. Si la valeur est exprimée en pourcentage (par exemple 80%), elle sera calculée sur la base du réglage de la vitesse de déplacement ci-dessus. La valeur par défaut de ce paramètre est 80%."
+    },
+    "wrapping_detection_gcode": {
+      "label": "G-code de détection d'encrassement"
+    },
+    "wrapping_detection_layers": {
+      "label": "Couches de détection d'encrassement",
+      "tooltip": "Couches de détection d'encrassement."
+    },
+    "wrapping_exclude_area": {
+      "label": "Zone d’exclusion de palpage pour la détection d’agglutination",
+      "tooltip": "Zone d’exclusion de palpage pour la détection d’agglutination."
+    },
+    "xy_contour_compensation": {
+      "label": "Compensation de contour X-Y",
+      "tooltip": "Le contour de l'objet sera agrandi ou réduit dans le plan XY selon la valeur configurée. Une valeur positive agrandit le contour alors qu'une valeur négative le réduit. Cette fonction est utilisée pour ajuster légèrement la taille lorsque l'objet présente des problèmes d'assemblage."
+    },
+    "xy_hole_compensation": {
+      "label": "Compensation de trou X-Y",
+      "tooltip": "Les trous de l'objet seront agrandis ou rétrécis dans le plan XY selon la valeur configurée. Une valeur positive agrandit les trous alors qu'une valeur négative les réduits. Cette fonction est utilisée pour ajuster légèrement la taille lorsque l'objet présente des problèmes d'assemblage."
+    },
+    "z_direction_outwall_speed_continuous": {
+      "label": "Lissage de la vitesse de la paroi le long de Z(expérimental)",
+      "tooltip": "Lissage de la vitesse de la paroi extérieure dans la direction Z pour obtenir une meilleure qualité de surface. Le temps d'impression augmente. Ce mode ne fonctionne pas en mode vase spirale."
+    },
+    "z_hop": {
+      "label": "Levée Z lors de rétraction",
+      "tooltip": "Chaque fois qu'il y a une rétraction, la buse est légèrement soulevée pour créer un espace entre la buse et l'impression. Cela empêche la buse de toucher l'impression lors des déplacements. L'utilisation d'un Z-hop en mode Spirale peut empêcher le stringing."
+    },
+    "z_hop_types": {
+      "label": "Type de Z Hop",
+      "enum_labels": [
+        "Auto",
+        "Normal",
+        "Pente",
+        "Spirale"
+      ]
+    }
+  },
+  "ui": {
+    "Acceleration": "Accélération",
+    "Acceleration limitation": "Limitation d'accélération",
+    "Accessory": "Accessoire",
+    "Advanced": "Avancé",
+    "Auxiliary part cooling fan": "Ventilateur auxiliaire",
+    "Basic information": "Informations de base",
+    "Bed adhension": "Adhérence au lit",
+    "Change filament G-code": "Changer le G-code du filament",
+    "Clumping Detection G-code": "G-code de Détection d'Encrassement",
+    "Cooling": "Refroidissement",
+    "Exhaust fan": "Ventilateur d'extraction",
+    "Extruder": "Extrudeur",
+    "Extruder Clearance": "Dégagement de l'extrudeur",
+    "Filament": "Filament",
+    "Filament end G-code": "G-code de fin de filament",
+    "Filament scarf seam settings": "Paramètres de jointure en écharpe de filament",
+    "Filament start G-code": "G-code de démarrage du filament",
+    "Flush options": "Options de purge",
+    "G-code output": "Sortie G-code",
+    "Initial layer speed": "Vitesse première couche",
+    "Ironing": "Lissage",
+    "Jerk limitation": "Limitation des secousses",
+    "Jerk(XY)": "Jerk (XY)",
+    "Layer change G-code": "G-code de changement de couche",
+    "Layer height": "Hauteur de couche",
+    "Layer height limits": "Limites de hauteur de couche",
+    "Line width": "Largeur d'extrusion",
+    "Machine end G-code": "G-code de fin de machine",
+    "Machine gcode": "G-code machine",
+    "Machine start G-code": "G-code de début de la machine",
+    "Motion ability": "Capacité de mouvement",
+    "Notes": "Notes",
+    "Other layers speed": "Autres couches",
+    "Others": "Autre",
+    "Part cooling fan": "Ventilateur de pièce",
+    "Pause G-code": "G-code de Pause",
+    "Position": "Emplacement",
+    "Post-processing scripts": "Scripts de post-traitement",
+    "Precision": "Précision",
+    "Prime tower": "Tour de nettoyage",
+    "Print temperature": "Température d'impression",
+    "Printable space": "Espace imprimable",
+    "Printing by object G-code": "G-code en Impression par object",
+    "Quality": "Qualité",
+    "Raft": "Radeau",
+    "Resonance avoidance": "Évitement de la résonance",
+    "Retraction": "Rétraction",
+    "Retraction when switching material": "Rétraction lors du changement de matériau",
+    "Seam": "Jointure",
+    "Setting Overrides": "Forçage des réglages",
+    "Sparse infill": "Remplissage",
+    "Special mode": "Mode spécial",
+    "Speed": "Vitesse",
+    "Speed limitation": "Limitation de vitesse",
+    "Strength": "Résistance",
+    "Support": "Supports",
+    "Support filament": "Filament de support",
+    "Support ironing": "Lissage de support",
+    "Template Custom G-code": "Modèle G-code personnalisé",
+    "Time lapse G-code": "G-cde Timelapse",
+    "Top/bottom shells": "Surfaces sup./inf.",
+    "Travel speed": "Vitesse de déplacement",
+    "Tree Support": "Soutien aux arbres",
+    "Volumetric speed limitation": "Limitation de vitesse volumétrique",
+    "Wall generator": "Générateur de mur",
+    "Walls": "Parois"
+  }
+}

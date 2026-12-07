@@ -50,6 +50,13 @@ SUPPORTED_SLICERS = {
             "master",
         )
     },
+    'QIDIStudio': {
+        'toggle_print_fff_options': (
+            "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/{}/src/slic3r/GUI/ConfigManipulation.cpp",
+            "ConfigManipulation::toggle_print_fff_options",
+            "main",
+        )
+    },
 }
 
 # Where each slicer maps its C++ enum members to config strings (s_keys_map_<Enum>).
@@ -62,6 +69,7 @@ ENUM_KEY_SOURCES = {
     'BambuStudio': ("https://raw.githubusercontent.com/bambulab/BambuStudio/{}/src/libslic3r/PrintConfig.cpp",),
     'ElegooSlicer': ("https://raw.githubusercontent.com/ELEGOO-3D/ElegooSlicer/{}/src/libslic3r/PrintConfig.cpp",),
     'CrealityPrint': ("https://raw.githubusercontent.com/CrealityOfficial/CrealityPrint/{}/src/libslic3r/PrintConfig.cpp",),
+    'QIDIStudio': ("https://raw.githubusercontent.com/QIDITECH/QIDIStudio/{}/src/libslic3r/PrintConfig.cpp",),
 }
 
 # These capabilities are upstream printer-resource metadata, not slicer settings.

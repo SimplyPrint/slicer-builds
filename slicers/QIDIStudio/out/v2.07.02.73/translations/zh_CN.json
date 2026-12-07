@@ -1,0 +1,2418 @@
+{
+  "schema_version": 1,
+  "locale": "zh_CN",
+  "source_locale": "en",
+  "messages": {},
+  "settings": {
+    "activate_air_filtration": {
+      "label": "空气过滤增强",
+      "tooltip": "激活后获得更好的过滤效果"
+    },
+    "additional_cooling_fan_speed": {
+      "label": "风扇速度",
+      "tooltip": "辅助部件冷却风扇的转速。辅助部件冷却风扇将一直运行在该速度，除了设置的无需冷却的前若干层"
+    },
+    "additional_cooling_fan_speed_unseal": {
+      "label": "未密封风扇速度",
+      "tooltip": "未密封状态下辅助零件冷却风扇的速度。在打印过程中，除了由无冷却层定义的前几层外，辅助风扇将以此速度运行。"
+    },
+    "additional_fan_full_speed_layer": {
+      "label": "满速风扇在",
+      "tooltip": "辅助风扇转速将从”起始层“风扇线性递增至层的全风扇转速。“全风扇速度层”如果低于“初始层”，则将被忽略，此时风扇将在”起始层“ + 1层处以全风扇转速运行。"
+    },
+    "alternate_extra_wall": {
+      "label": "交替额外墙层",
+      "tooltip": "在奇数层额外增加一圈墙，以增强层间结合与零件强度，同时避免全程使用额外墙层所带来的耗材与时间成本。"
+    },
+    "apply_scarf_seam_on_circles": {
+      "label": "在补偿的圆形上应用斜拼接缝",
+      "tooltip": "应用斜拼接缝以获得更准确的尺寸"
+    },
+    "auxiliary_fan": {
+      "label": "辅助部件冷却风扇",
+      "tooltip": "如果机器有辅助部件冷却风扇，勾选该选项"
+    },
+    "avoid_crossing_wall_includes_support": {
+      "label": "避免跨越外墙-包含支撑",
+      "tooltip": "避免跨越外墙的时候，包含支撑。"
+    },
+    "bed_custom_model": {
+      "label": "自定义热床模型"
+    },
+    "bed_custom_texture": {
+      "label": "自定义热床纹理"
+    },
+    "bed_exclude_area": {
+      "label": "不可打印区域",
+      "tooltip": "XY平面上的不可打印区域。例如，X1系列打印机在换料过程中，会使用左前角区域来切断耗材丝。这个多边形区域由以下格式的点表示：“XxY，XxY，…”"
+    },
+    "bed_temperature_formula": {
+      "label": "热床温度类型",
+      "tooltip": "此选项决定切片时热床温度的设置方式：根据第一个耗材的温度或打印材料中的最高温度。",
+      "enum_labels": [
+        "依据首个材料",
+        "依据最高温"
+      ]
+    },
+    "before_layer_change_gcode": {
+      "label": "换层前G-code",
+      "tooltip": "在每次换层抬升z高度之前插入这段G-code"
+    },
+    "best_object_pos": {
+      "label": "最佳对象位置",
+      "tooltip": "相对于热床尺寸的最佳自动摆放位置，范围为[0,1]。"
+    },
+    "bottom_color_penetration_layers": {
+      "label": "底部涂色渗透层数",
+      "tooltip": "底部涂色渗透的层数。"
+    },
+    "bottom_shell_layers": {
+      "label": "底部壳体层数",
+      "full_label": "底部壳体层数",
+      "tooltip": "底部壳体实心层层数，包括底面。当由该层数计算的厚度小于底部壳体厚度，切片时会增加底部壳体的层数"
+    },
+    "bottom_shell_thickness": {
+      "label": "底部壳体厚度",
+      "full_label": "底部壳体厚度",
+      "tooltip": "如果由底部壳体层数算出的厚度小于这个数值，那么切片时将自动增加底部壳体层数。这能够避免当层高很小时，底部壳体过薄。0表示关闭这个设置，同时底部壳体的厚度完全由底部壳体层数决定"
+    },
+    "bottom_surface_density": {
+      "label": "底面密度",
+      "tooltip": "底面的填充密度，100%%表示底面为完全实心填充。较低数值会产生纹理化的底面，旨在满足美观或功能需求，而非用于修复诸如过度挤出等问题。警告：降低此值可能会负面影响打印平台附着性。"
+    },
+    "bottom_surface_pattern": {
+      "label": "底面图案",
+      "tooltip": "除了桥接外的底面填充的走线图案",
+      "enum_labels": [
+        "同心",
+        "直线",
+        "单调",
+        "单调线",
+        "直线排列",
+        "希尔伯特曲线",
+        "阿基米德螺旋",
+        "八角螺旋"
+      ]
+    },
+    "box_temperature": {
+      "label": "盒子温度",
+      "full_label": "盒子温度",
+      "tooltip": "设置打印过程中的盒子温度，设为0（表示关闭）"
+    },
+    "box_temperature_range_high": {
+      "label": "最大"
+    },
+    "box_temperature_range_low": {
+      "label": "最小"
+    },
+    "bridge_angle": {
+      "label": "桥接方向",
+      "tooltip": "搭桥角度覆盖。如果设置为零，该角度将自动计算。否则外部的桥接将用提供的值。180°表示0度。"
+    },
+    "bridge_flow": {
+      "label": "桥接流量",
+      "tooltip": "稍微减小这个数值（比如0.9）可以减小桥接的材料量，来改善下垂。"
+    },
+    "bridge_no_support": {
+      "label": "不支撑桥接",
+      "tooltip": "不对整个桥接面进行支撑，否则支撑体会很大。不是很长的桥接通常可以无支撑直接打印。"
+    },
+    "bridge_speed": {
+      "label": "桥接",
+      "tooltip": "桥接和完全悬空的外墙的打印速度"
+    },
+    "brim_object_gap": {
+      "label": "Brim与模型的间隙",
+      "tooltip": "在brim和模型之间设置间隙，能够让brim更容易剥离"
+    },
+    "brim_type": {
+      "label": "Brim类型",
+      "tooltip": "该参数控制在模型的外侧和/或内侧生成brim。自动是指自动分析和计算边框的宽度。",
+      "enum_labels": [
+        "自动",
+        "绘制",
+        "仅外侧",
+        "仅内侧",
+        "内侧和外侧",
+        "无brim"
+      ]
+    },
+    "brim_width": {
+      "label": "Brim宽度",
+      "tooltip": "从模型到最外圈brim走线的距离"
+    },
+    "chamber_temperatures": {
+      "label": "腔体温度",
+      "full_label": "腔体温度",
+      "tooltip": "更高的腔温可以帮助抑制或减少翘曲，同时可能会提高高温材料（如ABS、ASA、PC、PA等）的层间粘合强度。与此同时，ABS和ASA的空气过滤性能会变差。而对于PLA、PETG、TPU、PVA等低温材料，为了避免堵塞，实际的腔温不应该过高，因此强烈建议使用0（表示关闭）。"
+    },
+    "change_filament_gcode": {
+      "label": "耗材丝更换G-code",
+      "tooltip": "换料时插入的G-code，包括T命令。"
+    },
+    "circle_compensation_manual_offset": {
+      "label": "用户自设定补偿",
+      "tooltip": "如果您需要更紧或者更松的装配，请调整这个参数。该参数为正时表示装配调松，反之调紧"
+    },
+    "close_additional_fan_first_x_layers": {
+      "label": "在最初的",
+      "tooltip": "为起始几层设置特殊的辅助冷却风扇速度。"
+    },
+    "close_fan_the_first_x_layers": {
+      "label": "在最初的",
+      "tooltip": "为前几层设置专用冷却风扇。首层的部件冷却风扇通常关闭，以获得更好的打印平台附着力，同时用于自动冷却功能"
+    },
+    "compatible_printers": {
+      "label": "兼容的机器"
+    },
+    "compatible_printers_condition": {
+      "label": "兼容的机器的条件"
+    },
+    "compatible_prints": {
+      "label": "兼容的切片配置"
+    },
+    "compatible_prints_condition": {
+      "label": "兼容的切片配置的条件"
+    },
+    "complete_print_exhaust_fan_speed": {
+      "label": "风扇速度",
+      "tooltip": "打印完成后排风扇的速度。"
+    },
+    "cool_plate_temp": {
+      "label": "其它层",
+      "full_label": "床温",
+      "tooltip": "非首层热床温度。0值表示这个耗材丝不支持低温打印热床"
+    },
+    "cool_plate_temp_initial_layer": {
+      "label": "首层",
+      "full_label": "首层床温",
+      "tooltip": "首层热床温度。0值表示这个耗材丝不支持低温打印热床"
+    },
+    "cooling_filter_enabled": {
+      "label": "开启冷却过滤",
+      "tooltip": "开启该功能后，当腔温过高时，会自动关闭过滤以提高冷却效果"
+    },
+    "cooling_perimeter_transition_distance": {
+      "label": "外围过渡距离",
+      "tooltip": "在放慢周边结束前，逐渐恢复原始打印速度的距离（单位：毫米）。这减少了从减速特征过渡到快速外部周边打印时的质量问题。\n\n仅当选择“表面均匀”冷却逻辑时适用。\n推荐值：5-10毫米。设置为0则禁用。"
+    },
+    "cooling_slowdown_logic": {
+      "label": "冷却减速逻辑",
+      "tooltip": "确定当未达到最小层时间时打印机如何减速。\n\n“均匀冷却”会使所有打印特征等速减速（当前默认行为）。\n\n“一致表面”优先减慢填充和内部轮廓的速度，保留外部轮廓速度，以在光滑的耗材上获得更好的表面效果。这有助于减少垂直细纹（VFA），并保持表面光泽的一致性。",
+      "enum_labels": [
+        "均匀冷却",
+        "表面一致性"
+      ]
+    },
+    "curr_bed_type": {
+      "label": "打印板类型",
+      "tooltip": "打印机所支持的打印板类型",
+      "enum_labels": [
+        "低温打印板",
+        "工程材料打印板",
+        "光面PEI打印板 / 高温打印板",
+        "纹理PEI打印板",
+        "增稳低温打印板"
+      ]
+    },
+    "default_acceleration": {
+      "label": "普通打印",
+      "tooltip": "除首层之外的默认的打印和空驶的加速度"
+    },
+    "default_filament_colour": {
+      "label": "默认颜色",
+      "tooltip": "默认材料颜色"
+    },
+    "default_filament_profile": {
+      "label": "默认耗材配置",
+      "tooltip": "该机器配置的默认耗材配置"
+    },
+    "default_jerk": {
+      "label": "默认",
+      "tooltip": "默认抖动"
+    },
+    "default_nozzle_volume_type": {
+      "label": "默认喷嘴体积类型",
+      "enum_labels": [
+        "标准",
+        "高流量",
+        "混合",
+        "TPU高流量"
+      ]
+    },
+    "default_print_profile": {
+      "label": "默认切片配置",
+      "tooltip": "该机器的默认切片配置"
+    },
+    "deretraction_speed": {
+      "label": "装填速度",
+      "full_label": "装填速度",
+      "tooltip": "耗材丝装填的速度，0表示和回抽速度一致。"
+    },
+    "detect_floating_vertical_shell": {
+      "label": "识别悬空实心填充",
+      "tooltip": "识别斜面填充中的悬空路径，并使用桥接速度降速。"
+    },
+    "detect_narrow_internal_solid_infill": {
+      "label": "识别狭窄内部实心填充",
+      "tooltip": "此选项用于自动识别内部狭窄的实心填充。开启后，将对狭窄实心区域使用同心填充加快打印速度。否则使用默认的直线填充。"
+    },
+    "detect_overhang_wall": {
+      "label": "识别悬空外墙",
+      "tooltip": "检测悬空相对于线宽的百分比，并应用不同的速度打印。100%的悬空将使用桥接速度。"
+    },
+    "detect_thin_wall": {
+      "label": "检查薄壁",
+      "tooltip": "检查无法容纳两条走线的薄壁。使用单条走线打印。可能会打得不是很好，因为走线不再闭合。"
+    },
+    "diameter_limit": {
+      "label": "直径限制"
+    },
+    "draft_shield": {
+      "enum_labels": [
+        "关闭",
+        "Limited",
+        "打开"
+      ]
+    },
+    "during_print_exhaust_fan_speed": {
+      "label": "风扇速度",
+      "tooltip": "打印过程中排风扇的速度。此速度将覆盖材料的自定义G代码中的速度。"
+    },
+    "elefant_foot_compensation": {
+      "label": "象脚补偿",
+      "tooltip": "将首层收缩用于补偿象脚效应"
+    },
+    "embedding_wall_into_infill": {
+      "label": "将墙体嵌入填充中",
+      "tooltip": "将墙体嵌入没有外墙的区域以确保墙体与填充物无缝连接。"
+    },
+    "enable_arc_fitting": {
+      "label": "圆弧拟合",
+      "tooltip": "打开这个设置，导出的G-code将包含G2 G3指令。圆弧拟合的容许值和精度相同。"
+    },
+    "enable_circle_compensation": {
+      "label": "自动圆形轴孔补偿",
+      "tooltip": "补偿孔轴的实验功能。这个功能用于改善直径低于50mm的孔轴的尺寸准确度。只支持PLA Basic, PLA CF, PET CF, PETG CF 和 PETG HF。"
+    },
+    "enable_height_slowdown": {
+      "label": "随高度降速",
+      "tooltip": "启用此选项可以定义打印过程中当打印高度z处于区间[“起始高度”, “结束高度”]时，打印速度和加速度的上限, 此上限为z的函数。以打印速度为例，z处速度上限通过对“起始高度处速度”和“结束高度处速度”在区间[“起始高度”, “结束高度”]内按z进行线性插值得到。"
+    },
+    "enable_mixed_color_sublayer": {
+      "label": "混色子层",
+      "tooltip": "启用混色分层。启用后，使用混色耗材的层将被拆分为子层，以实现混色效果。"
+    },
+    "enable_order_independent_overlap_carving": {
+      "label": "重叠区域稳定归属",
+      "tooltip": "开启后，重叠零件按边界框大小决定切割归属，避免小零件因对象顺序被大零件覆盖。"
+    },
+    "enable_overhang_bridge_fan": {
+      "label": "悬垂/桥接强制冷却",
+      "tooltip": "勾选这个选项将自动优化桥接和悬垂的风扇转速以获得更好的冷却"
+    },
+    "enable_overhang_speed": {
+      "label": "悬垂降速",
+      "tooltip": "打开这个选项将降低不同悬垂程度的走线的打印速度"
+    },
+    "enable_pressure_advance": {
+      "label": "启用压力提前补偿"
+    },
+    "enable_prime_tower": {
+      "label": "开启",
+      "tooltip": "擦料塔可以用来清理喷嘴上的残留料和让喷嘴内部的腔压达到稳定状态，以避免打印物体时出现外观瑕疵。"
+    },
+    "enable_support": {
+      "label": "开启支撑",
+      "tooltip": "开启支撑生成。"
+    },
+    "enable_support_ironing": {
+      "label": "启用支撑界面熨烫",
+      "tooltip": "熨烫指的是使用小流量在表面的同高度打印，从而使平面更加光滑。此设置控制是否对支撑界面进行熨烫。支持熨烫仅适用于实心界面，即 support_interface_spacing 为零且 support_interface_pattern 不是网格"
+    },
+    "enable_tower_interface_features": {
+      "label": "启用料塔接触层优化",
+      "tooltip": "启用后，对料塔界面层（不同材料交汇处）使用专用的温度、预挤出和冲刷设置，以提高多材料工具更换质量。"
+    },
+    "enable_wrapping_detection": {
+      "label": "开启触碰裹头检测",
+      "tooltip": "开启触碰裹头检测"
+    },
+    "eng_plate_temp": {
+      "label": "其它层",
+      "full_label": "床温",
+      "tooltip": "非首层热床温度。0值表示这个耗材丝不支持工程材料热床"
+    },
+    "eng_plate_temp_initial_layer": {
+      "label": "首层",
+      "full_label": "首层床温",
+      "tooltip": "首层热床温度。0值表示这个耗材丝不支持工程材料热床"
+    },
+    "ensure_vertical_shell_thickness": {
+      "label": "确保垂直外壳厚度",
+      "tooltip": "在斜面表面附近添加实心填充，以保证垂直外壳厚度（顶部+底部实心层）",
+      "enum_labels": [
+        "关闭",
+        "部分",
+        "打开"
+      ]
+    },
+    "exclude_object": {
+      "label": "排除对象",
+      "tooltip": "启用此选项以在Klipper固件打印机的G代码中添加“EXCLUDE OBJECT”命令。"
+    },
+    "expert_mode": {
+      "label": "专家模式",
+      "tooltip": "启用后，对支持 MQTT 的本地设备使用旧版 Fluidd 网页界面。禁用时，使用内置状态界面。"
+    },
+    "extruder": {
+      "label": "挤出机"
+    },
+    "extruder_clearance_dist_to_rod": {
+      "label": "到滑杆距离",
+      "tooltip": "喷嘴尖端到滑杆的较远边缘的水平距离。用于在逐件打印中避免碰撞。"
+    },
+    "extruder_clearance_height_to_lid": {
+      "label": "到顶盖高度",
+      "tooltip": "喷嘴尖端到顶盖的距离。用于在逐件打印中避免碰撞。"
+    },
+    "extruder_clearance_height_to_rod": {
+      "label": "到横杆高度",
+      "tooltip": "喷嘴尖端到下方滑杆的距离。用于在逐件打印中避免碰撞。"
+    },
+    "extruder_clearance_max_radius": {
+      "label": "最大半径",
+      "tooltip": "挤出机四周的最大避让半径。用于在逐件打印中避免碰撞。"
+    },
+    "extruder_colour": {
+      "label": "挤出机颜色",
+      "tooltip": "只作为界面上的可视化辅助"
+    },
+    "extruder_nozzle_volume_type": {
+      "enum_labels": [
+        "标准",
+        "高流量",
+        "TPU高流量"
+      ]
+    },
+    "extruder_offset": {
+      "label": "挤出机偏移"
+    },
+    "extruder_printable_area": {
+      "label": "挤出机可打印区域"
+    },
+    "extruder_printable_height": {
+      "label": "挤出机可打印高度",
+      "tooltip": "由打印机结构约束的当前挤出机的最大可打印高度"
+    },
+    "extruder_type": {
+      "label": "类型",
+      "enum_labels": [
+        "直接驱动",
+        "远程"
+      ]
+    },
+    "fan_cooling_layer_time": {
+      "label": "层时间",
+      "tooltip": "当层预估打印时间小于该数值时，部件冷却风扇将会被开启。风扇转速将根据层打印时间在最大和最小风扇转速之间插值获得"
+    },
+    "fan_direction": {
+      "label": "风扇方向",
+      "tooltip": "打印机冷却风扇方向",
+      "enum_labels": [
+        "未定义",
+        "左",
+        "右",
+        "两者都"
+      ]
+    },
+    "fan_max_speed": {
+      "label": "风扇速度",
+      "tooltip": "启用自动冷却时，可能会提高部件冷却风扇的转速。这是部件冷却风扇的最大速度限制"
+    },
+    "fan_min_speed": {
+      "label": "风扇速度",
+      "tooltip": "部件冷却风扇的最小转速"
+    },
+    "filament_adaptive_volumetric_speed": {
+      "label": "自适应体积速度",
+      "tooltip": "启用时，体积速度取“拟合值（由线宽和层高计算）“与”用户定义的最大值”中的较小值。禁用时，仅应用用户定义的最大值。"
+    },
+    "filament_adhesiveness_category": {
+      "label": "粘接性类别",
+      "tooltip": "材料类别"
+    },
+    "filament_bridge_speed": {
+      "label": "桥接",
+      "tooltip": "桥接和完全悬空的外墙的打印速度"
+    },
+    "filament_change_length": {
+      "label": "挤出机更换",
+      "tooltip": "更换挤出机时，建议从原挤出机中挤出一定长度的耗材丝。这有助于最大限度地减少喷嘴漏料。"
+    },
+    "filament_change_length_nc": {
+      "label": "热端更换",
+      "tooltip": "更换热端时，建议从原热端中挤出一定长度的耗材丝。这有助于最大限度地减少喷嘴漏料。"
+    },
+    "filament_colour": {
+      "label": "颜色",
+      "tooltip": "只作为界面上的可视化辅助"
+    },
+    "filament_cooling_before_tower": {
+      "label": "擦料塔冷却",
+      "tooltip": "进入擦料塔前的降温量"
+    },
+    "filament_cost": {
+      "label": "价格",
+      "tooltip": "耗材丝的价格。只用于统计信息。"
+    },
+    "filament_density": {
+      "label": "密度",
+      "tooltip": "耗材丝的密度。只用于统计信息。"
+    },
+    "filament_deretraction_speed": {
+      "label": "装填速度",
+      "full_label": "装填速度",
+      "tooltip": "耗材丝装填的速度，0表示和回抽速度一致。"
+    },
+    "filament_diameter": {
+      "label": "直径",
+      "tooltip": "耗材丝直径被用于计算G-code文件中的挤出量。因此很重要，应尽可能精确。"
+    },
+    "filament_enable_overhang_speed": {
+      "label": "悬垂降速",
+      "tooltip": "打开这个选项将降低不同悬垂程度的走线的打印速度"
+    },
+    "filament_end_gcode": {
+      "label": "结尾G-code",
+      "tooltip": "结束使用该耗材打印时的结尾G-code"
+    },
+    "filament_extruder_compatibility": {
+      "label": "耗材-挤出机兼容性"
+    },
+    "filament_flow_ratio": {
+      "label": "流量比例",
+      "tooltip": "材料经过融化后凝固可能会产生体积差异。这个设置会等比例改变所有挤出走线的挤出量。推荐的范围为0.95到1.05。发现大平层模型的顶面有轻微的缺料或多料时，或许可以尝试微调这个参数。"
+    },
+    "filament_flush_temp": {
+      "label": "冲刷温度",
+      "tooltip": "耗材冲刷时的温度。0表示使用最大建议喷嘴温度。"
+    },
+    "filament_flush_temp_fast": {
+      "label": "冲刷温度",
+      "tooltip": "快速冲刷模式下使用的冲刷温度。"
+    },
+    "filament_flush_volumetric_speed": {
+      "label": "冲刷体积流量",
+      "tooltip": "耗材冲刷时的体积速度。0表示使用耗材最大体积速度。"
+    },
+    "filament_is_mixed": {
+      "label": "是否为混色耗材",
+      "tooltip": "该耗材槽位是否为由多种物理耗材混合而成的混色耗材"
+    },
+    "filament_is_support": {
+      "label": "支撑材料",
+      "tooltip": "支撑材料通常用于打印支撑体和支撑接触面"
+    },
+    "filament_long_retractions_when_cut": {
+      "label": "切料时回抽（实验）",
+      "tooltip": "实验性选项。在更换耗材丝时，将耗材丝回抽一段距离后再切断以最小化冲刷。虽然这大大减少了冲刷，但也可能增加喷嘴堵塞或其他打印问题的风险。"
+    },
+    "filament_map": {
+      "label": "耗材丝匹配至挤出机",
+      "tooltip": "耗材丝匹配至挤出机"
+    },
+    "filament_map_mode": {
+      "label": "耗材丝匹配模式",
+      "enum_labels": [
+        "Auto For Flush",
+        "Auto For Match",
+        "手动",
+        "默认",
+        "Nozzle Manual"
+      ]
+    },
+    "filament_max_volumetric_speed": {
+      "label": "最大体积速度",
+      "tooltip": "这个设置表示在1秒内能够融化和挤出的耗材丝体积。打印速度会受到最大体积速度的限制，防止设置过高和不合理的速度。不允许设置为0。"
+    },
+    "filament_metal_stickiness": {
+      "label": "对金属粘性",
+      "tooltip": "指示了耗材有多容易粘在金属喷嘴上并留下残留物。“无”表示未经测试或自定义耗材，表现与“低”相同。低：例如 PLA - 在填充区域可以安全地跳过回抽。中：粘性适中 - 谨慎使用。高：例如 PETG - 不应跳过回抽，以避免在外壁出现漏料痕迹。",
+      "enum_labels": [
+        "无",
+        "低",
+        "中",
+        "高"
+      ]
+    },
+    "filament_minimal_purge_on_wipe_tower": {
+      "label": "擦料塔上的最小清理量"
+    },
+    "filament_mixed_components": {
+      "label": "混色耗材组件"
+    },
+    "filament_mixed_gradient": {
+      "label": "混色耗材渐变",
+      "tooltip": "启用混色耗材子层的 Z 方向渐变模式。启用后，子层比例随层数线性变化。"
+    },
+    "filament_mixed_gradient_per_part": {
+      "label": "混色耗材单个零件渐变",
+      "tooltip": "启用渐变模式后，组合体中的每个零件按自身高度独立渐变，而非整体一起渐变。"
+    },
+    "filament_mixed_gradient_range": {
+      "label": "混色耗材渐变范围"
+    },
+    "filament_mixed_sublayer_ratios": {
+      "label": "混色耗材子层比例"
+    },
+    "filament_notes": {
+      "tooltip": "您可以把材料的注释放在这里。"
+    },
+    "filament_overhang_totally_speed": {
+      "label": "100%",
+      "full_label": "100%"
+    },
+    "filament_pre_cooling_temperature": {
+      "label": "挤出机更换",
+      "tooltip": "为了防止溢料，预冲刷时会降低喷嘴温度。因此，预冲刷时间必须大于冷却时间。0 表示禁用。"
+    },
+    "filament_pre_cooling_temperature_nc": {
+      "label": "热端更换",
+      "tooltip": "为防止溢料，预冲刷过程中喷嘴温度会降低。注意：仅触发冷却指令并启动风扇，不保证达到目标温度。0 表示禁用。"
+    },
+    "filament_prime_volume": {
+      "label": "耗材丝更换",
+      "tooltip": "除了换热端外的擦拭塔上的清理量。"
+    },
+    "filament_prime_volume_nc": {
+      "label": "热端更换",
+      "tooltip": "换热端所需的擦料塔上的清理量。"
+    },
+    "filament_printable": {
+      "label": "主体耗材可打印性",
+      "tooltip": "此耗材可在挤出机中打印"
+    },
+    "filament_ramming_travel_time": {
+      "label": "挤出机更换",
+      "tooltip": "为了防止溢料，预冲刷完成后，喷嘴会进行一段时间的反向空驶。该设置用于定义空驶时间。"
+    },
+    "filament_ramming_travel_time_nc": {
+      "label": "热端更换",
+      "tooltip": "为了防止溢料，预冲刷完成后，喷嘴会进行一段时间的反向空驶。该设置用于定义空驶时间。"
+    },
+    "filament_ramming_volumetric_speed": {
+      "label": "挤出机更换",
+      "tooltip": "换出挤出机前的最大预冲刷体积速度，-1 表示使用最大体积速度。"
+    },
+    "filament_ramming_volumetric_speed_nc": {
+      "label": "热端更换",
+      "tooltip": "热端更换前的最大预冲刷体积速度，其中 -1 表示使用最大体积速度。"
+    },
+    "filament_retract_before_wipe": {
+      "label": "擦拭前的回抽量",
+      "tooltip": "擦拭之前的回抽长度，用总回抽长度的百分比表示。"
+    },
+    "filament_retract_length_nc": {
+      "label": "换热端时回抽量",
+      "tooltip": "当修改此回抽数值时，将用于热端内在更换热端前回抽的耗材量。"
+    },
+    "filament_retract_lift_above": {
+      "label": "Z抬升范围下限",
+      "tooltip": "只有当Z抬升值在Z抬升下限和Z抬升上限之间时Z抬升才会生效"
+    },
+    "filament_retract_lift_below": {
+      "label": "Z抬升范围上限",
+      "tooltip": "如果这个值为正，只有当Z抬升值在Z抬升下限和Z抬升上限之间时Z抬升才会生效"
+    },
+    "filament_retract_restart_extra": {
+      "label": "额外回填长度",
+      "tooltip": "在空驶结束后进行回抽补偿时，挤出机会多挤出相应的耗材。这个设置通常不需要调整。"
+    },
+    "filament_retract_when_changing_layer": {
+      "label": "换层时回抽",
+      "tooltip": "强制在换层时回抽。"
+    },
+    "filament_retraction_distances_when_cut": {
+      "label": "切料回抽距离",
+      "tooltip": "实验性选项。在更换耗材丝时，切断前的回抽长度"
+    },
+    "filament_retraction_length": {
+      "label": "长度",
+      "full_label": "回抽长度",
+      "tooltip": "挤出机中的一些材料会被拉回特定长度，避免空驶较长时材料渗出。设置为0表示关闭回抽。"
+    },
+    "filament_retraction_minimum_travel": {
+      "label": "空驶距离阈值",
+      "tooltip": "只在空驶距离大于该数值时触发回抽。"
+    },
+    "filament_retraction_speed": {
+      "label": "回抽速度",
+      "full_label": "回抽速度",
+      "tooltip": "回抽速度"
+    },
+    "filament_scarf_gap": {
+      "label": "斜拼接缝间隔",
+      "tooltip": "为了改善缝隙的可见度，内墙和外墙会被缩短指定长度。"
+    },
+    "filament_scarf_height": {
+      "label": "斜拼接缝起始高度",
+      "tooltip": "可以设置为毫米也可以设置为设置的层高的百分比。"
+    },
+    "filament_scarf_length": {
+      "label": "斜拼接缝长度",
+      "tooltip": "斜拼接缝的长度。长度为0时会禁用斜拼接缝。"
+    },
+    "filament_scarf_seam_type": {
+      "label": "斜拼接缝类型",
+      "tooltip": "设置这个材料的斜拼接缝类型，这个选项可以最小化接缝的可见性。",
+      "enum_labels": [
+        "无",
+        "轮廓",
+        "轮廓和孔"
+      ]
+    },
+    "filament_shrink": {
+      "label": "收缩",
+      "tooltip": "输入耗材冷却后将会产生的收缩百分比（如果测量值为94毫米而不是100毫米，则为94%）。零件将在XY方向上缩放以进行补偿。仅考虑用于外周的耗材。  \n请确保对象之间有足够的空间，因为补偿是在检查之后进行的。"
+    },
+    "filament_soluble": {
+      "label": "可溶性材料",
+      "tooltip": "可溶性材料通常用于打印支撑和支撑面"
+    },
+    "filament_start_gcode": {
+      "label": "起始G-code",
+      "tooltip": "开始使用这个耗材丝打印的起始G-code"
+    },
+    "filament_tower_interface_pre_extrusion_dist": {
+      "label": "接触层预挤出距离",
+      "tooltip": "擦拭塔接触层（不同材料交界处）的预挤出距离。"
+    },
+    "filament_tower_interface_pre_extrusion_length": {
+      "label": "接触层预挤出长度",
+      "tooltip": "擦拭塔接触层（不同材料交界处）的预挤出长度。"
+    },
+    "filament_tower_interface_print_temp": {
+      "label": "接触层打印温度",
+      "tooltip": "料塔接触层（不同材料交界处）的打印温度。如果设置为-1，使用最大推荐喷嘴打印温度。"
+    },
+    "filament_tower_interface_purge_volume": {
+      "label": "擦拭塔冲刷长度"
+    },
+    "filament_tower_ironing_area": {
+      "label": "擦拭塔熨烫面积",
+      "tooltip": "擦拭塔的起始点熨烫面积"
+    },
+    "filament_type": {
+      "label": "类型",
+      "tooltip": "耗材丝的材料类型"
+    },
+    "filament_velocity_adaptation_factor": {
+      "label": "速度适应系数",
+      "tooltip": "此参数反映材料从一种状态过渡到另一种状态的速度。它与平滑系数一起决定过渡区的最终长度。\n大数值：需要较短的过渡区。\n小数值：需要较长的过渡区以避免流动不稳定。"
+    },
+    "filament_vendor": {
+      "label": "供应商",
+      "tooltip": "打印耗材的供应商。仅用于展示。"
+    },
+    "filament_wipe": {
+      "label": "回抽时擦拭",
+      "tooltip": "当回抽时，让喷嘴沿着前面的走线方向继续移动，清除掉喷嘴上的漏料。这能够避免空驶结束打印新的区域时产生斑点。"
+    },
+    "filament_wipe_distance": {
+      "label": "擦拭距离",
+      "tooltip": "表示回抽时擦拭的移动距离。"
+    },
+    "filament_z_hop": {
+      "label": "回抽时抬升Z",
+      "tooltip": "回抽完成之后，喷嘴轻微抬升，和打印件之间产生一定间隙。这能够避免空驶时喷嘴和打印件剐蹭和碰撞。使用螺旋线抬升z能够减少拉丝。"
+    },
+    "filament_z_hop_types": {
+      "label": "Z抬升方式",
+      "enum_labels": [
+        "自动",
+        "普通",
+        "斜向",
+        "螺旋"
+      ]
+    },
+    "filename_format": {
+      "label": "文件名格式",
+      "tooltip": "用户可以自定义导出项目文件的名称。"
+    },
+    "fill_multiline": {
+      "label": "填充多线",
+      "tooltip": "启用多线填充模式，当所选填充图案支持时生效。"
+    },
+    "filter_out_gap_fill": {
+      "label": "过滤掉微小间隙",
+      "tooltip": "过滤掉小于指定阈值的间隙。小于此阈值的间隙将被忽略"
+    },
+    "first_layer_print_sequence": {
+      "label": "首层打印顺序"
+    },
+    "first_layer_sequence_choice": {
+      "label": "首层耗材打印顺序",
+      "enum_labels": [
+        "自动",
+        "自定义"
+      ]
+    },
+    "first_x_layer_fan_speed": {
+      "label": "风扇速度",
+      "tooltip": "该值仅用于辅助散热风扇，在前x层生效。"
+    },
+    "first_x_layer_part_fan_speed": {
+      "label": "风扇速度",
+      "tooltip": "起始层部件冷却风扇速度。设置为 0 将在起始层禁用部件冷却风扇，以获得更好的热床附着力"
+    },
+    "flush_into_infill": {
+      "label": "冲刷到对象的填充",
+      "tooltip": "换料后的过渡料会被用来打印对象的填充。这样可以减少材料浪费和缩短打印时间，但是如果对象的内外墙是采用透明材料打印的，则可以从模型外观上看到内部的混色过渡料。该功能只有在启用擦料塔的时候才生效。"
+    },
+    "flush_into_objects": {
+      "label": "冲刷到这个对象",
+      "tooltip": "换料后的过渡料会被用来打印这个对象。这样可以减少材料浪费和缩短打印时间，但是这个对象的外观会是混色的。该功能只有在启用擦料塔的时候才生效。"
+    },
+    "flush_into_support": {
+      "label": "冲刷到对象的支撑",
+      "tooltip": "换料后的过渡料会被用来打印对象的支撑。这样可以减少材料浪费以及缩短打印时间。该功能只有在启用擦料塔的时候才生效。"
+    },
+    "flush_multiplier": {
+      "label": "冲刷量乘数",
+      "tooltip": "实际冲刷量等于冲刷量乘数乘以表格单元中的冲刷量"
+    },
+    "flush_volumes_matrix": {
+      "label": "冲刷体积"
+    },
+    "full_fan_speed_layer": {
+      "label": "满速风扇在"
+    },
+    "fuzzy_skin": {
+      "label": "绒毛表面",
+      "tooltip": "打印外墙时随机抖动，使外表面产生绒效果。这个设置决定适用的位置。",
+      "enum_labels": [
+        "无(允许绘制)",
+        "轮廓",
+        "轮廓和孔",
+        "所有墙",
+        "关闭"
+      ]
+    },
+    "fuzzy_skin_first_layer": {
+      "label": "绒毛表面应用至首层",
+      "tooltip": "是否在第一层应用绒毛表面效果。"
+    },
+    "fuzzy_skin_mode": {
+      "label": "绒毛表面生成器模式",
+      "tooltip": "位移：通过让喷嘴相对原始路径左右偏移形成纹理。\n挤出：通过改变挤出量形成纹理（喷嘴走线保持平直）。\n组合：位移 + 挤出。观感接近位移模式，且能填补圈与圈之间的间隙。\n说明：挤出与组合模式仅在「绒毛表面厚度」不大于「实际打印线宽」时生效。",
+      "enum_labels": [
+        "位移",
+        "挤出",
+        "组合"
+      ]
+    },
+    "fuzzy_skin_noise_type": {
+      "label": "绒毛噪声类型",
+      "tooltip": "用于生成绒毛效果的噪声类型：\n经典：经典的均匀随机噪声。\n柏林噪声：能产生更均匀纹理的柏林噪声。\n云状噪声：类似柏林噪声，但更聚集。\n脊状多重分形：具有锋利锯齿特性的脊状噪声，呈现大理石般纹理。\n维诺图：将表面划分为维诺单元，每个单元依随机量位移，形成拼贴纹理。",
+      "enum_labels": [
+        "经典",
+        "Perlin",
+        "Billow",
+        "Ridged Multifractal",
+        "Voronoi"
+      ]
+    },
+    "fuzzy_skin_octaves": {
+      "label": "绒毛表面噪声八度数",
+      "tooltip": "所用连贯噪声的八度层数。数值越大，噪声细节越丰富，但计算时间也会增加。"
+    },
+    "fuzzy_skin_persistence": {
+      "label": "绒毛表面噪声持续度",
+      "tooltip": "高分八度噪声的衰减率。数值越小，噪声越平滑。"
+    },
+    "fuzzy_skin_point_distance": {
+      "label": "绒毛表面点间距",
+      "tooltip": "产生绒毛表面时，插入的随机点之间的平均距离"
+    },
+    "fuzzy_skin_scale": {
+      "label": "绒毛表面特征尺寸",
+      "tooltip": "连贯噪声纹理的基础尺寸，单位为毫米。数值越大，纹理起伏越大。"
+    },
+    "fuzzy_skin_thickness": {
+      "label": "绒毛表面厚度",
+      "tooltip": "产生绒毛的抖动的宽度。建议小于外圈墙的线宽。"
+    },
+    "gap_infill_speed": {
+      "label": "填缝",
+      "tooltip": "填缝的速度。缝隙通常有不一致的线宽，应改用较慢速度打印。"
+    },
+    "gcode_add_line_number": {
+      "label": "标注行号",
+      "tooltip": "打开这个设置，G-code的每一行的开头会增加Nx标注行号。"
+    },
+    "gcode_flavor": {
+      "label": "G-code风格",
+      "tooltip": "打印机兼容的G-code风格'",
+      "enum_labels": [
+        "Marlin(legacy)",
+        "Klipper"
+      ]
+    },
+    "grab_length": {
+      "label": "抓手长度"
+    },
+    "host_type": {
+      "label": "主机类型",
+      "tooltip": "Slic3r可以将G-code文件上传到打印机主机。此字段必须包含主机类型。",
+      "enum_labels": [
+        "PrusaLink",
+        "OctoPrint",
+        "Duet",
+        "FlashAir",
+        "AstroBox",
+        "Repetier",
+        "MKS"
+      ]
+    },
+    "hot_plate_temp": {
+      "label": "其它层",
+      "full_label": "床温",
+      "tooltip": "非首层热床温度。0值表示这个耗材丝不支持高温打印热床"
+    },
+    "hot_plate_temp_initial_layer": {
+      "label": "首层",
+      "full_label": "首层床温",
+      "tooltip": "首层热床温度。0值表示这个耗材丝不支持高温打印热床"
+    },
+    "impact_strength_z": {
+      "label": "Z向冲击强度"
+    },
+    "independent_support_layer_height": {
+      "label": "支撑独立层高",
+      "tooltip": "支撑层使用与对象层独立的层高。这是为了支持自定义z-gap并且节省打印时间。当擦料塔被启用时，这个选项将无效。"
+    },
+    "infill_combination": {
+      "label": "合并填充",
+      "tooltip": "自动合并若干层稀疏填充一起打印以可缩短时间。内外墙依然保持原始层高打印。"
+    },
+    "infill_direction": {
+      "label": "填充方向",
+      "tooltip": "稀疏填充图案的角度，决定走线的开始或整体方向。"
+    },
+    "infill_instead_top_bottom_surfaces": {
+      "label": "使用填充纹理以取代封闭的顶面和底面",
+      "tooltip": "使用填充纹理以取代封闭的顶面和底面。"
+    },
+    "infill_jerk": {
+      "label": "填充",
+      "tooltip": "填充抖动"
+    },
+    "infill_lock_depth": {
+      "label": "填充互锁深度",
+      "tooltip": "这个参数设置表皮和骨架重叠区域的深度"
+    },
+    "infill_rotate_step": {
+      "label": "填充旋转步长",
+      "tooltip": "这个参数给每层填充添加轻微旋转以塑造交错花纹。"
+    },
+    "infill_shift_step": {
+      "label": "填充移动步长",
+      "tooltip": "这个参数给每层填充添加轻微平移以塑造交错花纹。"
+    },
+    "infill_wall_overlap": {
+      "label": "填充/墙 重叠",
+      "tooltip": "填充区域被轻微扩大，并和外墙产生重叠，进而产生更好的粘接。表示为相对稀疏填充的线宽的百分比。"
+    },
+    "initial_layer_acceleration": {
+      "label": "首层",
+      "tooltip": "首层加速度。使用较低值可以改善和打印板的粘接。"
+    },
+    "initial_layer_flow_ratio": {
+      "label": "首层流量比",
+      "tooltip": "该因素影响首层的材料用量"
+    },
+    "initial_layer_infill_speed": {
+      "label": "首层填充",
+      "tooltip": "首层实心填充的打印速度"
+    },
+    "initial_layer_jerk": {
+      "label": "首层",
+      "tooltip": "首层抖动"
+    },
+    "initial_layer_line_width": {
+      "label": "首层",
+      "tooltip": "首层的线宽"
+    },
+    "initial_layer_print_height": {
+      "label": "首层层高",
+      "tooltip": "初始层高度。使初始层高度略厚可以提高建筑板的附着力。"
+    },
+    "initial_layer_speed": {
+      "label": "首层",
+      "tooltip": "首层除实心填充之外的其他部分的打印速度"
+    },
+    "initial_layer_travel_acceleration": {
+      "label": "首层空驶",
+      "tooltip": "首层空驶加速度"
+    },
+    "inner_wall_acceleration": {
+      "label": "内墙",
+      "tooltip": "内部壁的加速度。0表示使用正常的打印加速度。"
+    },
+    "inner_wall_jerk": {
+      "label": "内墙",
+      "tooltip": "内墙抖动"
+    },
+    "inner_wall_line_width": {
+      "label": "内墙",
+      "tooltip": "内墙的线宽"
+    },
+    "inner_wall_speed": {
+      "label": "内墙",
+      "tooltip": "内圈墙打印速度"
+    },
+    "interface_shells": {
+      "label": "接触面外壳",
+      "tooltip": "强制在相邻材料/体积之间生成实体壳层。对于使用半透明材料或手动可溶性支撑材料的多挤出头打印非常有用。"
+    },
+    "interlocking_beam": {
+      "label": "启用互锁梁",
+      "tooltip": "在不同位置生成互锁梁结构细丝接触。这提高了细丝之间的附着力，尤其是用不同材料印刷的模型。"
+    },
+    "interlocking_beam_layer_count": {
+      "label": "互锁梁层数",
+      "tooltip": "互锁结构的梁的高度，以层数来衡量。层数越少，越坚固，但更容易出现缺陷。"
+    },
+    "interlocking_beam_width": {
+      "label": "互锁梁宽度",
+      "tooltip": "互锁结构梁的宽度。"
+    },
+    "interlocking_boundary_avoidance": {
+      "label": "边界留白量",
+      "tooltip": "互锁结构与模型外部的距离不生成，以单元格为单位测量。"
+    },
+    "interlocking_depth": {
+      "label": "互锁深度",
+      "tooltip": "从耗材丝之间的边界到产生互锁的距离以细胞为单位测量的结构。细胞太少会导致粘附不良。"
+    },
+    "interlocking_orientation": {
+      "label": "互锁方向",
+      "tooltip": "互锁梁的方向"
+    },
+    "internal_bridge_support_thickness": {
+      "label": "内部桥接支撑厚度",
+      "tooltip": "如果开启，Studio会沿着内部桥接的边沿在其下方生成支撑轮廓。这些支撑轮廓可以防止悬空地打印内部桥接并提高顶面质量，特别是在填充密度较低的情况下。这个设置用于调整支撑轮廓的厚度，0表示关闭此特性。"
+    },
+    "internal_solid_infill_line_width": {
+      "label": "内部实心填充",
+      "tooltip": "内部实心填充的线宽"
+    },
+    "internal_solid_infill_pattern": {
+      "label": "内部实心填充图案",
+      "tooltip": "内部实心填充的线型图案。如果启用了检测狭窄的内部实心填充，将使用同心圆图案来填充小区域。",
+      "enum_labels": [
+        "同心",
+        "直线",
+        "单调",
+        "单调线",
+        "直线排列",
+        "希尔伯特曲线",
+        "阿基米德螺旋",
+        "八角螺旋"
+      ]
+    },
+    "internal_solid_infill_speed": {
+      "label": "内部实心填充",
+      "tooltip": "内部实心填充的速度，不是顶面和底面。"
+    },
+    "ironing_direction": {
+      "label": "熨烫方向",
+      "tooltip": "熨烫的角度，控制顶部表面和熨烫之间的相对角度"
+    },
+    "ironing_fan_speed": {
+      "label": "熨烫风扇速度",
+      "tooltip": "此部件冷却风扇速度应用于熨烫时。将此参数设置为低于常规的速度可减少因低流量比例可能导致的喷嘴堵头，从而使表面更平滑。设置为 -1 可禁用。"
+    },
+    "ironing_flow": {
+      "label": "熨烫流量",
+      "tooltip": "熨烫时相对正常层高流量的材料量。过高的数值将会导致表面材料过挤出。"
+    },
+    "ironing_inset": {
+      "label": "熨烫内缩",
+      "tooltip": "这个表示熨烫区域距离轮廓边界的距离，0表示不使用。"
+    },
+    "ironing_pattern": {
+      "label": "熨烫模式",
+      "enum_labels": [
+        "同心",
+        "直线"
+      ]
+    },
+    "ironing_spacing": {
+      "label": "熨烫间距",
+      "tooltip": "熨烫走线的间距"
+    },
+    "ironing_speed": {
+      "label": "熨烫速度",
+      "tooltip": "熨烫的打印速度"
+    },
+    "ironing_type": {
+      "label": "熨烫类型",
+      "tooltip": "熨烫指的是使用小流量在表面的同高度打印，从而使平面更加光滑。这个设置用于设置哪些层进行熨烫。",
+      "enum_labels": [
+        "不熨烫",
+        "顶面",
+        "最顶面",
+        "所有实心层"
+      ]
+    },
+    "is_infill_first": {
+      "label": "首先打印填充",
+      "tooltip": "墙/填充的顺序。False 表示首先打印墙。"
+    },
+    "layer_change_gcode": {
+      "label": "换层G-code",
+      "tooltip": "在每次换层抬升Z高度之后插入这段G-code。"
+    },
+    "layer_height": {
+      "label": "层高",
+      "tooltip": "每一层的切片高度。越小的层高意味着更高的精度和更长的打印时间。"
+    },
+    "line_width": {
+      "label": "默认",
+      "tooltip": "当线宽设置为0时走线的默认线宽"
+    },
+    "locked_skeleton_infill_pattern": {
+      "label": "骨架填充图案",
+      "tooltip": "骨架填充的走线图案",
+      "enum_labels": [
+        "同心",
+        "直线",
+        "网格",
+        "线",
+        "立方体",
+        "三角形",
+        "内六边形",
+        "螺旋体",
+        "蜂窝",
+        "直线排列",
+        "3D 蜂窝",
+        "希尔伯特曲线",
+        "阿基米德螺旋",
+        "八角螺旋",
+        "交叉层叠",
+        "Zig Zag",
+        "Cross Zag"
+      ]
+    },
+    "locked_skin_infill_pattern": {
+      "label": "表皮填充图案",
+      "tooltip": "表皮填充的走线图案",
+      "enum_labels": [
+        "同心",
+        "直线",
+        "网格",
+        "线",
+        "立方体",
+        "三角形",
+        "内六边形",
+        "螺旋体",
+        "蜂窝",
+        "直线排列",
+        "3D 蜂窝",
+        "希尔伯特曲线",
+        "阿基米德螺旋",
+        "八角螺旋",
+        "交叉层叠",
+        "Zig Zag",
+        "Cross Zag"
+      ]
+    },
+    "long_retractions_when_cut": {
+      "label": "切料时回抽（实验）",
+      "tooltip": "实验性选项。在更换耗材丝时，将耗材丝回抽一段距离后再切断以最小化冲刷。虽然这大大减少了冲刷，但也可能增加喷嘴堵塞或其他打印问题的风险。"
+    },
+    "long_retractions_when_ec": {
+      "label": "切换喷嘴时回抽"
+    },
+    "machine_end_gcode": {
+      "label": "结尾G-code",
+      "tooltip": "所有打印结束时的结尾G-code"
+    },
+    "machine_hotend_change_time": {
+      "label": "热端更换时间",
+      "tooltip": "热端更换时间。"
+    },
+    "machine_load_filament_time": {
+      "label": "加载耗材丝的时间",
+      "tooltip": "切换耗材丝时，加载新耗材丝所需的时间。只用于统计信息。"
+    },
+    "machine_max_acceleration_e": {
+      "full_label": "E最大加速度",
+      "tooltip": "E轴的最大加速度"
+    },
+    "machine_max_acceleration_extruding": {
+      "full_label": "挤出最大加速度",
+      "tooltip": "挤出时的最大加速度(M204 P)"
+    },
+    "machine_max_acceleration_retracting": {
+      "full_label": "回抽最大加速度",
+      "tooltip": "回抽最大加速度(M204 R)"
+    },
+    "machine_max_acceleration_travel": {
+      "full_label": "空驶最大加速度",
+      "tooltip": "空驶最大加速度(M204 T)"
+    },
+    "machine_max_acceleration_x": {
+      "full_label": "X最大加速度",
+      "tooltip": "X轴的最大加速度"
+    },
+    "machine_max_acceleration_y": {
+      "full_label": "Y最大加速度",
+      "tooltip": "Y轴的最大加速度"
+    },
+    "machine_max_acceleration_z": {
+      "full_label": "Z最大加速度",
+      "tooltip": "Z轴的最大加速度"
+    },
+    "machine_max_jerk_e": {
+      "full_label": "E最大抖动",
+      "tooltip": "E轴最大抖动"
+    },
+    "machine_max_jerk_x": {
+      "full_label": "X最大抖动",
+      "tooltip": "X轴最大抖动"
+    },
+    "machine_max_jerk_y": {
+      "full_label": "Y最大抖动",
+      "tooltip": "Y轴最大抖动"
+    },
+    "machine_max_jerk_z": {
+      "full_label": "Z最大抖动",
+      "tooltip": "Z轴最大抖动"
+    },
+    "machine_max_speed_e": {
+      "full_label": "E最大速度"
+    },
+    "machine_max_speed_x": {
+      "full_label": "X最大速度"
+    },
+    "machine_max_speed_y": {
+      "full_label": "Y最大速度"
+    },
+    "machine_max_speed_z": {
+      "full_label": "Z最大速度"
+    },
+    "machine_min_extruding_rate": {
+      "full_label": "最小挤出速度",
+      "tooltip": "最小挤出速度(M205 S)"
+    },
+    "machine_min_travel_rate": {
+      "full_label": "最小空驶速度",
+      "tooltip": "最小空驶速度(M205 T)"
+    },
+    "machine_pause_gcode": {
+      "label": "暂停 G-code",
+      "tooltip": "该G-code用于暂停打印。您可以在gcode预览中插入暂停G-code"
+    },
+    "machine_start_gcode": {
+      "label": "起始G-code",
+      "tooltip": "整个打印开始前的起始G-code"
+    },
+    "machine_switch_extruder_time": {
+      "label": "挤出机切换时间",
+      "tooltip": "切换挤出机所需时间。仅用于统计"
+    },
+    "machine_unload_filament_time": {
+      "label": "卸载耗材丝的时间",
+      "tooltip": "切换耗材丝时，卸载旧的耗材丝所需时间。只用于统计信息。"
+    },
+    "max_bridge_length": {
+      "label": "最大桥接长度",
+      "tooltip": "不需要支撑的桥接的最大长度。如果希望支持所有桥接，请将其设置为0；如果不希望支持任何桥接，请将其设置为非常大的值。"
+    },
+    "max_layer_height": {
+      "label": "最大",
+      "tooltip": "挤出头最大可打印的层高。用于限制开启自适应层高时的最大层高。"
+    },
+    "max_resonance_avoidance_speed": {
+      "label": "最大"
+    },
+    "max_travel_detour_distance": {
+      "label": "避免跨越外墙-最大绕行长度",
+      "tooltip": "避免跨越外墙时的最大绕行距离。当绕行距离比这个数值大时，此次空驶不绕行。绕行距离可表达为绝对值，或者相对直线空驶长度的百分比(例如50%)。0表示禁用"
+    },
+    "min_bead_width": {
+      "label": "墙最小线宽",
+      "tooltip": "用于替换模型细小特征（根据最小特征尺寸）的墙线宽。如果墙最小线宽小于最小特征的厚度，则墙将变得和特征本身一样厚。参数值表示为相对喷嘴直径的百分比"
+    },
+    "min_feature_size": {
+      "label": "最小特征尺寸",
+      "tooltip": "薄壁特征的最小厚度。比这个数值还薄的特征将不被打印，而比最小特征厚度还厚的特征将被加宽到墙最小宽度。参数值表示为相对喷嘴直径的百分比"
+    },
+    "min_layer_height": {
+      "label": "最小",
+      "tooltip": "挤出头最小可打印的层高。用于限制开启自适应层高时的最小层高。"
+    },
+    "min_resonance_avoidance_speed": {
+      "label": "最小"
+    },
+    "minimum_sparse_infill_area": {
+      "label": "稀疏填充最小阈值",
+      "tooltip": "小于这个阈值的稀疏填充区域将会被内部实心填充替代。"
+    },
+    "mmu_segmented_region_interlocking_depth": {
+      "label": "分割区域的交错深度",
+      "tooltip": "分割区域的交错深度。0 则禁用此功能。"
+    },
+    "mmu_segmented_region_max_width": {
+      "label": "分段区域的最大宽度",
+      "tooltip": "分段区域的最大宽度。将其设置为零会禁用此功能。"
+    },
+    "monotonic_travel_into_wall": {
+      "label": "单调线空驶延伸",
+      "tooltip": "启用此选项可延伸线条之间的连线长度，从而改善单调线条填充与墙之间的结合。（占线宽的百分比）"
+    },
+    "no_slow_down_for_cooling_on_outwalls": {
+      "label": "不减慢外墙速度",
+      "tooltip": "启用此设置后，将确保外墙不会为了满足最小层时间而减慢速度。这在以下情况下尤其有用：\n1. 打印光泽丝材时，避免光泽度变化\n2. 避免外壁速度变化，因为这可能会产生类似 Z 形条纹的轻微壁面缺陷\n3. 避免以不同的速度打印导致外墙出现细微缺陷"
+    },
+    "nozzle_diameter": {
+      "label": "喷嘴直径",
+      "tooltip": "喷嘴直径"
+    },
+    "nozzle_height": {
+      "label": "喷嘴高度",
+      "tooltip": "喷嘴尖端的高度。"
+    },
+    "nozzle_temperature": {
+      "label": "其它层",
+      "full_label": "喷嘴温度",
+      "tooltip": "除首层外的其它层的喷嘴温度"
+    },
+    "nozzle_temperature_initial_layer": {
+      "label": "首层",
+      "full_label": "首层打印温度",
+      "tooltip": "打印首层时的喷嘴温度"
+    },
+    "nozzle_temperature_range_high": {
+      "label": "最大"
+    },
+    "nozzle_temperature_range_low": {
+      "label": "最小"
+    },
+    "nozzle_type": {
+      "label": "喷嘴类型",
+      "tooltip": "喷嘴的金属材料。这将决定喷嘴的耐磨性，以及可打印材料的种类",
+      "enum_labels": [
+        "未定义",
+        "硬化钢",
+        "不锈钢",
+        "碳化钨",
+        "黄铜"
+      ]
+    },
+    "nozzle_volume": {
+      "label": "喷嘴内腔体积",
+      "tooltip": "从切刀位置到喷嘴尖端的内腔体积"
+    },
+    "nozzle_volume_type": {
+      "label": "喷嘴体积类型",
+      "enum_labels": [
+        "标准",
+        "高流量",
+        "混合",
+        "TPU高流量"
+      ]
+    },
+    "only_one_wall_first_layer": {
+      "label": "首层仅单层墙",
+      "tooltip": "在模型的首层仅生成单层墙"
+    },
+    "ooze_prevention": {
+      "label": "开启"
+    },
+    "other_layers_print_sequence": {
+      "label": "其他层打印顺序"
+    },
+    "other_layers_print_sequence_nums": {
+      "label": "其他层的打印顺序数量"
+    },
+    "other_layers_sequence_choice": {
+      "label": "其他层的耗材打印顺序",
+      "enum_labels": [
+        "自动",
+        "自定义"
+      ]
+    },
+    "outer_wall_acceleration": {
+      "label": "外墙",
+      "tooltip": "外墙加速度。使用较小的值可以提高质量。"
+    },
+    "outer_wall_jerk": {
+      "label": "外墙",
+      "tooltip": "外墙抖动"
+    },
+    "outer_wall_line_width": {
+      "label": "外墙",
+      "tooltip": "外墙的线宽"
+    },
+    "outer_wall_speed": {
+      "label": "外墙",
+      "tooltip": "外墙的打印速度。它通常使用比内壁速度慢的速度，以获得更好的质量。"
+    },
+    "overhang_fan_speed": {
+      "label": "悬垂风扇速度",
+      "tooltip": "当打印桥接和超过设定阈值的悬垂时，强制部件冷却风扇为设定的速度值。强制冷却能够使悬垂和桥接获得更好的打印质量"
+    },
+    "overhang_fan_threshold": {
+      "label": "冷却悬空阈值",
+      "tooltip": "当打印件的悬空程度超过此值时，强制冷却风扇达到特定速度。用百分比表示，表明没有下层支撑的线的宽度是多少。0%%意味着无论悬垂程度如何，都要对所有外壁强制冷却。",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "95%"
+      ]
+    },
+    "overhang_threshold_participating_cooling": {
+      "label": "参与冷却降速的悬垂阈值",
+      "tooltip": "决定多少阈值的悬垂参与冷却降速.用百分比表示超出线宽的范围。",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ]
+    },
+    "overhang_totally_speed": {
+      "label": "100%",
+      "full_label": "100%"
+    },
+    "override_filament_scarf_seam_setting": {
+      "label": "覆盖材料的斜拼接缝参数",
+      "tooltip": "覆盖斜拼接缝设置并可通过修改器控制设置。"
+    },
+    "override_process_overhang_speed": {
+      "label": "覆盖工艺悬垂速度",
+      "tooltip": "使用耗材中的悬垂速度设置覆盖工艺页中的悬垂速度。"
+    },
+    "post_process": {
+      "label": "后处理脚本",
+      "tooltip": "如果您想通过自定义脚本来处理输出的G代码，只需在这里列出它们的绝对路径。用分号来分隔多个脚本。脚本将被传递给G代码文件的绝对路径作为第一个参数，设置的变量也可以被读取。"
+    },
+    "pre_start_fan_time": {
+      "label": "风扇预启动时间",
+      "tooltip": "遇到悬垂结构时，因为风扇需要时间来提升转速，提前启动风扇（0-5秒）。"
+    },
+    "precise_outer_wall": {
+      "label": "精准外墙尺寸",
+      "tooltip": "通过调整外墙间隙以提高外墙打印精度，该优化也能减少层纹。"
+    },
+    "precise_z_height": {
+      "label": "精准Z高度",
+      "tooltip": "开启这个设置，对象在切片后将得到精准的Z高度。它将通过微调对象最后几层的层高来确保对象Z高度精准。注意这是一个实验性参数。"
+    },
+    "preset_names": {
+      "label": "打印机预设名",
+      "tooltip": "与物理打印机相关的预设名称"
+    },
+    "pressure_advance": {
+      "label": "压力提升"
+    },
+    "prime_tower_brim_width": {
+      "label": "Brim宽度",
+      "tooltip": "擦料塔的Brim宽度，负数意味着宽度根据擦拭塔的高度自动计算。"
+    },
+    "prime_tower_enable_framework": {
+      "label": "内支撑肋",
+      "tooltip": "启用内支撑肋以增强擦料塔的稳定性。"
+    },
+    "prime_tower_extra_rib_length": {
+      "label": "斜肋额外的长度",
+      "tooltip": "正值可以增大斜肋外墙的大小，而负值则可以减小其大小。然而，斜肋外墙的大小不能小于由清理量确定的最小值。"
+    },
+    "prime_tower_fillet_wall": {
+      "label": "外墙倒圆角",
+      "tooltip": "擦料塔外墙倒圆角"
+    },
+    "prime_tower_infill_gap": {
+      "label": "填充间隙",
+      "tooltip": "填充间隙"
+    },
+    "prime_tower_max_speed": {
+      "label": "最大速度",
+      "tooltip": "擦料塔上除了预冲刷外的最大打印速度。"
+    },
+    "prime_tower_rib_wall": {
+      "label": "斜肋外墙",
+      "tooltip": "擦料塔的外墙增加四个肋角，并使其横截面近似正方形，因此宽度不能修改。"
+    },
+    "prime_tower_rib_width": {
+      "label": "斜肋宽度",
+      "tooltip": "斜肋宽度始终小于擦料塔边长的一半。"
+    },
+    "prime_tower_skip_points": {
+      "label": "外墙缺口",
+      "tooltip": "擦料塔的外墙跳过内部擦拭路径的起点"
+    },
+    "prime_tower_width": {
+      "label": "宽度",
+      "tooltip": "擦料塔宽度"
+    },
+    "prime_volume_mode": {
+      "enum_labels": [
+        "默认",
+        "保存中",
+        "快速"
+      ]
+    },
+    "print_flow_ratio": {
+      "label": "对象流量比率",
+      "tooltip": "由对象设置的流量比率，其含义与流量比率相同。"
+    },
+    "print_host": {
+      "label": "主机名，IP或URL",
+      "tooltip": "Slic3r可以将G-code文件上传到打印机主机。此字段应包含打印机主机实例的主机名、IP地址或URL。启用基本身份验证的Print host可以通过将用户名和密码放入以下格式的URL中来访问：https://username:password@your-octopi-address/"
+    },
+    "print_host_webui": {
+      "label": "设备界面",
+      "tooltip": "如果设备用户界面与打印机主机不同，请指定设备用户界面的URL。"
+    },
+    "print_in_clockwise": {
+      "label": "顺时针打印环形走线",
+      "tooltip": "启用时顺时针打印，未启用时逆时针打印，不适用于旋转花瓶模式"
+    },
+    "print_sequence": {
+      "label": "打印顺序",
+      "tooltip": "打印顺序，逐层打印或者逐件打印",
+      "enum_labels": [
+        "逐层",
+        "逐件"
+      ]
+    },
+    "printable_area": {
+      "label": "可打印区域"
+    },
+    "printable_height": {
+      "label": "可打印高度",
+      "tooltip": "由打印机结构约束的最大可打印高度"
+    },
+    "printer_notes": {
+      "label": "打印机注意事项",
+      "tooltip": "您可以把打印机的注释放在这里。"
+    },
+    "printer_structure": {
+      "label": "打印机结构",
+      "tooltip": "打印设备的物理排列和组件",
+      "enum_labels": [
+        "未定义",
+        "CoreXY",
+        "I3",
+        "Hbot",
+        "Delta"
+      ]
+    },
+    "printhost_apikey": {
+      "label": "API秘钥/密码",
+      "tooltip": "Slic3r可以将G-code文件上传到打印机主机。此字段应包含用于身份验证的API密钥或密码。"
+    },
+    "printhost_authorization_type": {
+      "label": "授权类型",
+      "enum_labels": [
+        "API秘钥",
+        "HTTP摘要"
+      ]
+    },
+    "printhost_cafile": {
+      "label": "HTTPS CA文件",
+      "tooltip": "可以为HTTPS OctoPrint连接指定自定义CA证书文件，格式为crt/pem。如果留空，则使用默认的操作系统CA证书存储库。"
+    },
+    "printhost_password": {
+      "label": "密码"
+    },
+    "printhost_port": {
+      "label": "打印机",
+      "tooltip": "打印机名称"
+    },
+    "printhost_ssl_ignore_revoke": {
+      "label": "忽略HTTPS证书吊销检查",
+      "tooltip": "在缺少或离线分发点的情况下忽略HTTPS证书吊销检查。如果连接失败，可以启用此选项来处理自签名证书。"
+    },
+    "printhost_user": {
+      "label": "用户名"
+    },
+    "printing_by_object_gcode": {
+      "label": "对象之间Gcode",
+      "tooltip": "在对象之间插入 Gcode。此参数仅在逐个打印模型物体时生效。"
+    },
+    "process_notes": {
+      "tooltip": "您可以把工艺的注释放在这里。"
+    },
+    "raft_contact_distance": {
+      "label": "筏层Z间距",
+      "tooltip": "模型和筏层之间的Z间隙"
+    },
+    "raft_expansion": {
+      "label": "筏层扩展",
+      "tooltip": "在XY平面扩展所有筏层"
+    },
+    "raft_first_layer_density": {
+      "label": "首层密度",
+      "tooltip": "筏和支撑的首层密度"
+    },
+    "raft_first_layer_expansion": {
+      "label": "首层扩展",
+      "tooltip": "扩展筏层和支撑的首层可以改善和热床的粘接，-1 表示自动"
+    },
+    "raft_layers": {
+      "label": "筏层",
+      "tooltip": "模型会在相应层数的支撑上抬高进行打印。使用该功能通常用于打印ABS时翘曲。"
+    },
+    "reduce_crossing_wall": {
+      "label": "避免跨越外墙",
+      "tooltip": "空驶时绕过外墙以避免在模型外观面产生半点（对距离大于空驶距离阈值的空驶）"
+    },
+    "reduce_fan_stop_start_freq": {
+      "label": "保持风扇常开",
+      "tooltip": "如果勾选这个选项，部件冷却风扇将永远不会停止，并且会至少运行在最小风扇转速值以减少风扇的启停频次"
+    },
+    "reduce_infill_retraction_mode": {
+      "label": "减小填充回抽",
+      "tooltip": "控制在填充区域内移动时是否跳过回抽。“自动”会为金属粘性较低的耗材（例如 PLA）启用此优化，并为金属粘性中/高的耗材（例如 PETG）禁用此优化，以避免漏料。“启用”始终在填充区域跳过回抽，无论耗材类型。“禁用”始终正常回抽。",
+      "enum_labels": [
+        "关闭",
+        "自动",
+        "打开"
+      ]
+    },
+    "required_nozzle_HRC": {
+      "label": "喷嘴硬度要求",
+      "tooltip": "打印此材料的所需的最小喷嘴硬度。零值表示不检查喷嘴硬度。"
+    },
+    "resolution": {
+      "label": "分辨率",
+      "tooltip": "为了避免G-code文件中过密集的点和走线，G-code走线通常是在简化模型的外轮廓之后生成。越小的数值代表更高的分辨率，同时需要更长的切片时间。"
+    },
+    "resonance_avoidance": {
+      "label": "避免共振",
+      "tooltip": "通过降低外墙的速度以避开打印机的共振区域，可以避免模型表面的振铃。\n请在测试振铃时关闭此选项。"
+    },
+    "retract_before_wipe": {
+      "label": "擦拭前的回抽量",
+      "tooltip": "擦拭之前的回抽长度，用总回抽长度的百分比表示。"
+    },
+    "retract_length_toolchange": {
+      "label": "长度"
+    },
+    "retract_lift_above": {
+      "label": "Z抬升范围下限",
+      "tooltip": "只有当Z抬升值在Z抬升下限和Z抬升上限之间时Z抬升才会生效"
+    },
+    "retract_lift_below": {
+      "label": "Z抬升范围上限",
+      "tooltip": "如果这个值为正，只有当Z抬升值在Z抬升下限和Z抬升上限之间时Z抬升才会生效"
+    },
+    "retract_restart_extra": {
+      "label": "额外回填长度",
+      "tooltip": "在空驶结束后进行回抽补偿时，挤出机会多挤出相应的耗材。这个设置通常不需要调整。"
+    },
+    "retract_restart_extra_toolchange": {
+      "label": "额外回填长度",
+      "tooltip": "当在更换工具头后进行回抽补偿时，挤出机会额外推送这部分耗材。"
+    },
+    "retract_when_changing_layer": {
+      "label": "换层时回抽",
+      "tooltip": "强制在换层时回抽。"
+    },
+    "retraction_distances_when_cut": {
+      "label": "切料回抽距离",
+      "tooltip": "实验性选项。在更换耗材丝时，切断前的回抽长度"
+    },
+    "retraction_distances_when_ec": {
+      "label": "切换喷嘴回抽距离"
+    },
+    "retraction_length": {
+      "label": "长度",
+      "full_label": "回抽长度",
+      "tooltip": "挤出机中的一些材料会被拉回特定长度，避免空驶较长时材料渗出。设置为0表示关闭回抽。"
+    },
+    "retraction_minimum_travel": {
+      "label": "空驶距离阈值",
+      "tooltip": "只在空驶距离大于该数值时触发回抽。"
+    },
+    "retraction_speed": {
+      "label": "回抽速度",
+      "full_label": "回抽速度",
+      "tooltip": "回抽速度"
+    },
+    "role_base_wipe_speed": {
+      "label": "自动擦拭速度",
+      "tooltip": "擦拭速度由当前挤出类型的速度决定。例如，如果擦拭动作紧随外墙，擦拭速度将使用外墙速度。"
+    },
+    "scan_first_layer": {
+      "label": "首层扫描",
+      "tooltip": "开启这个设置将打开打印机上的摄像头用于检查首层打印质量。"
+    },
+    "scarf_angle_threshold": {
+      "label": "斜拼角度阈值",
+      "tooltip": "此选项设置判断是否应用斜拼接缝的角度阈值。\n如果围墙环内的最大角度超过了这个值（表示没有足够锐的角），则使用斜拼接缝接缝。默认值为155°。"
+    },
+    "seam_gap": {
+      "label": "接缝间隔",
+      "tooltip": "为了减少闭环挤出中接缝的可见性，循环会被中断并缩短指定的长度。\n这个长度是当前挤出器直径的百分比。该参数的默认值为15。"
+    },
+    "seam_placement_away_from_overhangs": {
+      "label": "接缝远离悬垂点放置（实验）",
+      "tooltip": "接缝避让悬垂附近，对齐模式生效"
+    },
+    "seam_position": {
+      "label": "接缝位置",
+      "tooltip": "开始打印外墙的位置",
+      "enum_labels": [
+        "最近",
+        "对齐",
+        "背面",
+        "随机"
+      ]
+    },
+    "seam_slope_conditional": {
+      "label": "智能应用斜拼接缝",
+      "tooltip": "当墙壁没有合适的锐角以至于传统接缝无法有效隐藏的时候使用斜拼接缝。"
+    },
+    "seam_slope_entire_loop": {
+      "label": "围绕整个围墙",
+      "tooltip": "将斜拼接缝延伸到整个围墙"
+    },
+    "seam_slope_gap": {
+      "label": "斜拼接缝间隔",
+      "tooltip": "为了改善缝隙的可见度，内墙和外墙会被缩短指定长度。"
+    },
+    "seam_slope_inner_walls": {
+      "label": "应用斜拼于内墙",
+      "tooltip": "同时应用斜拼接缝于内墙"
+    },
+    "seam_slope_min_length": {
+      "label": "斜拼接缝长度",
+      "tooltip": "斜拼接缝的长度。长度为0时会禁用斜拼接缝。"
+    },
+    "seam_slope_start_height": {
+      "label": "斜拼接缝起始高度",
+      "tooltip": "可以设置为毫米也可以设置为设置的层高的百分比。"
+    },
+    "seam_slope_steps": {
+      "label": "斜拼段数",
+      "tooltip": "斜拼接缝所需的最少段数"
+    },
+    "seam_slope_type": {
+      "label": "斜拼接缝类型",
+      "tooltip": "设置这个材料的斜拼接缝类型，这个选项可以最小化接缝的可见性。",
+      "enum_labels": [
+        "无",
+        "轮廓",
+        "轮廓和孔"
+      ]
+    },
+    "silent_mode": {
+      "label": "支持静音模式",
+      "tooltip": "机器是否支持使用低加速度打印的静音模式。"
+    },
+    "skeleton_infill_density": {
+      "label": "骨架填充密度",
+      "tooltip": "去除表面一定深度之后余留的部分被称作骨架。这个参数用于调整骨架部分的密度。两个有同样的稀疏填充密度但是不同骨架密度的区域走线会有重叠的部分。默认值和稀疏填充密度一致。"
+    },
+    "skeleton_infill_line_width": {
+      "label": "骨架线宽",
+      "tooltip": "为选择的骨架走线设置线宽"
+    },
+    "skin_infill_density": {
+      "label": "表皮填充密度",
+      "tooltip": "整个模型轮廓往下去一定深度的区域被称作表皮。这个参数用户设置这个区域的密度。如果两个区域有同样的稀疏填充密度，但表皮密度不同，这个区域会被拆成两个表皮区域生成。默认参数和稀疏填充密度相同。"
+    },
+    "skin_infill_depth": {
+      "label": "表皮填充深度",
+      "tooltip": "这个参数设置表皮区域的深度"
+    },
+    "skin_infill_line_width": {
+      "label": "表皮线宽",
+      "tooltip": "调整选择的表皮走线的线宽"
+    },
+    "skirt_distance": {
+      "label": "Skirt距离",
+      "tooltip": "从skirt到模型或者brim的距离"
+    },
+    "skirt_height": {
+      "label": "Skirt高度",
+      "tooltip": "skirt有多少层。通常只有一层"
+    },
+    "skirt_loops": {
+      "label": "Skirt圈数",
+      "full_label": "Skirt圈数",
+      "tooltip": "skirt的圈数。0表示关闭skirt。"
+    },
+    "slice_closing_radius": {
+      "label": "切片间隙闭合半径",
+      "tooltip": "在三角形网格切片过程中，小于2倍间隙闭合半径的裂纹将被填充。间隙闭合操作可能会降低最终打印分辨率，因此建议降值保持在合理的较低水平"
+    },
+    "slicing_mode": {
+      "label": "切片模式",
+      "tooltip": "对3DLabPrint的飞机模型使用 \"奇偶\"。使用 \"闭孔 \"来关闭模型上的所有孔。",
+      "enum_labels": [
+        "常规",
+        "奇偶",
+        "闭孔"
+      ]
+    },
+    "slow_down_for_layer_cooling": {
+      "label": "降低打印速度 以得到更好的冷却",
+      "tooltip": "勾选这个选项，将降低打印速度，使得最终的层打印时间不小于\"最大风扇速度阈值\"里的层时间阈值，从而使得该层获得更久的冷却。这能够改善尖顶和小细节的冷却效果"
+    },
+    "slow_down_layer_time": {
+      "label": "层时间",
+      "tooltip": "当层预估打印时间小于这个数值时，打印速度将会降低，从而获得更好的冷却效果。"
+    },
+    "slow_down_min_speed": {
+      "label": "最小打印速度",
+      "tooltip": "自动冷却降速的最小打印速度"
+    },
+    "slowdown_end_acc": {
+      "label": "结束高度处加速度"
+    },
+    "slowdown_end_height": {
+      "label": "结束高度",
+      "tooltip": "参数“结束高度”应大于“起始高度“，否则”随高度降速“功能将不起作用！"
+    },
+    "slowdown_end_speed": {
+      "label": "结束高度处速度"
+    },
+    "slowdown_start_acc": {
+      "label": "起始高度处加速度"
+    },
+    "slowdown_start_height": {
+      "label": "起始高度",
+      "tooltip": "高度开始减缓。"
+    },
+    "slowdown_start_speed": {
+      "label": "起始高度处速度"
+    },
+    "small_perimeter_speed": {
+      "label": "小轮廓",
+      "tooltip": "这个设置将影响半径小于等于小轮廓阈值的轮廓（通常是孔）的速度。如果以百分比形式表示（例如：80%），则将根据外墙速度进行计算。设置为0代表自动调速。"
+    },
+    "small_perimeter_threshold": {
+      "label": "小轮廓阈值",
+      "tooltip": "这设置了小轮廓长度的阈值。默认阈值为0毫米。"
+    },
+    "smooth_coefficient": {
+      "label": "平滑系数",
+      "tooltip": "数值越小速度过渡区越大。0表示不应用。"
+    },
+    "smooth_speed_discontinuity_area": {
+      "label": "平滑速度不连续区域",
+      "tooltip": "在速度不连续区域添加速度过渡区"
+    },
+    "solid_infill_filament": {
+      "label": "实心填充耗材",
+      "tooltip": "用于打印实体填充的耗材"
+    },
+    "sparse_infill_acceleration": {
+      "label": "稀疏填充",
+      "tooltip": "稀疏填充的加速度。如果该值表示为百分比（例如100%），则将根据默认加速度进行计算。"
+    },
+    "sparse_infill_anchor": {
+      "label": "稀疏填充铆线长度",
+      "tooltip": "使用一小段额外的走线将稀疏填充和内墙连接在一起。如果表示为百分比(例如:15%)，则数值表示相对于稀疏填充的线宽。切片软件尝试将两条紧密的填充线连接到一个短的轮廓线段上。如果找不到短于“填充锚点最大值”的轮廓线段，则填充线只在一侧连接到轮廓线段，并且所选取的轮廓线段的长度仅限于此参数，但不超过“锚点长度最大值”。将此参数设置为零以禁用连接到单个填充线的锚点轮廓。"
+    },
+    "sparse_infill_anchor_max": {
+      "label": "稀疏填充铆线最大长度",
+      "tooltip": "使用一小段额外的走线将稀疏填充和内墙连接在一起。如果表示为百分比(例如:15%)，则数值表示相对于稀疏填充的线宽。切片软件尝试将两条紧密的填充线连接到一个短的轮廓线段上。如果找不到短于该参数的轮廓线段，则填充线只在一侧连接到轮廓线段，并且所选取的轮廓线段的长度仅限于“填充锚点”，但不超过此参数。将此参数设置为零以禁用锚点。"
+    },
+    "sparse_infill_density": {
+      "label": "稀疏填充密度",
+      "tooltip": "稀疏填充密度, 100%% 意味着完全实心。"
+    },
+    "sparse_infill_filament": {
+      "label": "稀疏填充耗材",
+      "tooltip": "用于打印内部稀疏填充的耗材"
+    },
+    "sparse_infill_lattice_angle_1": {
+      "label": "晶格角度 1",
+      "tooltip": "2D晶格的第一组在Z方向的排列角度。零度为垂直排列。"
+    },
+    "sparse_infill_lattice_angle_2": {
+      "label": "晶格角度 2",
+      "tooltip": "2D晶格的第二组在Z方向的排列角度。零度为垂直排列。"
+    },
+    "sparse_infill_line_width": {
+      "label": "稀疏填充",
+      "tooltip": "内部稀疏填充的线宽"
+    },
+    "sparse_infill_pattern": {
+      "label": "稀疏填充图案",
+      "tooltip": "内部稀疏填充的走线图案",
+      "enum_labels": [
+        "同心",
+        "直线",
+        "网格",
+        "线",
+        "立方体",
+        "三角形",
+        "内六边形",
+        "螺旋体",
+        "蜂窝",
+        "自适应立方体",
+        "直线排列",
+        "3D 蜂窝",
+        "希尔伯特曲线",
+        "阿基米德螺旋",
+        "八角螺旋",
+        "支撑立方体",
+        "闪电",
+        "交叉层叠",
+        "Zig Zag",
+        "Cross Zag",
+        "Locked Zag",
+        "二维晶格"
+      ]
+    },
+    "sparse_infill_speed": {
+      "label": "稀疏填充",
+      "tooltip": "内部稀疏填充的打印速度"
+    },
+    "spiral_mode": {
+      "label": "旋转花瓶",
+      "tooltip": "沿着对象的外轮廓螺旋上升，将实体模型转变为只有底面实心层和侧面单层墙壁的打印。最后生成的打印件没有接缝。"
+    },
+    "spiral_mode_max_xy_smoothing": {
+      "label": "最大XY平滑阈值",
+      "tooltip": "最大的XY平面移动距离。当以%为单位时，基于喷嘴直径计算。"
+    },
+    "spiral_mode_smooth": {
+      "label": "平滑旋转花瓶",
+      "tooltip": "平滑花瓶模式在XY平面上作偏移以达到隐藏接缝的结果。"
+    },
+    "standby_temperature_delta": {
+      "label": "软化温度"
+    },
+    "start_end_points": {
+      "label": "起始终止点",
+      "tooltip": "从切割区域到垃圾桶的起始和结束点。"
+    },
+    "supertack_plate_temp": {
+      "label": "其它层",
+      "full_label": "床温",
+      "tooltip": "非首层热床温度。0值表示这个耗材丝不支持低温打印热床"
+    },
+    "supertack_plate_temp_initial_layer": {
+      "label": "首层",
+      "full_label": "首层床温",
+      "tooltip": "初始层的床温。值0表示耗材丝不支持在增稳低温打印板上打印"
+    },
+    "support_air_filtration": {
+      "label": "支持空气过滤增强",
+      "tooltip": "如果打印机支持空气过滤增强，请启用此选项。"
+    },
+    "support_angle": {
+      "label": "模式角度",
+      "tooltip": "设置支撑图案在水平面的旋转角度。"
+    },
+    "support_base_pattern": {
+      "label": "支撑主体图案",
+      "tooltip": "支撑走线图案",
+      "enum_labels": [
+        "默认",
+        "直线",
+        "直线网格",
+        "蜂窝",
+        "闪电",
+        "空心"
+      ]
+    },
+    "support_base_pattern_spacing": {
+      "label": "主体图案线距",
+      "tooltip": "支撑线距"
+    },
+    "support_bottom_interface_spacing": {
+      "label": "底部接触面线距",
+      "tooltip": "底部接触面走线的线距。0表示实心接触面。"
+    },
+    "support_bottom_z_distance": {
+      "label": "底部Z距离",
+      "tooltip": "支撑生成于模型表面时，支撑面底部和模型之间的z间隙"
+    },
+    "support_box_temp_control": {
+      "label": "支持控制盒子温度"
+    },
+    "support_chamber_temp_control": {
+      "label": "支持腔温控制",
+      "tooltip": "此选项在支持腔温控制时启用。"
+    },
+    "support_critical_regions_only": {
+      "label": "仅支撑关键区域",
+      "tooltip": "仅对关键区域生成支撑，包括尖尾、悬臂等。"
+    },
+    "support_expansion": {
+      "label": "普通支撑拓展",
+      "tooltip": "在水平方向对普通支撑进行拓展（+）或收缩（-）"
+    },
+    "support_filament": {
+      "label": "支撑/筏层主体",
+      "tooltip": "打印支撑主体和筏层的耗材丝。\"默认\"代表不指定特定的耗材丝，并使用当前耗材"
+    },
+    "support_interface_bottom_layers": {
+      "label": "底部接触面层数",
+      "tooltip": "底部界面层的数量"
+    },
+    "support_interface_filament": {
+      "label": "支撑/筏层界面",
+      "tooltip": "打印支撑接触面的耗材丝。\"默认\"代表不指定特定的耗材丝，并使用当前耗材"
+    },
+    "support_interface_loop_pattern": {
+      "label": "接触面采用圈形走线。",
+      "tooltip": "使用圈形走线覆盖顶部接触面。默认关闭。"
+    },
+    "support_interface_not_for_body": {
+      "label": "界面材料不用于主体",
+      "tooltip": "避免使用支撑界面材料打印支撑主体。"
+    },
+    "support_interface_pattern": {
+      "label": "支撑面图案",
+      "tooltip": "支撑接触面的走线图案。支撑接触面的默认图案为交叠的直线",
+      "enum_labels": [
+        "默认",
+        "直线",
+        "同心",
+        "交叠的直线",
+        "网格"
+      ]
+    },
+    "support_interface_spacing": {
+      "label": "顶部接触面线距",
+      "tooltip": "接触面的线距。零表示实心接触面。线距需要为零以使用enable_support_ironing"
+    },
+    "support_interface_speed": {
+      "label": "支撑面",
+      "tooltip": "支撑面速度"
+    },
+    "support_interface_top_layers": {
+      "label": "顶部接触面层数",
+      "tooltip": "顶部接触面层数"
+    },
+    "support_ironing_direction": {
+      "label": "支撑熨烫方向",
+      "tooltip": "熨烫的角度，控制顶部表面和熨烫之间的相对角度"
+    },
+    "support_ironing_flow": {
+      "label": "支撑熨烫流量",
+      "tooltip": "熨烫时相对正常层高流量的材料量。过高的数值将会导致表面材料过挤出。"
+    },
+    "support_ironing_inset": {
+      "label": "支撑熨烫内缩",
+      "tooltip": "这个表示熨烫区域距离轮廓边界的距离，0表示不使用。"
+    },
+    "support_ironing_pattern": {
+      "label": "支撑熨烫模式",
+      "enum_labels": [
+        "同心",
+        "直线"
+      ]
+    },
+    "support_ironing_spacing": {
+      "label": "支撑熨烫间距",
+      "tooltip": "熨烫走线的间距"
+    },
+    "support_ironing_speed": {
+      "label": "支撑熨烫速度",
+      "tooltip": "熨烫的打印速度"
+    },
+    "support_line_width": {
+      "label": "支撑",
+      "tooltip": "支撑的线宽"
+    },
+    "support_multi_bed_types": {
+      "label": "支持多种床型"
+    },
+    "support_object_first_layer_gap": {
+      "label": "支撑/对象首层间距",
+      "tooltip": "物体与其首层支撑之间的 XY 间隔。"
+    },
+    "support_object_xy_distance": {
+      "label": "支撑/模型xy间距",
+      "tooltip": "模型和支撑之间XY分离距离"
+    },
+    "support_on_build_plate_only": {
+      "label": "仅在打印板生成",
+      "tooltip": "不在模型表面上生成支撑，只在热床上生成。"
+    },
+    "support_remove_small_overhang": {
+      "label": "移除小悬空",
+      "tooltip": "移除可能并不需要支撑的小悬空。"
+    },
+    "support_speed": {
+      "label": "支撑",
+      "tooltip": "支撑打印速度"
+    },
+    "support_style": {
+      "label": "样式",
+      "tooltip": "支撑的样式和形状。对于普通支撑，将支撑投射到一个规则的网格中，将创建更稳定的支撑（默认），而紧贴的支撑塔将节省材料并减少物体的瑕疵。\n对于树形支撑，苗条树将更激进地合并树枝，并节省大量的材料；粗壮树会产生更大更强壮的支撑结构，但用料更多；而混合树是苗条树和普通支撑的结合，它会在大的平面悬垂下创建与正常支撑类似的结构；有机树将产生更有机的树状结构，并且减少界面层，这使得它们更容易被移除。多数情况下，默认风格是有机树，如果启用了自适应层高或使用了可溶性支撑材料，则为混合树。",
+      "enum_labels": [
+        "默认",
+        "网格",
+        "紧贴",
+        "苗条树",
+        "粗壮树",
+        "混合树",
+        "有机树"
+      ]
+    },
+    "support_threshold_angle": {
+      "label": "阈值角度",
+      "tooltip": "将会为悬垂角度低于阈值的模型表面生成支撑。"
+    },
+    "support_top_z_distance": {
+      "label": "顶部Z距离",
+      "tooltip": "支撑顶部和模型之间的z间隙"
+    },
+    "support_type": {
+      "label": "类型",
+      "tooltip": "普通（自动）和树状（自动）用于自动生成支撑体。如果选择普通（手动）或树状（手动），仅会在支撑强制面上生成支撑。",
+      "enum_labels": [
+        "普通(自动)",
+        "树状(自动)",
+        "普通(手动)",
+        "树状(手动)"
+      ]
+    },
+    "symmetric_infill_y_axis": {
+      "label": "填充关于y轴对称",
+      "tooltip": "如果一个模型中有两个关于y轴对称的部件，并且您希望使得这两个部分的填充纹理关于y轴对称。请在其中一个部件上勾选上这个功能。"
+    },
+    "temperature_vitrification": {
+      "label": "软化温度",
+      "tooltip": "在此温度下材料会软化，因此当热床温度达到或超过此温度时，强烈建议打开前门和/或取下上部玻璃以防止堵塞。警告：启用极地冷却器时，请保持 PLA 打印仓温度 ≤45°C，以确保打印质量并防止线材问题。"
+    },
+    "template_custom_gcode": {
+      "label": "自定义 G-code",
+      "tooltip": "该G-code是定制化指令"
+    },
+    "textured_plate_temp": {
+      "label": "其它层",
+      "full_label": "床温",
+      "tooltip": "非首层热床温度。0值表示这个耗材丝不支持纹理PEI热床"
+    },
+    "textured_plate_temp_initial_layer": {
+      "label": "首层",
+      "full_label": "首层床温",
+      "tooltip": "首层热床温度。0值表示这个耗材丝不支持纹理PEI热床"
+    },
+    "thick_bridges": {
+      "label": "厚桥",
+      "tooltip": "如果启用，桥接会更可靠，可以桥接更长的距离，但可能看起来更糟。如果关闭，桥梁看起来更好，但只适用于较短的桥接距离。"
+    },
+    "thumbnail_size": {
+      "label": "G代码缩略图",
+      "tooltip": "图片大小存储到.gcode和.sl1/.sl1s文件中，格式如下：“XxY，XxY…”"
+    },
+    "thumbnails_formats": {
+      "label": "G代码缩略图格式",
+      "tooltip": "G代码缩略图的格式：PNG表示最佳质量，JPG表示最小尺寸"
+    },
+    "time_lapse_gcode": {
+      "label": "延时摄影G-code"
+    },
+    "timelapse_type": {
+      "label": "延时摄影",
+      "tooltip": "如果启用平滑模式或者传统模式，将在每次打印时生成延时摄影视频。打印完每层后，将用内置相机拍摄快照。打印完成后，所有这些快照会组合成一个延时视频。如果启用平滑模式，打印完每层后，工具头将移动到吐料槽，然后拍摄快照。由于平滑模式在拍摄快照的过程中熔丝可能会从喷嘴中泄漏，因此需要使用擦料塔进行喷嘴擦拭。",
+      "enum_labels": [
+        "传统模式",
+        "平滑模式"
+      ]
+    },
+    "top_area_threshold": {
+      "label": "顶部区域阈值",
+      "tooltip": "顶部区域的最小宽度，单位是墙线宽的百分比。"
+    },
+    "top_color_penetration_layers": {
+      "label": "顶部涂色渗透层数",
+      "tooltip": "顶部涂色渗透的层数"
+    },
+    "top_one_wall_type": {
+      "label": "顶面单层墙",
+      "tooltip": "顶面只使用单层墙，从而更多的空间能够使用顶部填充图案。可以应用于最顶部表面或所有顶部表面。",
+      "enum_labels": [
+        "不使用",
+        "顶面",
+        "最顶面"
+      ]
+    },
+    "top_shell_layers": {
+      "label": "顶部壳体层数",
+      "full_label": "顶部壳体层数",
+      "tooltip": "顶部壳体实心层层数，包括顶面。当由该层数计算的厚度小于顶部壳体厚度，切片时会增加顶部壳体的层数"
+    },
+    "top_shell_thickness": {
+      "label": "顶部壳体厚度",
+      "full_label": "顶部壳体厚度",
+      "tooltip": "如果由顶部壳体层数算出的厚度小于这个数值，那么切片时将自动增加顶部壳体层数。这能够避免当层高很小时，顶部壳体过薄。0表示关闭这个设置，同时顶部壳体的厚度完全由顶部壳体层数决定"
+    },
+    "top_solid_infill_flow_ratio": {
+      "label": "顶部表面流量比例",
+      "tooltip": "这个因素影响着顶部实心填充的材料用量。您可以略微减小它，以获得光滑的表面质感"
+    },
+    "top_surface_acceleration": {
+      "label": "顶面",
+      "tooltip": "顶面填充的加速度。使用较低值可能会改善顶面质量"
+    },
+    "top_surface_density": {
+      "label": "顶面密度",
+      "tooltip": "顶面的填充密度，100%表示顶层完全实心填充。较低值会产生有纹理的顶层表面，0%时只有顶层墙体被创建。此设置用于美观或功能性目的，不用于解决诸如过量挤出等问题。"
+    },
+    "top_surface_jerk": {
+      "label": "顶面",
+      "tooltip": "顶层表面抖动"
+    },
+    "top_surface_line_width": {
+      "label": "顶面",
+      "tooltip": "顶面的线宽"
+    },
+    "top_surface_pattern": {
+      "label": "顶面图案",
+      "tooltip": "顶面填充的走线图案",
+      "enum_labels": [
+        "同心",
+        "直线",
+        "单调",
+        "单调线",
+        "直线排列",
+        "希尔伯特曲线",
+        "阿基米德螺旋",
+        "八角螺旋"
+      ]
+    },
+    "top_surface_speed": {
+      "label": "顶面",
+      "tooltip": "顶面实心填充的速度"
+    },
+    "top_z_overrides_xy_distance": {
+      "label": "Z 覆盖 X/Y",
+      "tooltip": "当顶部z距离覆盖支撑/模型xy间距时，优先确保在悬垂下方生成支撑，并与模型保持与顶部z距离大小相同的间隙；反之，支撑与模型之间的间隙始终遵循支撑/模型xy间距。仅建议在使用混合树时启用此项。"
+    },
+    "travel_acceleration": {
+      "label": "空驶",
+      "tooltip": "除首层外空驶加速度"
+    },
+    "travel_jerk": {
+      "label": "空驶",
+      "tooltip": "行程抖动"
+    },
+    "travel_short_distance_acceleration": {
+      "label": "短程移动",
+      "tooltip": "用于外部轮廓附近短距离移动的加速度。短距离移动是指长度小于“回抽最小移动距离”的移动。\n\n较低的值（例如250-500毫米/秒²）可以减少锐角处的振铃伪影，同时不会显著影响打印时间。\n\n设置为0以禁用（使用正常的移动加速度）。"
+    },
+    "travel_speed": {
+      "label": "空驶",
+      "tooltip": "空驶的速度。空驶是无挤出量的快速移动。"
+    },
+    "tree_support_branch_angle": {
+      "label": "分支角度",
+      "tooltip": "此设置确定了允许树状支撑的最大悬垂角度。如果角度增加，可以更水平地打印分支，使它们可以到达更远的地方。"
+    },
+    "tree_support_branch_diameter": {
+      "label": "分支直径",
+      "tooltip": "此设置确定了树状支撑节点的初始直径。"
+    },
+    "tree_support_branch_diameter_angle": {
+      "label": "分支直径角度",
+      "tooltip": "树枝向底部逐渐变粗时的直径角度。角度为 0 会使树枝在整个长度上粗细一致。稍大一点的角度可以增加树状支撑的稳定性。"
+    },
+    "tree_support_branch_distance": {
+      "label": "分支距离",
+      "tooltip": "此设置确定了树状支撑的相邻节点之间的距离。"
+    },
+    "tree_support_wall_count": {
+      "label": "支撑外墙层数",
+      "tooltip": "此设置指定 [-1,2] 范围内的支撑墙数量。-1表示自动，0表示允许足够厚的支撑区域使用仅填充模式。"
+    },
+    "upward_compatible_machine": {
+      "label": "向上兼容的机器"
+    },
+    "use_firmware_retraction": {
+      "label": "硬件回抽",
+      "tooltip": "将回抽指令改为G10,G11"
+    },
+    "use_relative_e_distances": {
+      "label": "使用相对E距离",
+      "tooltip": "如果您的固件要求使用相对E值，请勾选此项；否则，请不要勾选。对于QIDI打印机，必须使用相对E距离。"
+    },
+    "vertical_shell_speed": {
+      "label": "斜面填充速度",
+      "tooltip": "包含悬垂区域的斜面填充速度。如果表示为百分比（如80%），则基数为内部实心填充速度。"
+    },
+    "volumetric_speed_coefficients": {
+      "label": "最大体积速度多项式系数"
+    },
+    "wall_distribution_count": {
+      "label": "墙分布计数",
+      "tooltip": "从中心开始计算的墙层数，线宽变化需要分布在这些墙走线上。较低的数值意味着外墙宽度更不易被改变"
+    },
+    "wall_filament": {
+      "label": "墙耗材",
+      "tooltip": "用于打印墙体的耗材"
+    },
+    "wall_generator": {
+      "label": "墙生成器",
+      "tooltip": "经典墙生成器产生的墙走线具有一致的挤出宽度，对狭窄区域使用填缝。Arachne引擎则产生变线宽的墙走线",
+      "enum_labels": [
+        "经典",
+        "Arachne"
+      ]
+    },
+    "wall_loops": {
+      "label": "墙层数",
+      "tooltip": "每一层的墙层数"
+    },
+    "wall_sequence": {
+      "label": "墙顺序",
+      "tooltip": "内圈墙/外圈墙的打印顺序",
+      "enum_labels": [
+        "内墙/外墙",
+        "外墙/内墙",
+        "内墙/外墙/内墙"
+      ]
+    },
+    "wall_transition_angle": {
+      "label": "墙过渡阈值角度",
+      "tooltip": "何时在偶数和奇数墙层数之间创建过渡段。角度大于这个阈值的楔形将不创建过渡段，并且不会在楔形中心打印墙走线以填补剩余空间。减小这个数值能减少中心墙走线的数量和长度，但可能会导致间隙或者过挤出"
+    },
+    "wall_transition_filter_deviation": {
+      "label": "墙过渡过滤间距",
+      "tooltip": "防止特定厚度变化规律的局部在多一层墙和少一层墙之间来回转换。这个参数将挤压宽度的范围扩大到[墙最小宽度-参数值, 2*墙最小宽度+参数值]。增大参数可以减少转换的次数，从而减少挤出开始/停止和空驶的时间。然而，大的挤出宽度变化会导致过挤出或欠挤出的问题。参数值表示为相对于喷嘴直径的百分比"
+    },
+    "wall_transition_length": {
+      "label": "墙过渡长度",
+      "tooltip": "当零件逐渐变薄导致墙的层数发生变化时，需要在过渡段分配一定的空间来分割和连接墙走线。参数值表示为相对于喷嘴直径的百分比"
+    },
+    "wipe": {
+      "label": "回抽时擦拭",
+      "tooltip": "当回抽时，让喷嘴沿着前面的走线方向继续移动，清除掉喷嘴上的漏料。这能够避免空驶结束打印新的区域时产生斑点。"
+    },
+    "wipe_distance": {
+      "label": "擦拭距离",
+      "tooltip": "表示回抽时擦拭的移动距离。"
+    },
+    "wipe_speed": {
+      "label": "擦拭速度",
+      "tooltip": "擦拭速度是根据此配置中指定的速度设置确定的。如果该值以百分比形式表示（例如80%），则将根据上方的移动速度设置进行计算。该参数的默认值为80%。"
+    },
+    "wrapping_detection_gcode": {
+      "label": "触碰裹头检测G-code"
+    },
+    "wrapping_detection_layers": {
+      "label": "触碰裹头检测层数",
+      "tooltip": "触碰裹头检测层数。"
+    },
+    "wrapping_exclude_area": {
+      "label": "探测排除裹头检测区域",
+      "tooltip": "探测排除裹头检测区域。"
+    },
+    "xy_contour_compensation": {
+      "label": "X-Y 外轮廓尺寸补偿",
+      "tooltip": "模型外轮廓的尺寸将在X-Y方向收缩或拓展特定值。正值代表扩大。负值代表缩小。这个功能通常在模型有装配问题时微调尺寸"
+    },
+    "xy_hole_compensation": {
+      "label": "X-Y 内轮廓尺寸补偿",
+      "tooltip": "垂直的孔洞的尺寸将在X-Y方向收缩或拓展特定值。正值代表扩大孔洞。负值代表缩小孔洞。这个功能通常在模型有装配问题时微调尺寸"
+    },
+    "z_direction_outwall_speed_continuous": {
+      "label": "平滑z方向外墙速度（实验）",
+      "tooltip": "平滑 Z 方向外墙速度以获得更好的表面质量。该功能会增加打印时间，同时无法在旋转花瓶模式下生效。"
+    },
+    "z_hop": {
+      "label": "回抽时抬升Z",
+      "tooltip": "回抽完成之后，喷嘴轻微抬升，和打印件之间产生一定间隙。这能够避免空驶时喷嘴和打印件剐蹭和碰撞。使用螺旋线抬升z能够减少拉丝。"
+    },
+    "z_hop_types": {
+      "label": "Z抬升方式",
+      "enum_labels": [
+        "自动",
+        "普通",
+        "斜向",
+        "螺旋"
+      ]
+    }
+  },
+  "ui": {
+    "Acceleration": "加速度",
+    "Acceleration limitation": "加速度限制",
+    "Accessory": "配件",
+    "Advanced": "高级",
+    "Auxiliary part cooling fan": "辅助部件冷却风扇",
+    "Basic information": "基础信息",
+    "Bed adhension": "热床粘接",
+    "Change filament G-code": "耗材丝更换G-code",
+    "Clumping Detection G-code": "触碰裹头检测G-code",
+    "Cooling": "冷却模式",
+    "Exhaust fan": "排风扇",
+    "Extruder": "挤出机",
+    "Extruder Clearance": "挤出机避让空间",
+    "Filament": "耗材丝",
+    "Filament end G-code": "耗材丝结束G-code",
+    "Filament scarf seam settings": "材料斜拼接缝参数",
+    "Filament start G-code": "耗材丝起始G-code",
+    "Flush options": "换料冲刷选项",
+    "G-code output": "G-code 输出",
+    "Initial layer speed": "首层速度",
+    "Ironing": "熨烫",
+    "Jerk limitation": "抖动限制",
+    "Jerk(XY)": "抖动（XY轴）",
+    "Layer change G-code": "换层G-code",
+    "Layer height": "层高",
+    "Layer height limits": "层高限制",
+    "Line width": "线宽",
+    "Machine end G-code": "打印机结束G-code",
+    "Machine gcode": "打印机G-code",
+    "Machine start G-code": "打印机起始G-code",
+    "Motion ability": "移动能力",
+    "Multi Filament": "多材料",
+    "Notes": "注释",
+    "Other layers speed": "其他层速度",
+    "Others": "其他",
+    "Part cooling fan": "部件冷却风扇",
+    "Pause G-code": "暂停 G-code",
+    "Position": "位置",
+    "Post-processing scripts": "后处理脚本",
+    "Precision": "精度",
+    "Prime tower": "擦料塔",
+    "Print temperature": "打印温度",
+    "Printable space": "可打印区域",
+    "Printing by object G-code": "逐件打印G-code",
+    "Quality": "质量",
+    "Raft": "筏层",
+    "Resonance avoidance": "避免共振",
+    "Retraction": "回抽",
+    "Retraction when switching material": "切换材料时的回抽量",
+    "Seam": "接缝",
+    "Setting Overrides": "参数覆盖",
+    "Sparse infill": "稀疏填充",
+    "Special mode": "特殊模式",
+    "Speed": "速度",
+    "Speed limitation": "速度限制",
+    "Strength": "强度",
+    "Support": "支撑",
+    "Support filament": "支撑耗材",
+    "Support ironing": "支撑熨烫",
+    "Template Custom G-code": "模板自定义G-code",
+    "Time lapse G-code": "延时摄影G-code",
+    "Top/bottom shells": "顶部/底部外壳",
+    "Travel speed": "空驶速度",
+    "Tree Support": "树状支撑",
+    "Volumetric speed limitation": "体积速度限制",
+    "Wall generator": "墙生成器",
+    "Walls": "墙"
+  }
+}

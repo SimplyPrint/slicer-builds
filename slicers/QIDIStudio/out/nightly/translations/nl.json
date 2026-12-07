@@ -1,0 +1,2487 @@
+{
+  "schema_version": 1,
+  "locale": "nl",
+  "source_locale": "en",
+  "messages": {},
+  "settings": {
+    "accel_to_decel_enable": {
+      "label": "Accel_to_decel inschakelen",
+      "tooltip": "De max_accel_to_decel van Klipper wordt automatisch aangepast"
+    },
+    "accel_to_decel_factor": {
+      "label": "accel_to_decel",
+      "tooltip": "Klippers max_accel_to_decel wordt aangepast aan dit percentage van de versnelling"
+    },
+    "activate_air_filtration": {
+      "label": "Activate air filtration",
+      "tooltip": "Activeer voor betere luchtfiltratie"
+    },
+    "additional_cooling_fan_speed": {
+      "label": "Ventilator snelheid",
+      "tooltip": "Snelheid van de koelventilator van het hulpgedeelte. De hulpventilator draait op deze snelheid tijdens het afdrukken, behalve voor de eerste lagen, waarvoor geen koellagen gelden."
+    },
+    "additional_cooling_fan_speed_unseal": {
+      "label": "Ventilatorsnelheid bij ontgrendeling",
+      "tooltip": "Snelheid van de hulpkoelventilator in ontgrendelde toestand. De hulpventilator zal op deze snelheid draaien tijdens het printen, behalve tijdens de eerste paar lagen die geen koellagen hebben."
+    },
+    "additional_fan_full_speed_layer": {
+      "label": "Volledige snelheid op laag",
+      "tooltip": "De snelheid van de hulpventilator wordt lineair opgeschroefd vanaf laag \"Voor de eerste\" tot het maximum bij laag \"Volledige ventilatorsnelheid bij laag\". \"Volledige ventilatorsnelheid bij laag\" wordt genegeerd als deze lager is dan \"Voor de eerste\", in welk geval de ventilator op de maximaal toegestane snelheid zal draaien bij laag \"Voor de eerste\" + 1."
+    },
+    "alternate_extra_wall": {
+      "label": "Alternatieve extra wand",
+      "tooltip": "Voeg een extra wand toe op afwisselende lagen om de hechting tussen de lagen en de sterkte van het onderdeel te verbeteren, zonder de volledige kosten van een permanente extra wand."
+    },
+    "apply_scarf_seam_on_circles": {
+      "label": "Sjaalnaad op compensatiecirkels",
+      "tooltip": "Op cirkels wordt een sjaalnaad aangebracht voor een betere maatnauwkeurigheid."
+    },
+    "auxiliary_fan": {
+      "label": "Extra koel ventilator",
+      "tooltip": "Schakel deze optie in als de machine een ventilator voor de enclosure heeft"
+    },
+    "avoid_crossing_wall_includes_support": {
+      "label": "Vermijd overstekende muur - Inclusief ondersteuning",
+      "tooltip": "Inclusief ondersteuning terwijl het vermijden van het kruisen van muren."
+    },
+    "bed_custom_model": {
+      "label": "Bed aangepast model"
+    },
+    "bed_custom_texture": {
+      "label": "Bed aangepaste textuur"
+    },
+    "bed_exclude_area": {
+      "label": "Bed uitsluiten gebied",
+      "tooltip": "Onafdrukbaar gebied in XY-vlak. Printers uit de X1-serie gebruiken bijvoorbeeld de linkervoorhoek om filament af te slicen tijdens het verwisselen van filament. Het gebied wordt uitgedrukt als polygoon door punten in het volgende formaat: „xxY, xxY,...”"
+    },
+    "bed_temperature_formula": {
+      "label": "Type bedtemperatuur",
+      "tooltip": "Deze optie bepaalt hoe de bedtemperatuur wordt ingesteld tijdens het slicen: op basis van de temperatuur van het eerste filament of de hoogste temperatuur van de geprinte filamenten.",
+      "enum_labels": [
+        "Door Eerste gloeidraad",
+        "Door hoogste temperatuur"
+      ]
+    },
+    "before_layer_change_gcode": {
+      "label": "G-Code voor de laag wijziging",
+      "tooltip": "Deze G-code wordt bij elke laagwissel ingevoegd voordat z-lift"
+    },
+    "best_object_pos": {
+      "label": "Beste objectpositie",
+      "tooltip": "Beste automatisch schikkende positie in het bereik [0,1] met betrekking tot de bedvorm."
+    },
+    "bottom_color_penetration_layers": {
+      "label": "Penetratielagen voor bodemverf",
+      "tooltip": "Dit is het aantal lagen van de bovenste verfdoordringing."
+    },
+    "bottom_shell_layers": {
+      "label": "Aantal bodemlagen",
+      "full_label": "Aantal bodemlagen",
+      "tooltip": "Dit is het aantal vaste lagen van de onderkant inclusief de onderste oppervlaktelaag. Wanneer de door deze waarde berekende dikte dunner is dan de dikte van de onderste laag, worden de onderste lagen vergroot"
+    },
+    "bottom_shell_thickness": {
+      "label": "Bodemdikte",
+      "full_label": "Bodemdikte",
+      "tooltip": "Het aantal onderste vaste lagen wordt verhoogd bij het slicen als de dikte berekend door de onderste lagen van de schaal dunner is dan deze waarde. Dit kan voorkomen dat de schelp te dun wordt wanneer de laaghoogte klein is. 0 betekent dat deze instelling is uitgeschakeld en dat de dikte van de bodemschelp wordt bepaald door de bodemschelplagen."
+    },
+    "bottom_surface_density": {
+      "label": "Dichtheid bodemoppervlak",
+      "tooltip": "Dichtheid van de onderkant oppervlakte-invulling, 100%% betekent een volledig solide gevulde bovenste laag. Lagere waarden creëren een gestructureerde onderkant, bedoeld voor esthetische of functionele doeleinden, niet om problemen zoals over-extrusie op te lossen.\nWAARSCHUWING: Het verlagen van deze waarde kan de hechting aan het bed negatief beïnvloeden."
+    },
+    "bottom_surface_pattern": {
+      "label": "Bodem oppvlakte patroon",
+      "tooltip": "Lijnpatroon van bodemvulling, niet van brugvulling",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning",
+        "Monotoon",
+        "Monotone lijn",
+        "Uitgelijnd Rechtlijnig",
+        "Hilbert Curve",
+        "Archimedean Chords",
+        "Octagram Spiraal"
+      ]
+    },
+    "box_temperature": {
+      "label": "Behuizingstemperatuur",
+      "full_label": "Behuizingstemperatuur",
+      "tooltip": "Stel de kamertemperatuur in tijdens het printen. Stel in op 0 (uitgeschakeld)."
+    },
+    "box_temperature_range_high": {
+      "label": "Maximum"
+    },
+    "box_temperature_range_low": {
+      "label": "Minimaal"
+    },
+    "bridge_angle": {
+      "label": "Richting van de brug",
+      "tooltip": "Overbruggingshoek opheffen. Als dit op nul wordt gezet, wordt de overbruggingshoek automatisch berekend. Anders wordt de opgegeven hoek gebruikt voor externe bruggen. Gebruik 180° voor een nulhoek."
+    },
+    "bridge_flow": {
+      "label": "Brugflow",
+      "tooltip": "Verlaag deze waarde iets (bijvoorbeeld 0,9) om de hoeveelheid materiaal voor de brug te verminderen en de doorbuiging te verbeteren."
+    },
+    "bridge_no_support": {
+      "label": "Geen support bij bruggen toepassen",
+      "tooltip": "Ondersteun niet het hele bruggebied om minder ondersteuning te gebruiken. Kortere bruggen kunnen meestal direct zonder ondersteuning worden afgedrukt."
+    },
+    "bridge_speed": {
+      "label": "Brug",
+      "tooltip": "Snelheid van brug en volledig overhangende muur"
+    },
+    "brim_object_gap": {
+      "label": "Ruimte tussen rand en object",
+      "tooltip": "Een opening tussen de binnenste randlijn en het voorwerp kan ervoor zorgen dat de rand gemakkelijker kan worden verwijderd."
+    },
+    "brim_type": {
+      "label": "Rand type",
+      "tooltip": "Dit regelt het genereren van de rand aan de buiten- en/of binnenkant van modellen. Auto betekent dat de randbreedte automatisch wordt geanalyseerd en berekend.",
+      "enum_labels": [
+        "Automatisch",
+        "Beschilderd",
+        "Alleen de buitenrand",
+        "Alleen binnenrand",
+        "Buiten- en binnenrand",
+        "Geen extra rand (brim)"
+      ]
+    },
+    "brim_width": {
+      "label": "Rand breedte",
+      "tooltip": "Afstand van het model tot de buitenste randlijn"
+    },
+    "chamber_temperatures": {
+      "label": "Kamertemperatuur",
+      "full_label": "Kamertemperatuur",
+      "tooltip": "Higher chamber temperature can help suppress or reduce warping and potentially lead to higher interlayer bonding strength for high temperature materials like ABS, ASA, PC, PA and so on. At the same time, the air filtration of ABS and ASA will get worse.While for PLA, PETG, TPU, PVA and other low temperature materials, the actual chamber temperature should not be high to avoid clogs, so 0 (turned off) is highly recommended."
+    },
+    "change_filament_gcode": {
+      "label": "Filament G-code aanpassen",
+      "tooltip": "Deze gcode wordt ingevoegd wanneer de gloeidraad wordt gewisseld, inclusief T-commando om gereedschapswissel te activeren"
+    },
+    "circle_compensation_manual_offset": {
+      "label": "Door gebruiker aangepaste offset",
+      "tooltip": "Als u een strakkere of lossere montage wilt hebben, kunt u deze waarde instellen. Als het positief is, geeft dit aan, anders geeft het losraken aan"
+    },
+    "circle_compensation_speed": {
+      "label": "Cirkelcompensatiesnelheid"
+    },
+    "close_additional_fan_first_x_layers": {
+      "label": "Voor de eerste",
+      "tooltip": "Stel speciale extra koelventilator in voor de eerste bepaalde lagen."
+    },
+    "close_fan_the_first_x_layers": {
+      "label": "Voor de eerste",
+      "tooltip": "Stel een speciale koelventilator in voor de eerste lagen. De koelventilator van de eerste laag wordt gesloten om een betere hechting van de printplaat te krijgen en wordt gebruikt voor de automatische koelfunctie"
+    },
+    "compatible_printers": {
+      "label": "Geschikte machine"
+    },
+    "compatible_printers_condition": {
+      "label": "Conditie van geschikte machine"
+    },
+    "compatible_prints": {
+      "label": "Geschikte proces profielen"
+    },
+    "compatible_prints_condition": {
+      "label": "Conditie van -geschikte proces profielen"
+    },
+    "complete_print_exhaust_fan_speed": {
+      "label": "Ventilator snelheid",
+      "tooltip": "Snelheid van de uitblaasventilator nadat het afdrukken is voltooid"
+    },
+    "cool_plate_temp": {
+      "label": "Andere lagen",
+      "full_label": "Printbed temperatuur",
+      "tooltip": "Dit is de bedtemperatuur voor alle lagen behalve de eerste. Een waarde van 0 betekent dat het filament het afdrukken op de Cool Plate niet ondersteunt."
+    },
+    "cool_plate_temp_initial_layer": {
+      "label": "Eerste laag",
+      "full_label": "Initiële laag bed temperatuur",
+      "tooltip": "Dit is de bedtemperatuur van de beginlaag. Een waarde van 0 betekent dat het filament printen op de Cool Plate niet ondersteunt."
+    },
+    "cooling_filter_enabled": {
+      "label": "Gebruik koelfilter",
+      "tooltip": "Schakel dit in als de printer koelingsfilter ondersteunt"
+    },
+    "cooling_perimeter_transition_distance": {
+      "label": "Omtrek overgangsafstand",
+      "tooltip": "Afstand in millimeters vóór het einde van de vertraagde randen waar de oorspronkelijke printsnelheid geleidelijk wordt hersteld. Dit vermindert kwaliteitsproblemen bij de overgang van vertraagde kenmerken naar snelle printen van de buitenste randen.\n\nAlleen van toepassing wanneer de koellogica 'Consistent oppervlak' is geselecteerd.\nAanbevolen waarde: 5-10 mm. Stel in op 0 om uit te schakelen."
+    },
+    "cooling_slowdown_logic": {
+      "label": "Vertragingslogica voor koeling",
+      "tooltip": "Bepaalt hoe de printer vertraagt wanneer de minimale laagtijd niet is bereikt.\n\n'Gelijkmatige koeling' vertraagt alle printonderdelen gelijkmatig (huidig standaardgedrag).\n\n'Consistent oppervlak' geeft prioriteit aan het vertragen van de vulling en de binnenste randen, terwijl de snelheid van de buitenste randen behouden blijft voor een betere oppervlakteafwerking op glanzende filamenten. Dit helpt VFA (Vertical Fine Artifacts) te verminderen en zorgt voor een consistente glans van het oppervlak.",
+      "enum_labels": [
+        "Gelijkmatige koeling",
+        "Een consistent oppervlak"
+      ]
+    },
+    "counter_coef_1": {
+      "label": "Teller Coef 1"
+    },
+    "counter_limit_max": {
+      "label": "Contourgrens max"
+    },
+    "counter_limit_min": {
+      "label": "Contourgrens min"
+    },
+    "curr_bed_type": {
+      "label": "Printbed type",
+      "tooltip": "Printbedden ondersteund door de printer",
+      "enum_labels": [
+        "Cool (koud) printbed",
+        "Engineering plate (technisch printbed)",
+        "Gladde PEI Plaat / Hoge Temp Plaat",
+        "PEI plaat met structuur",
+        "QIDI Koelplaat SuperTack"
+      ]
+    },
+    "default_acceleration": {
+      "label": "Normaal printen",
+      "tooltip": "De standaardversnelling van zowel normaal printen als reizen, behalve de eerste laag"
+    },
+    "default_filament_colour": {
+      "label": "Standaardkleur",
+      "tooltip": "Standaard filamentkleur"
+    },
+    "default_filament_profile": {
+      "label": "Standaard filament profiel",
+      "tooltip": "Standaard filamentprofiel wanneer wordt overgeschakeld naar dit machineprofiel"
+    },
+    "default_jerk": {
+      "label": "Standaard",
+      "tooltip": "Standaard jerk"
+    },
+    "default_nozzle_volume_type": {
+      "label": "Standaard type nozzle volume",
+      "enum_labels": [
+        "Standaard",
+        "Hoge stroom",
+        "Hybride",
+        "TPU High Flow"
+      ]
+    },
+    "default_print_profile": {
+      "label": "Standaard proces profiel",
+      "tooltip": "Standaardprocesprofiel wanneer wordt overgeschakeld naar dit machineprofiel"
+    },
+    "deretraction_speed": {
+      "label": "Onttrekkingssnelheid",
+      "full_label": "Onttrekkingssnelheid",
+      "tooltip": "Snelheid voor herladen van filament in extruder: 0 betekent dezelfde snelheid als terugtrekken"
+    },
+    "detect_floating_vertical_shell": {
+      "label": "Drijvende verticale schelpen detecteren",
+      "tooltip": "Detecteer overhangende paden in verticale schelpen en vertraag ze met de snelheid van de brug."
+    },
+    "detect_narrow_internal_solid_infill": {
+      "label": "Detecteer dichte interne solide vulling (infill)",
+      "tooltip": "Deze optie detecteert automatisch smalle interne solid infill gebieden. Indien ingeschakeld, wordt een concentrisch patroon gebruikt voor het gebied om het afdrukken te versnellen. Anders wordt standaard een rechtlijnig patroon gebruikt."
+    },
+    "detect_overhang_wall": {
+      "label": "Overhange wand detecteren",
+      "tooltip": "Detecteer het percentage overhang ten opzichte van de lijnbreedte en gebruik verschillende snelheden om af te drukken. Voor 100 procent overhang wordt de brugsnelheid gebruikt."
+    },
+    "detect_thin_wall": {
+      "label": "Dunne wand detecteren",
+      "tooltip": "Detecteer dunne wand die geen twee regels kan bevatten. En gebruik een enkele lijn om af te drukken. Misschien niet goed afgedrukt, omdat het geen gesloten lus is"
+    },
+    "diameter_limit": {
+      "label": "Diameter limiet"
+    },
+    "draft_shield": {
+      "enum_labels": [
+        "Uitgeschakeld",
+        "Limited",
+        "Ingeschakeld"
+      ]
+    },
+    "during_print_exhaust_fan_speed": {
+      "label": "Ventilator snelheid",
+      "tooltip": "Snelheid van de afzuigventilator tijdens het printen. Deze snelheid overschrijft de snelheid in de aangepaste g-code van het filament."
+    },
+    "elefant_foot_compensation": {
+      "label": "\"Elephant foot\" compensatie",
+      "tooltip": "De eerste laag op de printplaat krimpen om het olifantenvoeteneffect te compenseren"
+    },
+    "embedding_wall_into_infill": {
+      "label": "De wand in de vulling integreren",
+      "tooltip": "Het insluiten van de wand in delen waar de wandlussen ontbreken, zorgt ervoor dat de wand naadloos aansluit op de vulling."
+    },
+    "enable_arc_fitting": {
+      "label": "Boog montage",
+      "tooltip": "Schakel dit in om een G-codebestand te krijgen met G2- en G3-bewegingen. De aanpassingstolerantie is hetzelfde als de resolutie"
+    },
+    "enable_circle_compensation": {
+      "label": "Automatische cirkelcontour-gatcompensatie",
+      "tooltip": "Vervalfunctie om de cirkelgaten en cirkelcontour te compenseren. Deze functie wordt gebruikt om de nauwkeurigheid van de cirkelgaten en -contouren met een diameter van minder dan 50 mm te verbeteren. Ondersteunt alleen PLA Basic, PLA CF, PET CF, PETG CF en PETG HF."
+    },
+    "enable_height_slowdown": {
+      "label": "Vertragen op hoogte",
+      "tooltip": "Schakel deze optie in om het afdrukken op hoogte te vertragen"
+    },
+    "enable_mixed_color_sublayer": {
+      "label": "Sublaag met gemengde kleur",
+      "tooltip": "Schakel het splitsen van sublagen voor gemengde kleuren in. Wanneer ingeschakeld, worden lagen die gemengde kleurfilamenten bevatten, gesplitst in sublagen om kleurmengingseffecten te bereiken."
+    },
+    "enable_order_independent_overlap_carving": {
+      "label": "Volgorde-onafhankelijke overlapuitsnijding",
+      "tooltip": "Als dit is ingeschakeld, worden overlappende modelonderdelen uitgesneden op basis van de grootte van de bounding box, zodat kleinere ingebedde onderdelen niet door grotere onderdelen worden verwijderd vanwege de volumevolgorde."
+    },
+    "enable_overhang_bridge_fan": {
+      "label": "Forceer koeling voor overhangende delen en bruggen (bridge)",
+      "tooltip": "Schakel deze optie in om de snelheid van de koelventilator van de printkop te optimaliseren voor overhang en bruggen"
+    },
+    "enable_overhang_speed": {
+      "label": "Afremmen voor overhangende delen",
+      "tooltip": "Schakel deze optie in om de snelheid omlaag te brengen voor verschillende overhangende hoeken"
+    },
+    "enable_pressure_advance": {
+      "label": "Pressure advance inschakelen"
+    },
+    "enable_prime_tower": {
+      "label": "Inschakelen",
+      "tooltip": "De afveegtoren kan worden gebruikt om de resten op de nozzle op te ruimen en de kamerdruk in de nozzle te stabiliseren, om defecten bij het afdrukken van voorwerpen te voorkomen."
+    },
+    "enable_support": {
+      "label": "Support inschakelen",
+      "tooltip": "Ondersteuning genereren inschakelen."
+    },
+    "enable_support_ironing": {
+      "label": "Strijkondersteuningsinterface inschakelen",
+      "tooltip": "Strijken is het gebruik van een kleine vloei om opnieuw op dezelfde hoogte van het oppervlak af te drukken om een vlak oppervlak gladder te maken. Deze instelling bepaalt of de ondersteunende interface of de vlakke interface wordt gestreken. Strijken van de ondersteuning werkt alleen op een solide interface, dat wil zeggen dat support_interface_spacing nul was en support_interface_pattern geen raster."
+    },
+    "enable_tower_interface_features": {
+      "label": "Schakel functies van de toreninterface in",
+      "tooltip": "Wanneer ingeschakeld, worden speciale instellingen voor temperatuur, pre-extrusie en purge gebruikt voor de interface-lagen van de prime tower (waar verschillende materialen samenkomen), om de kwaliteit van multi-materiaal gereedschappswissels te verbeteren."
+    },
+    "enable_wrapping_detection": {
+      "label": "Schakel detectie van klontvorming in",
+      "tooltip": "Schakel detectie van klontvorming in"
+    },
+    "eng_plate_temp": {
+      "label": "Andere lagen",
+      "full_label": "Printbed temperatuur",
+      "tooltip": "Dit is de bedtemperatuur voor lagen, behalve voor de eerste. Een waarde van 0 betekent dat het filament afdrukken op de Engineering Plate niet ondersteunt."
+    },
+    "eng_plate_temp_initial_layer": {
+      "label": "Eerste laag",
+      "full_label": "Initiële laag bed temperatuur",
+      "tooltip": "Dit is de bedtemperatuur van de beginlaag. Een waarde van 0 betekent dat het filament afdrukken op de Engineering Plate niet ondersteunt."
+    },
+    "ensure_vertical_shell_thickness": {
+      "label": "Zorg voor een verticale schaaldikte",
+      "tooltip": "Voeg massieve vulling toe in de buurt van hellende oppervlakken om de verticale dikte van de schaal te garanderen (boven+onder massieve lagen)",
+      "enum_labels": [
+        "Uitgeschakeld",
+        "Gedeeltelijk",
+        "Ingeschakeld"
+      ]
+    },
+    "exclude_object": {
+      "label": "Objecten uitsluiten",
+      "tooltip": "Schakel deze optie in om het EXCLUDE OBJECT-commando toe te voegen in g-code voor klipperfirmware-printer"
+    },
+    "expert_mode": {
+      "label": "Expertmodus",
+      "tooltip": "Indien ingeschakeld, gebruik de verouderde Fluidd-webinterface voor MQTT-capabele lokale apparaten. Indien uitgeschakeld, gebruik de ingebouwde statusinterface."
+    },
+    "extruder": {
+      "label": "Extruder"
+    },
+    "extruder_clearance_dist_to_rod": {
+      "label": "Afstand tot hengel",
+      "tooltip": "Horizontale afstand van de punt van de nozzle tot de verste rand van de hengel. Dit wordt gebruikt om botsingen te voorkomen bij het afdrukken van objecten per object."
+    },
+    "extruder_clearance_height_to_lid": {
+      "label": "Hoogte tot deksel",
+      "tooltip": "Afstand van de punt van de nozzle tot het deksel. Wordt gebruikt om botsingen te voorkomen bij het afdrukken van bijobjecten."
+    },
+    "extruder_clearance_height_to_rod": {
+      "label": "Hoogte tot geleider",
+      "tooltip": "Afstand van de punt van de nozzle tot de onderste staaf. Wordt gebruikt om botsingen te voorkomen bij het afdrukken van bijobjecten."
+    },
+    "extruder_clearance_max_radius": {
+      "label": "Maximale radius",
+      "tooltip": "Maximale spelingsradius rond extruder. Wordt gebruikt om botsingen te voorkomen bij het afdrukken op basis van objecten."
+    },
+    "extruder_colour": {
+      "label": "Extruder kleur",
+      "tooltip": "Wordt alleen gebruikt als een visuele weergave op de UI"
+    },
+    "extruder_nozzle_volume_type": {
+      "enum_labels": [
+        "Standaard",
+        "Hoge stroom",
+        "TPU High Flow"
+      ]
+    },
+    "extruder_offset": {
+      "label": "Extruder offset"
+    },
+    "extruder_printable_area": {
+      "label": "Extruder bedrukbaar gebied"
+    },
+    "extruder_printable_height": {
+      "label": "Afdrukbare hoogte extruder",
+      "tooltip": "Maximale afdrukbare hoogte van deze extruder die wordt beperkt door het mechanisme van de printer"
+    },
+    "extruder_type": {
+      "label": "Type",
+      "enum_labels": [
+        "Directe aandrijving",
+        "Bowden"
+      ]
+    },
+    "fan_cooling_layer_time": {
+      "label": "Laag tijd",
+      "tooltip": "De printkop ventilator wordt ingeschakeld voor lagen waarvan de geschatte printtijd korter is dan deze waarde. Ventilatorsnelheid wordt geïnterpoleerd tussen de minimale en maximale ventilatorsnelheden volgens de printtijd van de laag"
+    },
+    "fan_direction": {
+      "label": "Ventilator richting",
+      "tooltip": "Richting koelventilator van de printer",
+      "enum_labels": [
+        "Ongedefinieerd",
+        "Links",
+        "Rechts",
+        "Beide"
+      ]
+    },
+    "fan_max_speed": {
+      "label": "Ventilator snelheid",
+      "tooltip": "De snelheid van de ventilator op de printkop kan verhoogd worden als automatisch koelen is ingeschakeld. Dit is de maximale snelheidslimiet van de printkop ventilator"
+    },
+    "fan_min_speed": {
+      "label": "Ventilator snelheid",
+      "tooltip": "Minimale snelheid voor de printkop ventilator"
+    },
+    "filament_adaptive_volumetric_speed": {
+      "label": "Adaptieve volumetrische snelheid",
+      "tooltip": "Wanneer ingeschakeld, wordt de extrusieflow beperkt door de kleinste waarde van de berekende waarde (bepaald door lijnbreedte en laaghoogte) en de door de gebruiker gedefinieerde maximale flow. Wanneer uitgeschakeld, wordt alleen de door de gebruiker gedefinieerde maximale flow toegepast."
+    },
+    "filament_adhesiveness_category": {
+      "label": "Hechtvermogen Categorie",
+      "tooltip": "Filament categorie"
+    },
+    "filament_bridge_speed": {
+      "label": "Brug",
+      "tooltip": "Snelheid van brug en volledig overhangende muur"
+    },
+    "filament_change_length": {
+      "label": "Extruder wisselen",
+      "tooltip": "Als u de extruder verwisselt, is het aan te raden om een bepaalde lengte filament van de oorspronkelijke extruder te extruderen. Dit helpt het lekken van de nozzle te minimaliseren."
+    },
+    "filament_change_length_nc": {
+      "label": "Hot-end vervangen",
+      "tooltip": "Als u de hot-end verwisselt, is het aan te raden om een bepaalde lengte filament uit de oorspronkelijke nozzle te extruderen. Dit helpt het druipen van de nozzle te minimaliseren."
+    },
+    "filament_colour": {
+      "label": "Kleur",
+      "tooltip": "Wordt alleen gebruikt als een visuele weergave op de UI"
+    },
+    "filament_cooling_before_tower": {
+      "label": "Afkoeling veegtoren",
+      "tooltip": "Temperatuurdaling voor het binnengaan van de filamenttoren"
+    },
+    "filament_cost": {
+      "label": "Prijs",
+      "tooltip": "Prijs van filament. Alleen voor statistieken"
+    },
+    "filament_density": {
+      "label": "Dichtheid",
+      "tooltip": "Filamentdichtheid. Alleen voor statistieken"
+    },
+    "filament_deretraction_speed": {
+      "label": "Onttrekkingssnelheid",
+      "full_label": "Onttrekkingssnelheid",
+      "tooltip": "Snelheid voor herladen van filament in extruder: 0 betekent dezelfde snelheid als terugtrekken"
+    },
+    "filament_diameter": {
+      "label": "Diameter",
+      "tooltip": "De diameter van het filament wordt gebruikt om de extrusie in gcode te berekenen, dus het is belangrijk en moet nauwkeurig zijn"
+    },
+    "filament_enable_overhang_speed": {
+      "label": "Afremmen voor overhangende delen",
+      "tooltip": "Schakel deze optie in om de snelheid omlaag te brengen voor verschillende overhangende hoeken"
+    },
+    "filament_end_gcode": {
+      "label": "Einde G-code",
+      "tooltip": "Beëindig G-code wanneer het printen van dit filament is voltooid"
+    },
+    "filament_extruder_compatibility": {
+      "label": "Filament-extruder compatibiliteit",
+      "tooltip": "Een enkele 32-bit integer die het compatibiliteitsniveau van een filament over alle extruders (tot 10) codeert. Elke 3 bits vertegenwoordigen één extruder (bits [3*i, 3*i+2] voor extruder i). 0: printbaar, 1: fout, 2: kritieke waarschuwing, 3: waarschuwing, 4-7: gereserveerd"
+    },
+    "filament_flow_ratio": {
+      "label": "Flow verhouding",
+      "tooltip": "Het materiaal kan volumetrische veranderingen hebben na het wisselen tussen gesmolten toestand en kristallijne toestand. Deze instelling verandert alle extrusiestroom van dit filament in gcode proportioneel. Aanbevolen waarden liggen tussen 0,95 en 1,05. Misschien kun je deze waarde aanpassen om een mooi vlak oppervlak te krijgen als er een kleine overloop of onderloop is."
+    },
+    "filament_flush_temp": {
+      "label": "Spoeltemperatuur",
+      "tooltip": "temperatuur bij het spoelen van filament. 0 geeft de bovengrens aan van het aanbevolen temperatuurbereik van de nozzle"
+    },
+    "filament_flush_temp_fast": {
+      "label": "Spoeltemperatuur",
+      "tooltip": "Spoeltemperatuur voor de snelle spoelmodus."
+    },
+    "filament_flush_volumetric_speed": {
+      "label": "Spoelvolumetrische snelheid",
+      "tooltip": "Volumetrische snelheid bij het spoelen van filament. 0 geeft de maximale volumetrische snelheid aan"
+    },
+    "filament_is_mixed": {
+      "label": "Is gemengd filament",
+      "tooltip": "Of dit filament slot een gemengd filament is dat bestaat uit meerdere fysieke filamenten"
+    },
+    "filament_is_support": {
+      "label": "Support materiaal",
+      "tooltip": "Support materiaal wordt vaak gebruikt om support en support interfaces af te drukken."
+    },
+    "filament_long_retractions_when_cut": {
+      "label": "Lange terugtrekking bij snijden (experimenteel)",
+      "tooltip": "Experimentele functie: Hoewel dit de spoeling aanzienlijk vermindert, kan het ook het risico op verstopping van de nozzles of andere printproblemen vergroten."
+    },
+    "filament_map": {
+      "label": "Filament toewijzing aan extruder",
+      "tooltip": "Filament toewijzing aan extruder"
+    },
+    "filament_map_mode": {
+      "label": "filament mapping-modus",
+      "enum_labels": [
+        "Auto voor flush",
+        "Automatisch voor wedstrijd",
+        "Handmatig",
+        "Standaard",
+        "Handleiding nozzle"
+      ]
+    },
+    "filament_max_volumetric_speed": {
+      "label": "Maximale volumetrische snelheid",
+      "tooltip": "Deze instelling geeft aan hoeveel volume filament er per seconde kan worden gesmolten en geëxtrudeerd. De afdruksnelheid wordt beperkt door de maximale volumetrische snelheid, in het geval van een te hoge en onredelijke snelheidsinstelling. Kan niet nul zijn"
+    },
+    "filament_metal_stickiness": {
+      "tooltip": "Geeft aan hoe sterk het filament de neiging heeft om aan het metalen mondstuk te blijven kleven en residu achter te laten. \"Geen\" betekent ongetest of aangepast filament, gedraagt zich hetzelfde als Laag. Laag: bijv. PLA - terugtrekking kan veilig worden overgeslagen in infill-gebieden. Medium: matige kleefkracht - gebruik met voorzichtigheid. Hoog: bijv. PETG - terugtrekking mag niet worden overgeslagen om sijpelingsartefacten op buitenmuren te voorkomen.",
+      "enum_labels": [
+        "Geen",
+        "Laag",
+        "Gemiddeld",
+        "Hoog"
+      ]
+    },
+    "filament_minimal_purge_on_wipe_tower": {
+      "label": "Minimale filament reiniging op de wipe tower"
+    },
+    "filament_mixed_components": {
+      "label": "Gemengde filamentcomponenten",
+      "tooltip": "Door komma's gescheiden indexen van componentfilamenten, beginnend bij 1, bijvoorbeeld \"1,3\""
+    },
+    "filament_mixed_gradient": {
+      "label": "Gemengde filamentgradiënt",
+      "tooltip": "Schakel de Z-richting gradiëntmodus in voor gemengde filament sublagen. Indien ingeschakeld, variëren de sublaagverhoudingen lineair over de lagen."
+    },
+    "filament_mixed_gradient_curve": {
+      "label": "Gemengde filamentgradiëntcurve",
+      "tooltip": "Optionele aangepaste curve in Photoshop-stijl die de Z-voortgang koppelt aan de verhouding van de eerste component. Gecodeerd als door pipe-tekens gescheiden controlepunten, ofwel \"x,y\" (legacy) of \"x,y,m_in,m_out\" wanneer een tangent-override nodig is (een leeg token of \"nan\" betekent dat de PCHIP-standaard wordt gebruikt). x in [0,1]; y wordt begrensd tot het geconfigureerde verhoudingsbereik, bijvoorbeeld \"0,0.15|0.5,0.50|1,0.85\". Als dit leeg is, wordt in plaats daarvan het lineaire gradient_range gebruikt."
+    },
+    "filament_mixed_gradient_per_part": {
+      "label": "Gemengde filamenten per onderdeel met een gradiënt",
+      "tooltip": "Wanneer de gradiëntmodus is ingeschakeld, wordt de gradiënt op elk onderdeel van een samenstelling afzonderlijk toegepast in plaats van de hele samenstelling als één Z-bereik te behandelen."
+    },
+    "filament_mixed_gradient_range": {
+      "label": "Gemengde filamentgradiëntbereik",
+      "tooltip": "Start- en eindverhoudingen voor de eerste component in gradiëntmodus. Door komma's gescheiden paar, bijvoorbeeld \"0,10,0,90\" betekent 10% tot 90%."
+    },
+    "filament_mixed_sublayer_ratios": {
+      "label": "Gemengde filament-sublaagverhoudingen",
+      "tooltip": "Door-lopende verhoudingswaarden die optellen tot 1.0, bijv. \"0.7,0.3\""
+    },
+    "filament_notes": {
+      "label": "Filament aantekeningen",
+      "tooltip": "Je kunt je aantekeningen over het filament hier plaatsen."
+    },
+    "filament_overhang_totally_speed": {
+      "label": "100%",
+      "full_label": "100%",
+      "tooltip": "Snelheid van 100%% overhangwand die 0 overlapt met de onderste laag."
+    },
+    "filament_pre_cooling_temperature": {
+      "label": "Extruder wisselen",
+      "tooltip": "Om doorsijpelen te voorkomen, wordt de temperatuur van de nozzle afgekoeld tijdens het rammen. Daarom moet de rammingtijd groter zijn dan de afkoeltijd. 0 betekent uitgeschakeld."
+    },
+    "filament_pre_cooling_temperature_nc": {
+      "label": "Hot-end vervangen",
+      "tooltip": "Om druipen te voorkomen, wordt de nozzle-temperatuur tijdens het rammen afgekoeld. Opmerking: alleen een koelcommando en ventilatoractivatie worden geactiveerd, het bereiken van de doeldtemperatuur wordt niet gegarandeerd. 0 betekent uitgeschakeld."
+    },
+    "filament_preheat_temperature_delta": {
+      "label": "Voorverwarmingstemperatuurverschil",
+      "tooltip": "Temperatuurverschil toegepast tijdens het voorverwarmen vóór het wisselen van gereedschap."
+    },
+    "filament_prime_volume": {
+      "label": "Filament wisseling",
+      "tooltip": "Het volume materiaal dat nodig is om de extruder op de toren te primen, exclusief een hot-end wissel."
+    },
+    "filament_prime_volume_nc": {
+      "label": "Hot-end vervangen",
+      "tooltip": "Het volume materiaal dat nodig is om de extruder te primen voor een hot-end wissel op de toren."
+    },
+    "filament_printable": {
+      "label": "Printbaar filament",
+      "tooltip": "Het filament is printbaar in een extruder"
+    },
+    "filament_ramming_travel_time": {
+      "label": "Extruder wisselen",
+      "tooltip": "Om doorsijpelen te voorkomen, zal de nozzle na het rammen gedurende een bepaalde tijd een omgekeerde beweging uitvoeren. De instelling bepaalt de rijtijd."
+    },
+    "filament_ramming_travel_time_nc": {
+      "label": "Hot-end vervangen",
+      "tooltip": "Om doorsijpelen te voorkomen, zal de nozzle na het rammen gedurende een bepaalde tijd een omgekeerde beweging uitvoeren. De instelling bepaalt de rijtijd."
+    },
+    "filament_ramming_volumetric_speed": {
+      "label": "Extruder wisselen",
+      "tooltip": "De maximale volumetrische snelheid voor het rammen vóór extruderwissel, waarbij -1 betekent dat de maximale volumetrische snelheid wordt gebruikt."
+    },
+    "filament_ramming_volumetric_speed_nc": {
+      "label": "Hot-end vervangen",
+      "tooltip": "De maximale volumetrische snelheid voor het rammen vóór een hot-end wissel, waarbij -1 betekent dat de maximale volumetrische snelheid wordt gebruikt."
+    },
+    "filament_retract_before_wipe": {
+      "label": "Terugtrek (retract) hoeveelheid voor schoonvegen",
+      "tooltip": "De lengte van het snel intrekken vóór het afvegen, ten opzichte van de intreklengte"
+    },
+    "filament_retract_length_nc": {
+      "label": "lengte bij het verwisselen van de hot-end",
+      "tooltip": "Wanneer deze terugtrekwaarde wordt aangepast, wordt deze gebruikt als de hoeveelheid filament die binnen de hot-end wordt teruggetrokken voordat de hot-ends worden verwisseld."
+    },
+    "filament_retract_lift_above": {
+      "label": "Z hop ondergrens",
+      "tooltip": "Z hop treedt alleen in werking wanneer Z boven deze waarde ligt en onder de parameter: \"Z hop bovengrens\"."
+    },
+    "filament_retract_lift_below": {
+      "label": "Z hop bovengrens",
+      "tooltip": "Als deze waarde positief is, treedt Z hop alleen in werking als Z boven de parameter ligt: \"Z hop ondergrens\" en onder deze waarde ligt"
+    },
+    "filament_retract_restart_extra": {
+      "label": "Extra lengte bij herstart",
+      "tooltip": "Als de terugtrekking wordt gecompenseerd na een verplaatsing, zal de extruder deze extra hoeveelheid filament aandrukken. Deze instelling is zelden nodig."
+    },
+    "filament_retract_when_changing_layer": {
+      "label": "Terugtrekken wanneer je van laag verandert",
+      "tooltip": "Forceer een intrekking wanneer de laag verandert"
+    },
+    "filament_retraction_distances_when_cut": {
+      "label": "Terugtrekafstand bij snijden",
+      "tooltip": "Experimentele functie. Terugtrekkingslengte vóór het afsnijden tijdens filamentwissel"
+    },
+    "filament_retraction_length": {
+      "label": "Lengte",
+      "full_label": "Terugtrek (retraction) lengte",
+      "tooltip": "Een deel van het materiaal in de extruder wordt teruggetrokken om wegsijpelen te voorkomen tijdens lange transporten. Stel nul in om terugtrekken uit te schakelen"
+    },
+    "filament_retraction_minimum_travel": {
+      "label": "Drempel voor verplaatsingsafstand",
+      "tooltip": "Activeer het terugtrekken alleen als de rijafstand langer is dan deze drempel"
+    },
+    "filament_retraction_speed": {
+      "label": "Terugtreksnelheid",
+      "full_label": "Terugtreksnelheid",
+      "tooltip": "Snelheid van intrekkingen"
+    },
+    "filament_scarf_gap": {
+      "label": "Hellingsopening van de scarf",
+      "tooltip": "Om de zichtbaarheid van de naad in een gesloten lus te verminderen, worden de binnen- en buitenwand met een bepaalde hoeveelheid ingekort."
+    },
+    "filament_scarf_height": {
+      "label": "Beginhoogte scarf naad",
+      "tooltip": "Deze hoeveelheid kan worden opgegeven in millimeters of als een percentage van de huidige laaghoogte."
+    },
+    "filament_scarf_length": {
+      "label": "Lengte scarf",
+      "tooltip": "Lengte van de scarf. Als je deze parameter op nul zet, wordt de scarf effectief uitgeschakeld."
+    },
+    "filament_scarf_seam_type": {
+      "label": "Type scarf-naad",
+      "tooltip": "Stel het type scarf-naad in voor dit filament. Deze instelling kan de zichtbaarheid van de naad minimaliseren.",
+      "enum_labels": [
+        "Geen",
+        "Contour",
+        "Contour en gat"
+      ]
+    },
+    "filament_shrink": {
+      "label": "Afname",
+      "tooltip": "Vul het krimppercentage in dat het filament krijgt na afkoeling (94% als je 94mm meet in plaats van 100mm). Het onderdeel wordt ter compensatie geschaald in xy. Er wordt alleen rekening gehouden met het filament dat voor de omtrek wordt gebruikt.\nZorg ervoor dat er voldoende ruimte tussen de objecten is, want deze compensatie gebeurt na de controles."
+    },
+    "filament_soluble": {
+      "label": "Oplosbaar materiaal",
+      "tooltip": "Oplosbaar materiaal wordt vaak gebruikt om ondersteuning en ondersteuningsinterface te printen"
+    },
+    "filament_start_gcode": {
+      "label": "Start G-code",
+      "tooltip": "Start G-code bij het starten van het printen van dit filament"
+    },
+    "filament_tower_interface_pre_extrusion_dist": {
+      "label": "Interface-laag pre-extrusie afstand",
+      "tooltip": "Voor-extrusieafstand voor de interfacelaag van de prime tower (waar verschillende materialen samenkomen)."
+    },
+    "filament_tower_interface_pre_extrusion_length": {
+      "label": "Interface-laag pre-extrusie lengte",
+      "tooltip": "Voor-extrusielengte voor de wissellaag van de prime tower (waar verschillende materialen samenkomen)."
+    },
+    "filament_tower_interface_print_temp": {
+      "label": "Afdrukt temperatuur van interface-laag",
+      "tooltip": "Printtemperatuur voor de interface-laag van de prime tower (waar verschillende materialen samenkomen). Als deze op -1 is ingesteld, wordt de maximaal aanbevolen nozzle-temperatuur gebruikt."
+    },
+    "filament_tower_interface_purge_volume": {
+      "label": "Interface-laag afblaas-lengte",
+      "tooltip": "Spoellengte voor de interfacelaag van de prime tower (waar verschillende materialen samenkomen)."
+    },
+    "filament_tower_ironing_area": {
+      "label": "Tower strijkgebied",
+      "tooltip": "Strijkgebied voor prime tower-wissellaag (waar verschillende materialen samenkomen)."
+    },
+    "filament_type": {
+      "label": "Type",
+      "tooltip": "Het materiaaltype van het filament"
+    },
+    "filament_velocity_adaptation_factor": {
+      "label": "Snelheidsaanpassingsfactor",
+      "tooltip": "Deze parameter geeft de snelheid weer waarmee een materiaal van de ene toestand naar de andere overgaat. Samen met de gladheidscoëfficiënt bepaalt het de uiteindelijke lengte van de overgangszone. Een hogere waarde vereist een kortere overgangszone. Een lagere waarde vereist een langere overgangszone om stromingsinstabiliteit te voorkomen."
+    },
+    "filament_vendor": {
+      "label": "Leverancier",
+      "tooltip": "Verkoper van filament. Alleen voor show"
+    },
+    "filament_wipe": {
+      "label": "Vegen tijdens intrekken (retracting)",
+      "tooltip": "Beweeg de nozzle langs het laatste extrusiepad bij het terugtrekken om gelekt materiaal op de nozzle te verwijderen. Dit kan blobs minimaliseren bij het printen van nieuwe onderdelen na het reizen."
+    },
+    "filament_wipe_distance": {
+      "label": "Veeg afstand",
+      "tooltip": "Beschrijf hoe lang de nozzle over het laatste traject beweegt bij het intrekken"
+    },
+    "filament_z_hop": {
+      "label": "Z hop bij intrekken",
+      "tooltip": "Telkens wanneer de nozzle teruggetrokken wordt, wordt deze een beetje opgetild om speling te creëren tussen de nozzle en de afdruk. Dit voorkomt dat de nozzle tijdens het rijden de print raakt. Als je een spiraallijn gebruikt om z op te tillen, kun je slierten voorkomen."
+    },
+    "filament_z_hop_types": {
+      "label": "Z Hop Type",
+      "enum_labels": [
+        "Automatisch",
+        "Normaal",
+        "Helling",
+        "Spiraal"
+      ]
+    },
+    "filename_format": {
+      "label": "Bestandsnaam formaat",
+      "tooltip": "Gebruiker kan zelf de projectbestandsnaam definiëren tijdens het exporteren"
+    },
+    "fill_multiline": {
+      "label": "Vul meerdere regels in",
+      "tooltip": "Meerdere lijnen gebruiken voor het vulpatroon, indien ondersteund door het vulpatroon."
+    },
+    "filter_out_gap_fill": {
+      "label": "Kleine openingen wegfilteren",
+      "tooltip": "Filter tussenruimtes kleiner dan de opgegeven drempel. Tussenruimtes kleiner dan deze drempel worden genegeerd"
+    },
+    "first_layer_print_sequence": {
+      "label": "Afdrukvolgorde van de eerste laag"
+    },
+    "first_layer_sequence_choice": {
+      "label": "Eerste laag filamentvolgorde",
+      "enum_labels": [
+        "Automatisch",
+        "Aanpassen"
+      ]
+    },
+    "first_x_layer_fan_speed": {
+      "label": "Ventilator snelheid",
+      "tooltip": "Speciale extra koelventilatorsnelheid, alleen effectief voor de eerste x lagen."
+    },
+    "first_x_layer_part_fan_speed": {
+      "label": "Ventilator snelheid",
+      "tooltip": "Snelheid van de onderdeelkoelventilator voor de eerste paar lagen. Stel in op 0 om de ventilator op de eerste lagen uit te schakelen voor betere hechting aan het bed"
+    },
+    "flush_into_infill": {
+      "label": "Flush in de opvulling van objecten",
+      "tooltip": "Het doorspoelen na het wisselen van filament gebeurt binnen de vullingen van objecten. Dit kan de hoeveelheid afval verminderen en de printtijd verkorten. Als de wanden worden geprint met transparant filament, zal de gemengde kleurinvulling buiten te zien zijn. Het zal geen effect hebben, tenzij de prime tower is ingeschakeld."
+    },
+    "flush_into_objects": {
+      "label": "Flush in dit object",
+      "tooltip": "Dit object wordt gebruikt om de nozzle te spoelen na een filamentwissel om filament te besparen en de printtijd te verkorten. De kleuren van de objecten worden hierdoor gemengd. Dit heeft geen effect, tenzij de prime tower is ingeschakeld."
+    },
+    "flush_into_support": {
+      "label": "Flush in de support van objecten",
+      "tooltip": "Het doorspoelen na het vervangen van het filament gebeurt binnen de ondersteuning van objecten. Dit kan de hoeveelheid afval verminderen en de printtijd verkorten. Het heeft geen effect, tenzij de prime tower is ingeschakeld."
+    },
+    "flush_multiplier": {
+      "label": "Flush-vermenigvuldiger",
+      "tooltip": "De werkelijke spoelhoeveelheden zijn gelijk aan de vermenigvuldigingsfactor vermenigvuldigd met de spoelhoeveelheden in de tabel."
+    },
+    "flush_multiplier_fast": {
+      "label": "Spoelvermenigvuldiger (Snelle modus)",
+      "tooltip": "De spoelvermenigvuldiger die wordt gebruikt in de snelle spoelmodus."
+    },
+    "flush_volumes_matrix": {
+      "label": "Volumes opschonen"
+    },
+    "full_fan_speed_layer": {
+      "label": "Volledige snelheid op laag"
+    },
+    "fuzzy_skin": {
+      "label": "Pluizige huid",
+      "tooltip": "Willekeurige jitter tijdens het afdrukken van de muur, zodat het oppervlak er ruw uitziet. Deze instelling bepaalt de vage positie",
+      "enum_labels": [
+        "Geen (verf toegestaan)",
+        "Contour",
+        "Contour en gat",
+        "Alle wanden",
+        "Uitgeschakeld"
+      ]
+    },
+    "fuzzy_skin_first_layer": {
+      "label": "Pas fuzzy skin toe op de eerste laag",
+      "tooltip": "Of je fuzzy skin op de eerste laag wilt toepassen."
+    },
+    "fuzzy_skin_mode": {
+      "tooltip": "Verplaatsing: Patroon wordt gevormd door de nozzle zijwaarts te verschuiven ten opzichte van het oorspronkelijke pad.\nExtrusie: Patroon wordt gevormd door de hoeveelheid geëxtrudeerd plastic te variëren (het nozzle-pad blijft recht).\nGecombineerd: Verplaatsing + Extrusie. Ziet er vergelijkbaar uit als Verplaatsing, maar vult de openingen tussen de omtrekken op.\nOpmerking: Extrusie en Gecombineerd werken alleen als de dikte van de fuzzy skin niet groter is dan de afgedrukte lijnbredte.",
+      "enum_labels": [
+        "Verplaatsing",
+        "Extrusie",
+        "Gecombineerd"
+      ]
+    },
+    "fuzzy_skin_noise_type": {
+      "label": "Fuzzy skin ruistype",
+      "tooltip": "Type geluid dat moet worden gebruikt voor de generatie van fuzzy skin:\nClassic: Klassiek uniform willekeurig geluid.\nPerlin: Perlin-ruis, wat zorgt voor een consistentere textuur.\nBillow: Vergelijkbaar met Perlin-ruis, maar klonteriger.\nRidged Multifractal: Geribbelde ruis met scherpe, grillige kenmerken. Creëert marmerachtige texturen.\nVoronoi: Verdeelt het oppervlak in Voronoi-cellen en verplaatst elk ervan met een willekeurige hoeveelheid. Creëert een lappendekentextuur.",
+      "enum_labels": [
+        "Klassiek",
+        "Perlin",
+        "Billow",
+        "Ridged Multifractal",
+        "Voronoi"
+      ]
+    },
+    "fuzzy_skin_octaves": {
+      "tooltip": "Het aantal octaven van coherente ruis dat moet worden gebruikt. Hogere waarden verhogen de details van de ruis, maar verhogen ook de rekentijd."
+    },
+    "fuzzy_skin_persistence": {
+      "label": "Fuzzy skin ruis persistentie",
+      "tooltip": "De vervalneldheid voor hogere octaven van de coherente ruis. Lagere waarden resulteren in gladdere ruis."
+    },
+    "fuzzy_skin_point_distance": {
+      "label": "Fuzzy skin punt afstand",
+      "tooltip": "De gemiddelde afstand tussen de willekeurige punten die op ieder lijnsegment zijn geïntroduceerd"
+    },
+    "fuzzy_skin_scale": {
+      "tooltip": "De basisgrootte van de coherente ruiskenmerken, in mm. Hogere waarden resulteren in grotere kenmerken."
+    },
+    "fuzzy_skin_thickness": {
+      "label": "Fuzzy skin dikte",
+      "tooltip": "De breedte waarbinnen je moet jitteren. Het is omgekeerd om onder de breedte van de buitenmuurlijn te zijn"
+    },
+    "gap_infill_speed": {
+      "label": "Gat opvulling",
+      "tooltip": "Snelheid van het opvullen van de opening. Gap heeft meestal een onregelmatige lijnbreedte en moet langzamer worden afgedrukt"
+    },
+    "gcode_add_line_number": {
+      "label": "Lijn hoogte toevoegen",
+      "tooltip": "Schakel dit in om regelnummer(Nx) toe te voegen aan het begin van elke G-code regel."
+    },
+    "gcode_flavor": {
+      "label": "G-code type",
+      "tooltip": "Met wat voor soort gcode de printer compatibel is",
+      "enum_labels": [
+        "Marlin(legacy)",
+        "Klipper"
+      ]
+    },
+    "grab_length": {
+      "label": "Lengte van de grijper"
+    },
+    "hole_coef_1": {
+      "label": "Gat Coef 1"
+    },
+    "hole_coef_2": {
+      "label": "Gat Coef 2"
+    },
+    "hole_coef_3": {
+      "label": "Gat Coef 3"
+    },
+    "hole_limit_max": {
+      "label": "Gat limiet max"
+    },
+    "hole_limit_min": {
+      "label": "Gat limiet min"
+    },
+    "host_type": {
+      "label": "Hosttype",
+      "tooltip": "Slic3r kan G-codebestanden uploaden naar een printerhost. Dit veld moet het type host bevatten.",
+      "enum_labels": [
+        "PrusaLink",
+        "OctoPrint",
+        "Duet",
+        "FlashAir",
+        "AstroBox",
+        "Repetier",
+        "MKS"
+      ]
+    },
+    "hot_plate_temp": {
+      "label": "Andere lagen",
+      "full_label": "Printbed temperatuur",
+      "tooltip": "Dit is de bedtemperatuur voor lagen, behalve voor de eerste. Een waarde van 0 betekent dat het filament printen op de High Temp Plate niet ondersteunt."
+    },
+    "hot_plate_temp_initial_layer": {
+      "label": "Eerste laag",
+      "full_label": "Initiële laag bed temperatuur",
+      "tooltip": "Dit is de bedtemperatuur van de beginlaag. Een waarde van 0 betekent dat het filament printen op de High Temp Plate niet ondersteunt."
+    },
+    "impact_strength_z": {
+      "label": "Slagsterkte Z"
+    },
+    "independent_support_layer_height": {
+      "label": "Onafhankelijke support laaghoogte",
+      "tooltip": "De ondersteuningslaag gebruikt de laaghoogte onafhankelijk van de objectlaag. Dit is bedoeld om het aanpassen van z-gap te ondersteunen en printtijd te besparen. Deze optie is ongeldig wanneer de prime tower is ingeschakeld."
+    },
+    "infill_combination": {
+      "label": "Vulling (infill) combinatie",
+      "tooltip": "Combineer automatisch schaarse vulling van verschillende lagen om samen te printen en zo tijd te besparen. De muur wordt nog steeds geprint met de oorspronkelijke laaghoogte."
+    },
+    "infill_direction": {
+      "label": "Vulling (infill) richting",
+      "tooltip": "Hoek voor schaars invulpatroon, die de start- of hoofdrichting van de lijn bepaalt."
+    },
+    "infill_instead_top_bottom_surfaces": {
+      "label": "Gebruik vulling in plaats van bovenste en onderste oppervlakken",
+      "tooltip": "Gebruik vulling in plaats van boven- en ondervlakken."
+    },
+    "infill_jerk": {
+      "label": "Vulling",
+      "tooltip": "Jerk van de infill"
+    },
+    "infill_lock_depth": {
+      "label": "Vullingsoverlapdiepte",
+      "tooltip": "Met deze parameter stelt u de overlappende diepte tussen het interieur en de huid in."
+    },
+    "infill_rotate_step": {
+      "label": "Opvullen roteren stap",
+      "tooltip": "Deze parameter voegt een lichte rotatie toe aan elke laag infill om een kruisstructuur te creëren."
+    },
+    "infill_shift_step": {
+      "label": "Opvulverschuiving stap",
+      "tooltip": "Deze parameter voegt een lichte verplaatsing toe aan elke laag infill om een kruisstructuur te creëren."
+    },
+    "infill_wall_overlap": {
+      "label": "Vulling/wand overlap",
+      "tooltip": "Het invulgebied wordt iets vergroot om te overlappen met de muur voor een betere hechting. De procentuele waarde is in verhouding tot de lijnbreedte van de dunne vulling."
+    },
+    "initial_layer_acceleration": {
+      "label": "Eerste laag",
+      "tooltip": "Versnelling van de eerste laag. Het gebruik van een lagere waarde kan de hechting van de printplaat verbeteren."
+    },
+    "initial_layer_flow_ratio": {
+      "label": "Doorstroomverhouding beginlaag",
+      "tooltip": "Deze factor beïnvloedt de hoeveelheid materiaal voor de beginlaag"
+    },
+    "initial_layer_infill_speed": {
+      "label": "Eerste laag opvulling",
+      "tooltip": "Snelheid van vaste infill deel van beginlaag"
+    },
+    "initial_layer_jerk": {
+      "label": "Eerste laag",
+      "tooltip": "Jerk van de eerste laag"
+    },
+    "initial_layer_line_width": {
+      "label": "Eerste laag",
+      "tooltip": "Laag dikte voor eerste laag"
+    },
+    "initial_layer_print_height": {
+      "label": "Initiële laaghoogte",
+      "tooltip": "Hoogte van de beginlaag. Een iets dikkere beginlaag kan de hechting van de printplaat verbeteren."
+    },
+    "initial_layer_speed": {
+      "label": "Eerste laag",
+      "tooltip": "Snelheid van de eerste laag behalve het vaste vulgedeelte"
+    },
+    "initial_layer_travel_acceleration": {
+      "label": "Eerste laagbeweging",
+      "tooltip": "De verplaatsingsversnelling van de beginlaag"
+    },
+    "inner_wall_acceleration": {
+      "label": "Binnenste wand",
+      "tooltip": "Versnelling van binnenwanden. 0 betekent normale afdrukversnelling"
+    },
+    "inner_wall_jerk": {
+      "label": "Binnenste wand",
+      "tooltip": "Jerk van de binnenwand"
+    },
+    "inner_wall_line_width": {
+      "label": "Binnenste wand",
+      "tooltip": "Lijn dikte voor binnenste wand"
+    },
+    "inner_wall_speed": {
+      "label": "Binnenste wand",
+      "tooltip": "Snelheid van binnenwand"
+    },
+    "interface_shells": {
+      "label": "Interface schelpen",
+      "tooltip": "Forceer het genereren van vaste omhulsels tussen aangrenzende materialen/volumes. Nuttig voor multi-extruder prints met doorschijnende materialen of handmatig oplosbaar dragermateriaal"
+    },
+    "interlocking_beam": {
+      "label": "Gebruik balkvergrendeling",
+      "tooltip": "Genereer een in elkaar grijpende balkstructuur op de locaties waar verschillende filamenten elkaar raken. Dit verbetert de hechting tussen filamenten, vooral voor modellen die in verschillende materialen zijn geprint."
+    },
+    "interlocking_beam_layer_count": {
+      "label": "In elkaar grijpende balklagen",
+      "tooltip": "De hoogte van de balken van de in elkaar grijpende structuur, gemeten in aantal lagen. Minder lagen is sterker maar vatbaarder voor defecten."
+    },
+    "interlocking_beam_width": {
+      "label": "In elkaar grijpende balkbreedte",
+      "tooltip": "De breedte van de in elkaar grijpende structuurbalken."
+    },
+    "interlocking_boundary_avoidance": {
+      "label": "In elkaar grijpende grensvermijding",
+      "tooltip": "De afstand tot de buitenkant van een model waar geen in elkaar grijpende structuren worden gegenereerd, gemeten in cellen."
+    },
+    "interlocking_depth": {
+      "label": "In elkaar grijpende diepte",
+      "tooltip": "De afstand van de grens tussen filamenten om een in elkaar grijpende structuur te genereren, gemeten in cellen. Te weinig cellen zullen resulteren in een slechte hechting."
+    },
+    "interlocking_orientation": {
+      "label": "Vergrendelingsrichting",
+      "tooltip": "Oriëntatie van vergrendelingsbalken."
+    },
+    "internal_bridge_support_thickness": {
+      "label": "Dikte interne brugondersteuning",
+      "tooltip": "Wanneer de dichtheid van de schaarse invulling laag is, heeft de interne vaste invulling of interne brug mogelijk geen anker aan het einde van de regels. Dit veroorzaakt vallen en verminderde kwaliteit bij het afdrukken van interne vaste invulling. Als deze functie is ingeschakeld, worden luspaden toegevoegd aan de schaarse vulling van de onderste lagen om een specifieke dikte te bereiken, zodat interne bruggen beter kunnen worden verankerd. 0 schakelt deze functie uit."
+    },
+    "internal_solid_infill_line_width": {
+      "label": "Interne solide vulling",
+      "tooltip": "Lijn dikte voor interne solide vulling (infill)"
+    },
+    "internal_solid_infill_pattern": {
+      "label": "Intern massief invulpatroon",
+      "tooltip": "Lijnpatroon van interne vaste vulling: Als \"Detect Narrow Internal Solid Infill\" is ingeschakeld, wordt het concentrische patroon gebruikt voor kleine gebieden.",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning",
+        "Monotoon",
+        "Monotone lijn",
+        "Uitgelijnd Rechtlijnig",
+        "Hilbert Curve",
+        "Archimedean Chords",
+        "Octagram Spiraal"
+      ]
+    },
+    "internal_solid_infill_speed": {
+      "label": "Interne solide vulling",
+      "tooltip": "Snelheid van interne massieve vulling, niet het boven- en onderoppervlak"
+    },
+    "ironing_direction": {
+      "label": "strijkrichting",
+      "tooltip": "Strijkhoek, die de relatieve hoek tussen het bovenoppervlak en het strijkgoed regelt"
+    },
+    "ironing_fan_speed": {
+      "label": "Strijk ventilatorsnelheid",
+      "tooltip": "De snelheid van deze onderdeelkoelventilator wordt toegepast tijdens het strijken. Het instellen van deze parameter op een lagere dan normale snelheid vermindert mogelijke nozzle verstoppingen door de lage volumetrische doorvoersnelheid, waardoor het oppervlak gladder wordt. Instellen op -1 om het uit te schakelen."
+    },
+    "ironing_flow": {
+      "label": "Flow tijdens strijken",
+      "tooltip": "De hoeveelheid materiaal die wordt geëxtrudeerd tijdens het strijken. In verhouding tot de stroom van normale laaghoogte. Een te hoge waarde resulteert in overextrusie aan het oppervlak."
+    },
+    "ironing_inset": {
+      "label": "Strijkinzet",
+      "tooltip": "De afstand tot de randen van de strijklijn. 0 betekent niet van toepassing."
+    },
+    "ironing_pattern": {
+      "label": "Strijkpatroon",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning"
+      ]
+    },
+    "ironing_spacing": {
+      "label": "Afstand tussen de strijklijnen",
+      "tooltip": "De afstand tussen de strijklijnen"
+    },
+    "ironing_speed": {
+      "label": "Snelheid tijdens het strijken",
+      "tooltip": "Afdruksnelheid van strijklijnen"
+    },
+    "ironing_type": {
+      "label": "Type strijken",
+      "tooltip": "Strijken is het gebruik van een kleine stroom om opnieuw op dezelfde hoogte van het oppervlak af te drukken om het vlakke oppervlak gladder te maken. Deze instelling bepaalt welke laag wordt gestreken",
+      "enum_labels": [
+        "Niet strijken",
+        "Bovenste oppervlakken",
+        "Bovenste oppervlak",
+        "Alle vaste laag"
+      ]
+    },
+    "is_infill_first": {
+      "label": "Eerst infill afdrukken",
+      "tooltip": "Volgorde van muur/invulling. Als deze optie niet is aangevinkt, worden muren vóór de invulling afgedrukt."
+    },
+    "layer_change_gcode": {
+      "label": "G-code laag wijzigen",
+      "tooltip": "Dit gcodegedeelte wordt ingevoegd bij elke laagwissel na lift z"
+    },
+    "layer_height": {
+      "label": "Laaghoogte",
+      "tooltip": "Snijhoogte voor elke laag. Kleinere laaghoogte betekent nauwkeuriger en meer printtijd"
+    },
+    "line_width": {
+      "label": "Standaard",
+      "tooltip": "Standaard lijndikte als een lijndikte is ingesteld op nul"
+    },
+    "locked_skeleton_infill_pattern": {
+      "tooltip": "Lijnpatroon voor skelet",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning",
+        "Rooster",
+        "Lijn",
+        "Kubusvormig",
+        "Driehoeken",
+        "Driehoek",
+        "Gyroide",
+        "Honinggraad",
+        "Uitgelijnd Rechtlijnig",
+        "3D Honingraat",
+        "Hilbert Curve",
+        "Archimedean Chords",
+        "Octagram Spiraal",
+        "Doorgeefluik",
+        "Zig Zag",
+        "Dwars Zag"
+      ]
+    },
+    "locked_skin_infill_pattern": {
+      "tooltip": "Lijnpatroon voor skin",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning",
+        "Rooster",
+        "Lijn",
+        "Kubusvormig",
+        "Driehoeken",
+        "Driehoek",
+        "Gyroide",
+        "Honinggraad",
+        "Uitgelijnd Rechtlijnig",
+        "3D Honingraat",
+        "Hilbert Curve",
+        "Archimedean Chords",
+        "Octagram Spiraal",
+        "Doorgeefluik",
+        "Zig Zag",
+        "Dwars Zag"
+      ]
+    },
+    "long_retractions_when_cut": {
+      "label": "Lange terugtrekking bij snijden (experimenteel)",
+      "tooltip": "Experimentele functie: Hoewel dit de spoeling aanzienlijk vermindert, kan het ook het risico op verstopping van de nozzles of andere printproblemen vergroten."
+    },
+    "long_retractions_when_ec": {
+      "label": "Lange terugtrekking bij het wisselen van extruders"
+    },
+    "machine_bed_mass_Y": {
+      "full_label": "Bedmassa van de Y-as",
+      "tooltip": "De massabelasting van het machinebed op de Y-as"
+    },
+    "machine_end_gcode": {
+      "label": "Einde G-code",
+      "tooltip": "Voeg een eind G-code toe bij het afwerken van de hele print."
+    },
+    "machine_hotend_change_time": {
+      "label": "Tijd voor hot-end wisseling",
+      "tooltip": "Tijd om de hot-end te vervangen."
+    },
+    "machine_load_filament_time": {
+      "label": "Filament laadt tijd",
+      "tooltip": "Tijd om nieuw filament te laden wanneer van filament wordt gewisseld. Alleen voor statistieken"
+    },
+    "machine_max_acceleration_e": {
+      "full_label": "Maximale versnelling E",
+      "tooltip": "Maximale versnelling voor de E as"
+    },
+    "machine_max_acceleration_extruding": {
+      "full_label": "Maximale extruding versnelling ",
+      "tooltip": "Maximale extruding versnelling (M204 P)"
+    },
+    "machine_max_acceleration_retracting": {
+      "full_label": "Maximale versnelling voor terugtrekken (retraction)",
+      "tooltip": "Maximale versnelling voor terugtrekken (retraction) (M204 R)"
+    },
+    "machine_max_acceleration_travel": {
+      "full_label": "Maximale versnelling voor verplaatsen",
+      "tooltip": "Maximale versnelling voor verplaatsen (M204 T)"
+    },
+    "machine_max_acceleration_x": {
+      "full_label": "Maximale versnelling voor X",
+      "tooltip": "Maximale versnelling voor de X as"
+    },
+    "machine_max_acceleration_y": {
+      "full_label": "Maximale versnelling voor Y",
+      "tooltip": "Maximale versnelling voor de Y as"
+    },
+    "machine_max_acceleration_z": {
+      "full_label": "Maximale versnelling voor Z",
+      "tooltip": "Maximale versnelling voor de Z as"
+    },
+    "machine_max_force_Y": {
+      "full_label": "Maximale kracht van de Y-as",
+      "tooltip": "De maximaal toegestane uitgangskracht van de Y-as"
+    },
+    "machine_max_jerk_e": {
+      "full_label": "Maximale E jerk",
+      "tooltip": "Maximale jerk voor de E as"
+    },
+    "machine_max_jerk_x": {
+      "full_label": "Maximale X jerk",
+      "tooltip": "Maximale jerk voor de X as"
+    },
+    "machine_max_jerk_y": {
+      "full_label": "Maximale Y jerk",
+      "tooltip": "Maximale jerk voor de Y as"
+    },
+    "machine_max_jerk_z": {
+      "full_label": "Maximale Z jerk",
+      "tooltip": "Maximale jerk voor de Z as"
+    },
+    "machine_max_printed_mass": {
+      "full_label": "De maximaal toegestane printmassa",
+      "tooltip": "De maximaal toegestane printmassa op een plaat"
+    },
+    "machine_max_speed_e": {
+      "full_label": "Maximale snelheid voor E"
+    },
+    "machine_max_speed_x": {
+      "full_label": "Maximale snelheid voor X"
+    },
+    "machine_max_speed_y": {
+      "full_label": "Maximale snelheid voor Y"
+    },
+    "machine_max_speed_z": {
+      "full_label": "Maximale snelheid voor Z"
+    },
+    "machine_min_extruding_rate": {
+      "full_label": "Minimale snelheid voor extruden",
+      "tooltip": "Minimale snelheid voor extruden (M205 S)"
+    },
+    "machine_min_travel_rate": {
+      "full_label": "Minimale snelheid voor verplaatsing",
+      "tooltip": "Minimale snelheid voor verplaatsing (M205 T)"
+    },
+    "machine_pause_gcode": {
+      "label": "Pauzeer G-code",
+      "tooltip": "Deze G-code wordt gebruikt als code voor de pauzeafdruk. Gebruiker kan pauze G-code invoegen in gcode viewer"
+    },
+    "machine_start_gcode": {
+      "label": "Start G-code",
+      "tooltip": "Start G-code bij het starten van de hele print"
+    },
+    "machine_switch_extruder_time": {
+      "label": "Schakeltijd extruder",
+      "tooltip": "Tijd om van extruder te wisselen. Alleen voor statistieken"
+    },
+    "machine_unload_filament_time": {
+      "label": "Tijd die nodig is om filament te ontladen",
+      "tooltip": "Tijd om oud filament te ontladen wanneer het filament wordt gewisseld. Alleen voor statistieken"
+    },
+    "max_bridge_length": {
+      "label": "Maximale bruglengte",
+      "tooltip": "Maximale lengte van bruggen die geen ondersteuning nodig hebben. Stel het in op 0 als u wilt dat alle bruggen worden ondersteund, en stel het in op een zeer grote waarde als u niet wilt dat bruggen worden ondersteund."
+    },
+    "max_layer_height": {
+      "label": "Maximum",
+      "tooltip": "De grootste printbare laaghoogte voor de extruder. Wordt gebruikt om de maximale laaghoogte te beperken bij gebruik van adaptieve laaghoogte"
+    },
+    "max_resonance_avoidance_speed": {
+      "label": "Maximum"
+    },
+    "max_travel_detour_distance": {
+      "label": "Vermijd overstekende muur - Maximale omleidingslengte",
+      "tooltip": "Maximale omrijafstand om een muur te vermijden. Niet omrijden als de omrijafstand groter is dan deze waarde. Omrijlengte kan worden opgegeven als een absolute waarde of als percentage (bijvoorbeeld 50%) van een directe rijroute. 0 schakelt deze functie uit."
+    },
+    "min_bead_width": {
+      "label": "Minimale wandbreedte",
+      "tooltip": "Breedte van de muur die dunne delen (volgens de minimale functiegrootte) van het model zal vervangen. Als de minimale wandbreedte dunner is dan de dikte van het element, wordt de muur net zo dik als het object zelf. Dit wordt uitgedrukt als een percentage ten opzichte van de diameter van de nozzle"
+    },
+    "min_feature_size": {
+      "label": "Minimale kenmerkgrootte",
+      "tooltip": "Minimumdikte van dunne elementen. Modelelementen die dunner zijn dan deze waarde zullen niet worden afgedrukt, terwijl elementen die dikker zijn dan de minimale elementdikte zullen worden verbreed tot de minimale wandbreedte. Het wordt uitgedrukt als een percentage over de nozzle diameter"
+    },
+    "min_layer_height": {
+      "label": "Minimaal",
+      "tooltip": "De laagste printbare laaghoogte voor de extruder. Wordt gebruikt om de minimale laaghoogte te beperken bij gebruik van adaptieve laaghoogte"
+    },
+    "min_resonance_avoidance_speed": {
+      "label": "Minimaal"
+    },
+    "minimum_sparse_infill_area": {
+      "label": "Minimale drempel voor dunne opvulling (infill)",
+      "tooltip": "Dun invulgebied dat kleiner is dan de drempelwaarde wordt vervangen door interne vaste invulling"
+    },
+    "mmu_segmented_region_interlocking_depth": {
+      "label": "Insluitdiepte van een gesegmenteerde regio",
+      "tooltip": "Insluitdiepte van een gesegmenteerd gebied. Nul schakelt deze functie uit."
+    },
+    "mmu_segmented_region_max_width": {
+      "label": "Maximale breedte van een gesegmenteerd gebied",
+      "tooltip": "Maximum width of a segmented region. A value of 0 disables this feature."
+    },
+    "monotonic_travel_into_wall": {
+      "label": "Monotone lijnreis verlengen",
+      "tooltip": "Schakel deze optie in om de reislengte tussen lijnen te verlengen, wat de hechting tussen de monotone lijnvulling en de wanden verbetert (percentage van lijnbreedte)."
+    },
+    "no_slow_down_for_cooling_on_outwalls": {
+      "label": "Versnel de buitenste wanden niet",
+      "tooltip": "Indien ingeschakeld zorgt deze instelling ervoor dat buitenste omtrekken niet worden vertraagd om aan de minimale laagtijd te voldoen. Dit is vooral nuttig in de volgende situaties:\n1. Om veranderingen in glans te voorkomen bij het printen met glanzende filamenten\n2. Om veranderingen in de snelheid van de buitenwand te voorkomen, wat lichte wandartefacten kan veroorzaken die lijken op Z-bandvorming\n3. Om te voorkomen dat er geprint wordt met snelheden die VFAs (fijne artefacten) op de buitenwanden veroorzaken"
+    },
+    "nozzle_diameter": {
+      "label": "Nozzle diameter",
+      "tooltip": "Diameter van nozzle"
+    },
+    "nozzle_height": {
+      "label": "Hoogte van de nozzle",
+      "tooltip": "De hoogte van de nozzle punt."
+    },
+    "nozzle_temperature": {
+      "label": "Andere lagen",
+      "full_label": "Nozzle temperatuur",
+      "tooltip": "Nozzle temperatuur voor lagen na de eerste laag"
+    },
+    "nozzle_temperature_initial_layer": {
+      "label": "Eerste laag",
+      "full_label": "Nozzle temperatuur voor de eerste laag",
+      "tooltip": "Temperatuur van de nozzle om de eerste laag te printen bij gebruik van dit filament"
+    },
+    "nozzle_temperature_range_high": {
+      "label": "Maximum"
+    },
+    "nozzle_temperature_range_low": {
+      "label": "Minimaal"
+    },
+    "nozzle_type": {
+      "label": "Nozzle type",
+      "tooltip": "Het type metaal van de nozzle. Dit bepaalt de slijtvastheid van de nozzle en wat voor soort filament kan worden geprint",
+      "enum_labels": [
+        "Ongedefinieerd",
+        "Gehard staal",
+        "Roestvrij staal",
+        "Wolfraamcarbide",
+        "Messing"
+      ]
+    },
+    "nozzle_volume": {
+      "label": "Nozzle volume",
+      "tooltip": "Volume van de nozzle tussen de filamentsnijder en het uiteinde van de nozzle"
+    },
+    "nozzle_volume_type": {
+      "label": "Type nozzle volume",
+      "enum_labels": [
+        "Standaard",
+        "Hoge stroom",
+        "Hybride",
+        "TPU High Flow"
+      ]
+    },
+    "only_one_wall_first_layer": {
+      "label": "Slechts één muur op de eerste laag",
+      "tooltip": "Gebruik slechts één wand op de eerste laag van het model"
+    },
+    "ooze_prevention": {
+      "label": "Inschakelen"
+    },
+    "other_layers_print_sequence": {
+      "label": "Afdrukvolgorde van andere lagen"
+    },
+    "other_layers_print_sequence_nums": {
+      "label": "Het aantal andere lagen printvolgorde"
+    },
+    "other_layers_sequence_choice": {
+      "label": "Andere lagen filamentvolgorde",
+      "enum_labels": [
+        "Automatisch",
+        "Aanpassen"
+      ]
+    },
+    "outer_wall_acceleration": {
+      "label": "Buitenste wand",
+      "tooltip": "Versnelling van buitenwand. Het gebruik van een lagere waarde kan de kwaliteit verbeteren"
+    },
+    "outer_wall_jerk": {
+      "label": "Buitenste wand",
+      "tooltip": "Jerk van de buitenwand"
+    },
+    "outer_wall_line_width": {
+      "label": "Buitenste wand",
+      "tooltip": "Lijn dikte van buitenste wand"
+    },
+    "outer_wall_speed": {
+      "label": "Buitenste wand",
+      "tooltip": "Dit is de snelheid voor de buitenste wand die zichtbaar is. Deze wordt langzamer geprint dan de binnenste wanden om een betere kwaliteit te krijgen."
+    },
+    "overhang_fan_speed": {
+      "label": "Ventilator snelheid voor overhangende delen",
+      "tooltip": "Forceer de koelventilator van het onderdeel op deze snelheid bij het printen van bruggen of overhangende muren met een grote overhang. Het forceren van koeling voor overhangen en bruggen kan de kwaliteit van deze onderdelen verbeteren."
+    },
+    "overhang_fan_threshold": {
+      "label": "Drempel voor overhang koeling",
+      "tooltip": "Laat de koelventilator op een bepaalde snelheid draaien als de mate van overhang van het geprinte onderdeel deze waarde overschrijdt. Uitgedrukt als percentage dat aangeeft hoe breed de lijn is zonder ondersteuning van de onderste laag. 0%% betekent dat koeling voor de hele buitenwand wordt geforceerd, ongeacht de mate van overhang.",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "95%"
+      ]
+    },
+    "overhang_threshold_participating_cooling": {
+      "label": "Overhangdrempel voor deelnemende koeling",
+      "tooltip": "Bepaal welk overhangdeel zich aansluit op de koelfunctie om de snelheid te vertragen. Dit wordt uitgedrukt als een percentage dat de breedte van de lijn aangeeft zonder ondersteuning van een lagere laag. 100%% betekent het forceren van koeling voor alle buitenmuren, ongeacht de overhanggraad.",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ]
+    },
+    "overhang_totally_speed": {
+      "label": "100%",
+      "full_label": "100%",
+      "tooltip": "Snelheid van 100%% overhangwand die 0 overlapt met de onderste laag."
+    },
+    "override_filament_scarf_seam_setting": {
+      "label": "Instelling voor filament-sjaalnaad overschrijven",
+      "tooltip": "Overschrijft de instelling voor de draadnaad van het filament en kan instellingen aanpassen met een modificator."
+    },
+    "override_process_overhang_speed": {
+      "label": "Overhangsnelheid overschrijven",
+      "tooltip": "De overhangsnelheid overschrijven op de procespagina"
+    },
+    "post_process": {
+      "label": "Scripts voor nabewerking",
+      "tooltip": "Als je de uitvoer van G-code wilt verwerken via aangepaste scripts, vermeld dan hier hun absolute paden. Scheid meerdere scripts met een puntkomma. Scripts krijgen het absolute pad naar het G-code-bestand als eerste argument, en variabelen van instellingen kunnen ook worden gelezen"
+    },
+    "pre_start_fan_time": {
+      "label": "Voorstart ventilatortijd",
+      "tooltip": "Forceer het starten van de ventilator vroeg (0-5 seconden) bij het tegenkomen van overhangen. Dit komt omdat de ventilator tijd nodig heeft om zijn snelheid fysiek te verhogen."
+    },
+    "precise_outer_wall": {
+      "label": "Nauwkeurige wand",
+      "tooltip": "Verbeter de precisie van de schaal door de afstand tussen de buitenwanden aan te passen. Dit verbetert ook de consistentie van de laag."
+    },
+    "precise_z_height": {
+      "label": "Nauwkeurige Z-hoogte",
+      "tooltip": "Schakel dit in om de exacte z-hoogte van het object te krijgen na het slicen. De precieze objecthoogte wordt verkregen door de laaghoogten van de laatste paar lagen te verfijnen. Merk op dat dit een experimentele parameter is."
+    },
+    "preset_names": {
+      "label": "Namen van printer voorinstellingen",
+      "tooltip": "Namen van voorinstellingen gerelateerd aan de fysieke printer"
+    },
+    "pressure_advance": {
+      "label": "Drukverhoging"
+    },
+    "prime_tower_brim_width": {
+      "label": "Rand breedte",
+      "tooltip": "Randbreedte van primeur toren, negatief getal betekent automatisch berekende breedte gebaseerd op de hoogte van primeur toren."
+    },
+    "prime_tower_enable_framework": {
+      "label": "Interne ribben",
+      "tooltip": "Maak interne ribben mogelijk om de stabiliteit van de hoofdtoren te vergroten."
+    },
+    "prime_tower_extra_rib_length": {
+      "label": "Extra riblengte",
+      "tooltip": "Positieve waarden kunnen de grootte van de ribbenwand vergroten, terwijl negatieve waarden de grootte kunnen verkleinen. De grootte van de ribbenwand kan echter niet kleiner zijn dan die bepaald door het reinigingsvolume."
+    },
+    "prime_tower_fillet_wall": {
+      "label": "Fileerwand",
+      "tooltip": "De muur van prime toren zal filet"
+    },
+    "prime_tower_infill_gap": {
+      "label": "Vulgat",
+      "tooltip": "Vulgat"
+    },
+    "prime_tower_max_speed": {
+      "label": "Max snelheid",
+      "tooltip": "De maximale afdruksnelheid op de eerste toren, exclusief rammen."
+    },
+    "prime_tower_rib_wall": {
+      "label": "Ribbenwand",
+      "tooltip": "De muur van de prime-toren zal vier ribben toevoegen en de doorsnede zo dicht mogelijk bij een vierkant maken, zodat de breedte vast zal liggen."
+    },
+    "prime_tower_rib_width": {
+      "label": "Ribbreedte",
+      "tooltip": "De ribbreedte is altijd minder dan de helft van de zijde van de prime tower."
+    },
+    "prime_tower_skip_points": {
+      "label": "Punten overslaan",
+      "tooltip": "De muur van prime tower slaat de startpunten van wipe path over"
+    },
+    "prime_tower_width": {
+      "label": "Breedte",
+      "tooltip": "Breedte van prime toren"
+    },
+    "prime_volume_mode": {
+      "enum_labels": [
+        "Standaard",
+        "Opslaan",
+        "Snel"
+      ]
+    },
+    "print_flow_ratio": {
+      "label": "Object flow ratio",
+      "tooltip": "De doorstroomverhouding ingesteld door object, de betekenis is hetzelfde als doorstroomverhouding."
+    },
+    "print_host": {
+      "label": "Hostnaam, IP of URL",
+      "tooltip": "Slic3r kan G-codebestanden uploaden naar een printerhost. Dit veld moet de hostnaam, het IP-adres of de URL van de printerhostinstantie bevatten. Printhost achter HAProxy met ingeschakelde basisauthenticatie is toegankelijk door de gebruikersnaam en het wachtwoord in de volgende indeling in de URL te plaatsen: https://username:password@your-octopi-address/"
+    },
+    "print_host_webui": {
+      "label": "UI van het apparaat",
+      "tooltip": "Geef de URL op van de gebruikersinterface van uw apparaat als deze niet hetzelfde is als print_host"
+    },
+    "print_in_clockwise": {
+      "label": "Print lussen met de klok mee",
+      "tooltip": "Print met de klok mee wanneer ingeschakeld, of tegen de klok in wanneer uitgeschakeld. Werkt niet voor de spiraalvaasmodus"
+    },
+    "print_sequence": {
+      "label": "Afdrukvolgorde",
+      "tooltip": "Afdruksequentie, laag voor laag of object voor object",
+      "enum_labels": [
+        "Op basis van laag",
+        "Op basis van object"
+      ]
+    },
+    "printable_area": {
+      "label": "Gebeid waarbinnen geprint kan worden"
+    },
+    "printable_height": {
+      "label": "Hoogte waarbinnen geprint kan worden",
+      "tooltip": "Maximale afdrukbare hoogte die wordt beperkt door het mechanisme van de printer"
+    },
+    "printer_notes": {
+      "label": "Printer notities",
+      "tooltip": "Je kunt je opmerkingen over de printer hier plaatsen."
+    },
+    "printer_structure": {
+      "label": "Printerstructuur",
+      "tooltip": "De fysieke opstelling en onderdelen van een afdrukapparaat",
+      "enum_labels": [
+        "Ongedefinieerd",
+        "CoreXY",
+        "I3",
+        "Hbot",
+        "Delta"
+      ]
+    },
+    "printhost_apikey": {
+      "label": "API sleutel / wachtwoord",
+      "tooltip": "Slic3r kan G-codebestanden uploaden naar een printerhost. Dit veld moet de API-sleutel of het wachtwoord bevatten dat nodig is voor authenticatie."
+    },
+    "printhost_authorization_type": {
+      "label": "Type autorisatie",
+      "enum_labels": [
+        "API sleutel",
+        "HTTP samenvatting"
+      ]
+    },
+    "printhost_cafile": {
+      "label": "HTTPS CA Bestand",
+      "tooltip": "Een aangepast CA-certificaatbestand kan worden gespecificeerd voor HTTPS OctoPrint-verbindingen, in crt/pem-formaat. Indien leeg gelaten, wordt de standaard opslagplaats voor OS CA-certificaten gebruikt."
+    },
+    "printhost_password": {
+      "label": "Wachtwoord"
+    },
+    "printhost_port": {
+      "label": "Printer",
+      "tooltip": "Naam van de printer"
+    },
+    "printhost_ssl_ignore_revoke": {
+      "label": "HTTPS-certificaatintrekkingscontroles negeren",
+      "tooltip": "HTTPS-certificaatintrekkingscontroles negeren bij ontbrekende of offline distributiepunten. Men kan deze optie willen inschakelen voor zelfondertekende certificaten als de verbinding mislukt."
+    },
+    "printhost_user": {
+      "label": "Gebruiker"
+    },
+    "printing_by_object_gcode": {
+      "label": "Tussen object Gcode",
+      "tooltip": "Gcode invoegen tussen objecten. Deze parameter wordt alleen actief wanneer u uw modellen object voor object afdrukt."
+    },
+    "process_notes": {
+      "label": "Procesnotities",
+      "tooltip": "Je kunt je aantekeningen over het proces hier plaatsen."
+    },
+    "raft_contact_distance": {
+      "label": "Vlot (raft) contact Z afstand:",
+      "tooltip": "Z-spleet tussen object en vlot. Genegeerd voor oplosbare interface"
+    },
+    "raft_expansion": {
+      "label": "Vlot (raft) expansie",
+      "tooltip": "Vouw alle raft-lagen uit in het XY-vlak"
+    },
+    "raft_first_layer_density": {
+      "label": "Initiële laagdichtheid",
+      "tooltip": "Dichtheid van het eerste raft of de eerste steunlaag"
+    },
+    "raft_first_layer_expansion": {
+      "label": "Uitzetting van de beginlaag",
+      "tooltip": "Breidt de first raft of support layer uit om de hechting van de bed plate te verbeteren, -1 betekent automatisch"
+    },
+    "raft_layers": {
+      "label": "Vlot (raft) lagen",
+      "tooltip": "Het object wordt verhoogd met dit aantal ondersteunende lagen. Gebruik deze functie om kromtrekken te voorkomen bij het printen met ABS."
+    },
+    "reduce_crossing_wall": {
+      "label": "Vermijd het oversteken van een muur",
+      "tooltip": "Omleiding en vermijden van reizen door muren die klonters op het oppervlak kunnen veroorzaken (wanneer de reislengte groter is dan de drempelwaarde voor reislengte)"
+    },
+    "reduce_fan_stop_start_freq": {
+      "label": "Laat de ventilator aan staan",
+      "tooltip": "Als je deze instelling inschakelt, draait de deelkoelventilator continu op minimale snelheid in plaats van te stoppen om de frequentie van starten en stoppen te verminderen."
+    },
+    "reduce_infill_retraction_mode": {
+      "label": "Reduceer terugtrekken (retraction) bij vulling (infill)",
+      "tooltip": "Hiermee wordt bepaald of het intrekken van het filament wordt overgeslagen tijdens het bewegen binnen het vulgebied. \"Auto\" schakelt deze optimalisatie in voor filamenten met een lage metaalhechting (bijv. PLA) en schakelt deze uit voor filamenten met een gemiddelde/hoge metaalhechting (bijv. PETG) om artefacten door uitlopen te voorkomen. \"Ingeschakeld\" slaat het intrekken in opvulgebieden altijd over, ongeacht het filamenttype. \"Uitgeschakeld\" voert altijd een normale intrekking uit.",
+      "enum_labels": [
+        "Uitgeschakeld",
+        "Automatisch",
+        "Ingeschakeld"
+      ]
+    },
+    "required_nozzle_HRC": {
+      "label": "Vereiste nozzle HRC",
+      "tooltip": "Minimale HRC van de nozzle die nodig is om het filament te printen. Nul betekent dat de HRC van de nozzle niet wordt gecontroleerd."
+    },
+    "resolution": {
+      "label": "Resolutie",
+      "tooltip": "G-code pad wordt gegenereerd na het vereenvoudigen van de contour van het model om te veel punten en g-code lijnen in het g-code bestand te voorkomen. Kleinere waarden betekenen een hogere resolutie en een langere snijtijd."
+    },
+    "resonance_avoidance": {
+      "label": "Resonantie vermijden",
+      "tooltip": "Door de snelheid van de buitenwand te verlagen om de resonantiezone van de printer te vermijden, wordt het rinkelen op het oppervlak van het model vermeden.\nSchakel deze optie uit tijdens het testen van rinkelen."
+    },
+    "retract_before_wipe": {
+      "label": "Terugtrek (retract) hoeveelheid voor schoonvegen",
+      "tooltip": "De lengte van het snel intrekken vóór het afvegen, ten opzichte van de intreklengte"
+    },
+    "retract_length_toolchange": {
+      "label": "Lengte"
+    },
+    "retract_lift_above": {
+      "label": "Z hop ondergrens",
+      "tooltip": "Z hop treedt alleen in werking wanneer Z boven deze waarde ligt en onder de parameter: \"Z hop bovengrens\"."
+    },
+    "retract_lift_below": {
+      "label": "Z hop bovengrens",
+      "tooltip": "Als deze waarde positief is, treedt Z hop alleen in werking als Z boven de parameter ligt: \"Z hop ondergrens\" en onder deze waarde ligt"
+    },
+    "retract_restart_extra": {
+      "label": "Extra lengte bij herstart",
+      "tooltip": "Als de terugtrekking wordt gecompenseerd na een verplaatsing, zal de extruder deze extra hoeveelheid filament aandrukken. Deze instelling is zelden nodig."
+    },
+    "retract_restart_extra_toolchange": {
+      "label": "Extra lengte bij herstart",
+      "tooltip": "Wanneer de terugtrekking wordt gecompenseerd na het wisselen van gereedschap, zal de extruder deze extra hoeveelheid filament duwen."
+    },
+    "retract_when_changing_layer": {
+      "label": "Terugtrekken wanneer je van laag verandert",
+      "tooltip": "Forceer een intrekking wanneer de laag verandert"
+    },
+    "retraction_distances_when_cut": {
+      "label": "Terugtrekafstand bij snijden",
+      "tooltip": "Experimentele functie. Terugtrekkingslengte vóór het afsnijden tijdens filamentwissel"
+    },
+    "retraction_distances_when_ec": {
+      "label": "Terugtrekafstand bij het wisselen van extruders"
+    },
+    "retraction_length": {
+      "label": "Lengte",
+      "full_label": "Terugtrek (retraction) lengte",
+      "tooltip": "Een deel van het materiaal in de extruder wordt teruggetrokken om wegsijpelen te voorkomen tijdens lange transporten. Stel nul in om terugtrekken uit te schakelen"
+    },
+    "retraction_minimum_travel": {
+      "label": "Drempel voor verplaatsingsafstand",
+      "tooltip": "Activeer het terugtrekken alleen als de rijafstand langer is dan deze drempel"
+    },
+    "retraction_speed": {
+      "label": "Terugtreksnelheid",
+      "full_label": "Terugtreksnelheid",
+      "tooltip": "Snelheid van intrekkingen"
+    },
+    "role_base_wipe_speed": {
+      "label": "Wissnelheid op basis van rollen",
+      "tooltip": "De veegsnelheid wordt bepaald door de snelheid van de huidige extrusierol. Als bijvoorbeeld onmiddellijk na een extrusie van de buitenwand een veegactie wordt uitgevoerd, wordt de snelheid van de extrusie van de buitenwand gebruikt voor de veegactie."
+    },
+    "scan_first_layer": {
+      "label": "Eerste laag scannen",
+      "tooltip": "Schakel dit in om de camera op de printer in te schakelen om de kwaliteit van de eerste laag te controleren."
+    },
+    "scarf_angle_threshold": {
+      "label": "Scarf applicatie hoek drempel",
+      "tooltip": "Deze optie bepaalt de drempelhoek voor het toepassen van een voorwaardelijke scarf naad.\nAls de naadhoek binnen de perimeterlus groter is dan deze waarde (die de afwezigheid van scherpe hoeken aangeeft), wordt een scarf naad gebruikt. De standaardwaarde is 155°."
+    },
+    "seam_gap": {
+      "label": "Naadopening",
+      "tooltip": "Om de zichtbaarheid van de naad in een extrusie met gesloten lus te verminderen, wordt de lus onderbroken en ingekort met een bepaalde hoeveelheid.\nDeze hoeveelheid als een percentage van de huidige extruderdiameter. De standaardwaarde voor deze parameter is 15"
+    },
+    "seam_placement_away_from_overhangs": {
+      "label": "Plaatsing van de naden uit de buurt van uitsteeksels (experimenteel)",
+      "tooltip": "Zorg ervoor dat de naden niet in de buurt van uitsteeksels worden geplaatst voor uitlijnings- en steunmodi."
+    },
+    "seam_position": {
+      "label": "Naad positie",
+      "tooltip": "De startpositie voor het afdrukken van elk deel van de buitenmuur",
+      "enum_labels": [
+        "Dichtstbijzijnde",
+        "Uitgelijnd",
+        "Achterzijde",
+        "Willekeurig"
+      ]
+    },
+    "seam_slope_conditional": {
+      "label": "Slimme toepassing van descarf-naad",
+      "tooltip": "Pas scarf naad alleen toe op gladde randen waar traditionele naden de naden op scherpe hoeken niet effectief verbergen."
+    },
+    "seam_slope_entire_loop": {
+      "label": "scarf rond hele muur",
+      "tooltip": "De scarf strekt zich uit over de hele lengte van de muur."
+    },
+    "seam_slope_gap": {
+      "label": "Hellingsopening van de scarf",
+      "tooltip": "Om de zichtbaarheid van de naad in een gesloten lus te verminderen, worden de binnen- en buitenwand met een bepaalde hoeveelheid ingekort."
+    },
+    "seam_slope_inner_walls": {
+      "label": "scarf naad voor binnenmuren",
+      "tooltip": "Gebruik ook een scarf naad voor binnenmuren."
+    },
+    "seam_slope_min_length": {
+      "label": "Lengte scarf",
+      "tooltip": "Lengte van de scarf. Als je deze parameter op nul zet, wordt de scarf effectief uitgeschakeld."
+    },
+    "seam_slope_start_height": {
+      "label": "Beginhoogte scarf naad",
+      "tooltip": "Deze hoeveelheid kan worden opgegeven in millimeters of als een percentage van de huidige laaghoogte."
+    },
+    "seam_slope_steps": {
+      "label": "Scarf stappen",
+      "tooltip": "Minimumaantal segmenten van elke scarf."
+    },
+    "seam_slope_type": {
+      "label": "Type scarf-naad",
+      "tooltip": "Stel het type scarf-naad in voor dit filament. Deze instelling kan de zichtbaarheid van de naad minimaliseren.",
+      "enum_labels": [
+        "Geen",
+        "Contour",
+        "Contour en gat"
+      ]
+    },
+    "silent_mode": {
+      "label": "Ondersteunt stille modus",
+      "tooltip": "Dit geeft aan of de machine de stille modus ondersteunt waarin de machine een lagere versnelling gebruikt om te printen"
+    },
+    "skeleton_infill_density": {
+      "label": "Skeletvullingsdichtheid",
+      "tooltip": "Het resterende deel van de modelcontour nadat een bepaalde diepte van het oppervlak is verwijderd, wordt het skelet genoemd. Deze parameter wordt gebruikt om de dichtheid van dit gedeelte aan te passen. Wanneer twee gebieden dezelfde instellingen voor spaarzame infill hebben, maar verschillende skeletdichtheden, zullen hun skeletgebieden overlappende secties ontwikkelen. De standaardwaarde is hetzelfde als de infilldichtheid."
+    },
+    "skeleton_infill_line_width": {
+      "label": "Skeletlijnbreedte",
+      "tooltip": "Pas de lijnbreedte van de geselecteerde skeletpaden aan."
+    },
+    "skin_infill_density": {
+      "label": "Huidvullingdichtheid",
+      "tooltip": "Het deel van het buitenoppervlak van het model binnen een bepaald dieptebereik wordt de huid genoemd. Deze parameter wordt gebruikt om de dichtheid van dit gedeelte aan te passen. Wanneer twee gebieden dezelfde instellingen voor de sparse infill hebben, maar verschillende huiddichtheden, wordt dit gebied niet in twee afzonderlijke gebieden gesplitst. De standaardwaarde is hetzelfde als de infilldichtheid."
+    },
+    "skin_infill_depth": {
+      "label": "Diepte van de huidvulling",
+      "tooltip": "Met deze parameter wordt de diepte van de huid ingesteld."
+    },
+    "skin_infill_line_width": {
+      "label": "Breedte van de huidlijn",
+      "tooltip": "Pas de lijndikte van de geselecteerde huidpaden aan."
+    },
+    "skirt_distance": {
+      "label": "Rand (skirt) afstand",
+      "tooltip": "Afstand van rok tot rand of voorwerp"
+    },
+    "skirt_height": {
+      "label": "Skirt hoogte",
+      "tooltip": "Hoeveel lagen rok. Meestal maar één laag"
+    },
+    "skirt_loops": {
+      "label": "Rand (skirt) lussen",
+      "full_label": "Rand (skirt) lussen",
+      "tooltip": "Aantal lussen voor de rok. Nul betekent rok uitschakelen"
+    },
+    "skirt_per_object": {
+      "label": "Rand per object",
+      "tooltip": "Genereer een onafhankelijke rand rond elk object in de sequentiële afdrukmodus. Wanneer deze functie is uitgeschakeld, wordt er één rand rond alle objecten getekend."
+    },
+    "slice_closing_radius": {
+      "label": "Sluitingsradius van de gap",
+      "tooltip": "Scheuren kleiner dan 2x de sluitradius van de spleet worden opgevuld tijdens het slicen van driehoekig mesh. Het sluiten van openingen kan de uiteindelijke afdrukresolutie verminderen, daarom is het raadzaam om de waarde redelijk laag te houden."
+    },
+    "slicing_mode": {
+      "label": "Slicing-modus",
+      "tooltip": "Gebruik „Even-Oneven” voor 3DLabPrint-vliegtuigmodellen. Gebruik „Gaten sluiten” om alle gaten in het model te sluiten.",
+      "enum_labels": [
+        "Standaard",
+        "Even-oneven",
+        "Gaten sluiten"
+      ]
+    },
+    "slow_down_for_layer_cooling": {
+      "label": "Printsnelheid omlaag brengen zodat de laag beter kan koelen",
+      "tooltip": "Schakel deze optie in om de afdruksnelheid te verlagen zodat de uiteindelijke laagtijd niet korter is dan de laagtijddrempel in \"Max. drempel ventilatorsnelheid\" zodat de laag langer kan worden gekoeld. Dit kan de kwaliteit voor fijne details verbeteren"
+    },
+    "slow_down_layer_time": {
+      "label": "Laag tijd",
+      "tooltip": "De afdruksnelheid in geëxporteerde gcode wordt vertraagd als de geschatte laagtijd korter is dan deze waarde, om een betere koeling voor deze lagen te krijgen."
+    },
+    "slow_down_min_speed": {
+      "label": "Minimale print snelheid",
+      "tooltip": "De minimale afdruksnelheid bij afremmen voor koelen"
+    },
+    "slowdown_end_acc": {
+      "label": "Acceleratie op eindhoogte"
+    },
+    "slowdown_end_height": {
+      "label": "Einde hoogte",
+      "tooltip": "De hoogte eindigt met vertragen, de eindhoogte moet groter zijn dan de starthoogte, anders werkt het vertragen niet!"
+    },
+    "slowdown_end_speed": {
+      "label": "Snelheid op eindhoogte"
+    },
+    "slowdown_start_acc": {
+      "label": "Acceleratie op starthoogte"
+    },
+    "slowdown_start_height": {
+      "label": "Starthoogte",
+      "tooltip": "De hoogte begint te vertragen"
+    },
+    "slowdown_start_speed": {
+      "label": "Snelheid op starthoogte"
+    },
+    "small_perimeter_speed": {
+      "label": "Kleine omtrek",
+      "tooltip": "Deze instelling beïnvloedt de snelheid van omtrekken met een straal &lt;= kleine omtrekdrempel (meestal gaten). Als het wordt uitgedrukt als percentage (bijvoorbeeld: 80%), wordt het berekend op de bovenstaande instelling voor de snelheid van de buitenmuur. Stel in op nul voor automatisch."
+    },
+    "small_perimeter_threshold": {
+      "label": "Kleine omtrek drempel",
+      "tooltip": "Dit stelt de drempel voor kleine omtreklengte in. De standaarddrempel is 0 mm"
+    },
+    "smooth_coefficient": {
+      "label": "Vlotte coëfficiënt",
+      "tooltip": "Hoe kleiner het getal, hoe langer het snelheidsovergangstraject. 0 betekent niet van toepassing."
+    },
+    "smooth_speed_discontinuity_area": {
+      "label": "Vloeiend snelheidsdiscontinuïteitsgebied",
+      "tooltip": "Voeg de snelheidsovergang tussen het discontinuïteitsgebied toe."
+    },
+    "solid_infill_filament": {
+      "label": "Vast vulpatroon filament",
+      "tooltip": "Filament om solide vulling te printen"
+    },
+    "sparse_infill_acceleration": {
+      "label": "Dunne vulling (infill)",
+      "tooltip": "Versnelling van de schaarse invulling. Als de waarde wordt uitgedrukt als een percentage (bijvoorbeeld 100%), wordt deze berekend op basis van de standaardversnelling."
+    },
+    "sparse_infill_anchor": {
+      "label": "Lengte van de dunne invul anker",
+      "tooltip": "Verbind een spaarzame invullijn met een interne perimeter met een kort segment van een extra perimeter. Indien uitgedrukt als percentage (voorbeeld: 15%) wordt dit berekend over de breedte van de dunne invullijn. Slicer probeert twee dicht bij elkaar liggende invullijnen te verbinden met een kort perimetergedeelte. Als er geen dergelijk perimetergedeelte wordt gevonden dat korter is dan infill_anchor_max, wordt de invullijn verbonden met een perimetergedeelte aan slechts één kant en is de lengte van het genomen perimetergedeelte beperkt tot deze parameter, maar niet langer dan anchor_length_max. Stel deze parameter in op nul om het verankeren van perimeters verbonden met een enkele invullijn uit te schakelen."
+    },
+    "sparse_infill_anchor_max": {
+      "label": "Maximale lengte van het dunne opvulling anker",
+      "tooltip": "Verbind een spaarzame invullijn met een interne perimeter met een kort segment van een extra perimeter. Indien uitgedrukt als percentage (voorbeeld: 15%) wordt dit berekend over de breedte van de dunne invullijn. Slicer probeert twee dicht bij elkaar liggende invullijnen te verbinden met een kort perimetergedeelte. Als er geen dergelijk perimetergedeelte wordt gevonden dat korter is dan deze parameter, wordt de invullijn verbonden met een perimetergedeelte aan slechts één zijde en is de lengte van het genomen perimetergedeelte beperkt tot infill_anchor, maar niet langer dan deze parameter. Stel deze parameter in op nul om verankering uit te schakelen."
+    },
+    "sparse_infill_density": {
+      "label": "Vulling percentage",
+      "tooltip": "Dichtheid van interne schaarse invulling, 100%% betekent overal massief"
+    },
+    "sparse_infill_filament": {
+      "label": "Vulpatroon filament",
+      "tooltip": "Filament om interne dunne vulling te printen."
+    },
+    "sparse_infill_lattice_angle_1": {
+      "label": "Roosterhoek 1",
+      "tooltip": "De hoek van de eerste set 2D-roosterelementen in de Z-richting. Nul is verticaal."
+    },
+    "sparse_infill_lattice_angle_2": {
+      "label": "Roosterhoek 2",
+      "tooltip": "De hoek van de tweede set 2D-roosterelementen in de Z-richting. Nul is verticaal."
+    },
+    "sparse_infill_line_width": {
+      "label": "Dunne vulling (infill)",
+      "tooltip": "Lijn dikte voor interne dunne vulling (infill)"
+    },
+    "sparse_infill_pattern": {
+      "label": "Vulpatroon",
+      "tooltip": "Lijnpatroon voor interne schaarse invulling",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning",
+        "Rooster",
+        "Lijn",
+        "Kubusvormig",
+        "Driehoeken",
+        "Driehoek",
+        "Gyroide",
+        "Honinggraad",
+        "Adaptief kubiek",
+        "Uitgelijnd Rechtlijnig",
+        "3D Honingraat",
+        "Hilbert Curve",
+        "Archimedean Chords",
+        "Octagram Spiraal",
+        "Ondersteuning Cubic",
+        "Lightning",
+        "Doorgeefluik",
+        "Zig Zag",
+        "Dwars Zag",
+        "Vergrendelde Zag",
+        "2D-rooster"
+      ]
+    },
+    "sparse_infill_speed": {
+      "label": "Dunne vulling (infill)",
+      "tooltip": "Snelheid van interne schaarse invulling"
+    },
+    "spiral_mode": {
+      "label": "Spiraalvaas",
+      "tooltip": "Spiralize strijkt de z-bewegingen van de buitencontour glad. En verandert een solide model in een enkelwandige print met solide onderlagen. Het uiteindelijk gegenereerde model heeft geen naad"
+    },
+    "spiral_mode_max_xy_smoothing": {
+      "label": "Max XY-afvlakken",
+      "tooltip": "Maximale afstand om punten in XY te verplaatsen om te proberen een vloeiende spiraal te bereiken. Als deze wordt uitgedrukt als %, wordt deze berekend over de diameter van de nozzle."
+    },
+    "spiral_mode_smooth": {
+      "label": "Soepele spiraal",
+      "tooltip": "Vloeiende spiraal egaliseert ook X- en Y-bewegingen, waardoor er helemaal geen naad zichtbaar is, zelfs niet in de XY-richting op muren die niet verticaal zijn."
+    },
+    "standby_temperature_delta": {
+      "label": "Temperatuur variatie"
+    },
+    "start_end_points": {
+      "label": "Start end points",
+      "tooltip": "Het begin- en eindpunt zijn van het maaigebied tot de vuilnisbak."
+    },
+    "supertack_plate_temp": {
+      "label": "Andere lagen",
+      "full_label": "Printbed temperatuur",
+      "tooltip": "Dit is de bedtemperatuur voor alle lagen behalve de eerste. Een waarde van 0 betekent dat het filament het afdrukken op de Cool Plate niet ondersteunt."
+    },
+    "supertack_plate_temp_initial_layer": {
+      "label": "Eerste laag",
+      "full_label": "Initiële laag bed temperatuur",
+      "tooltip": "Bedtemperatuur van de eerste laag. Een waarde van 0 betekent dat het filament geen ondersteuning biedt voor printen op de QIDI Cool Plate SuperTack"
+    },
+    "support_air_filtration": {
+      "label": "Verbetering luchtfiltering",
+      "tooltip": "Enable this if printer support air filtration enhancement."
+    },
+    "support_angle": {
+      "label": "Patroon hoek",
+      "tooltip": "Gebruik deze instelling om het support patroon op het horizontale vlak te roteren."
+    },
+    "support_base_pattern": {
+      "label": "Basis patroon",
+      "tooltip": "Lijnpatroon van ondersteuning",
+      "enum_labels": [
+        "Standaard",
+        "Rechtlijning",
+        "Rechtlijnig raster",
+        "Honinggraad",
+        "Lightning",
+        "Hol"
+      ]
+    },
+    "support_base_pattern_spacing": {
+      "label": "Basis patroon afstand",
+      "tooltip": "Afstand tussen steunlijnen"
+    },
+    "support_bottom_interface_spacing": {
+      "label": "Onderste interface-afstand",
+      "tooltip": "Afstand tussen de onderste interfacelijnen. Nul betekent vaste interface"
+    },
+    "support_bottom_z_distance": {
+      "label": "Onderste Z-afstand",
+      "tooltip": "De z-opening tussen de onderste ondersteuningsinterface en het object"
+    },
+    "support_box_temp_control": {
+      "label": "Temperatuur ondersteuningsregelkast"
+    },
+    "support_chamber_temp_control": {
+      "label": "Ondersteuning voor het regelen van de kamertemperatuur",
+      "tooltip": "Deze optie is ingeschakeld als de machine het regelen van de kamertemperatuur ondersteunt"
+    },
+    "support_critical_regions_only": {
+      "label": "Alleen kritische regio's ondersteunen",
+      "tooltip": "Creëer alleen ondersteuning voor kritieke gebieden, waaronder sharp tail, cantilever, etc."
+    },
+    "support_expansion": {
+      "label": "Normale steunuitbreiding",
+      "tooltip": "Vergroot (+) of verklein (-) het horizontale bereik van de normale ondersteuning"
+    },
+    "support_fast_purge_mode": {
+      "label": "Ondersteuning voor snelle spoelmodus",
+      "tooltip": "Of deze printer een snelle spoelmodus met geoptimaliseerde temperatuur en vermenigvuldiger ondersteunt."
+    },
+    "support_filament": {
+      "label": "Support/raft basis",
+      "tooltip": "Filament om steunbasis en vlot te printen. \"Standaard\" betekent dat er geen specifiek filament voor ondersteuning is en dat het huidige filament wordt gebruikt."
+    },
+    "support_interface_bottom_layers": {
+      "label": "Onderste interfacelagen",
+      "tooltip": "Aantal onderste interfacelagen"
+    },
+    "support_interface_filament": {
+      "label": "Support/raft interface",
+      "tooltip": "Filament om ondersteuningsinterface af te drukken. \"Standaard\" betekent dat er geen specifiek filament is voor de ondersteuningsinterface en dat het huidige filament wordt gebruikt."
+    },
+    "support_interface_loop_pattern": {
+      "label": "Interface gebruikt luspatroon",
+      "tooltip": "Bedek de bovenste contactlaag van de steunen met lussen. Standaard uitgeschakeld."
+    },
+    "support_interface_not_for_body": {
+      "label": "Vermijd interfacedraad voor basis",
+      "tooltip": "Gebruik indien mogelijk geen filament voor de steuninterface om de steunbasis te printen."
+    },
+    "support_interface_pattern": {
+      "label": "Interfacepatroon",
+      "tooltip": "Lijnpatroon van ondersteuningsinterface. Standaardpatroon voor ondersteuningsinterface is Rectilinear Interlaced",
+      "enum_labels": [
+        "Standaard",
+        "Rechtlijning",
+        "Concentrisch",
+        "Rechtlijnig geïnterlinieerd",
+        "Rooster"
+      ]
+    },
+    "support_interface_spacing": {
+      "label": "Bovenste interface-afstand",
+      "tooltip": "Afstand tussen interfacelijnen. Nul betekent een solide interface. En nul afstand is vereist om toegang te krijgen tot de optie enable_support_ironing."
+    },
+    "support_interface_speed": {
+      "label": "Support interface",
+      "tooltip": "Snelheid van ondersteuningsinterface"
+    },
+    "support_interface_top_layers": {
+      "label": "Bovenste interface lagen",
+      "tooltip": "Aantal bovenste interfacelagen"
+    },
+    "support_ironing_direction": {
+      "label": "Ondersteuning strijkrichting",
+      "tooltip": "Strijkhoek, die de relatieve hoek tussen het bovenoppervlak en het strijkgoed regelt"
+    },
+    "support_ironing_flow": {
+      "label": "Ondersteuning de strijkstroom",
+      "tooltip": "De hoeveelheid materiaal die wordt geëxtrudeerd tijdens het strijken. In verhouding tot de stroom van normale laaghoogte. Een te hoge waarde resulteert in overextrusie aan het oppervlak."
+    },
+    "support_ironing_inset": {
+      "label": "Ondersteuning strijk binnenzijde",
+      "tooltip": "De afstand tot de randen van de strijklijn. 0 betekent niet van toepassing."
+    },
+    "support_ironing_pattern": {
+      "label": "Ondersteuning strijkpatroon",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning"
+      ]
+    },
+    "support_ironing_spacing": {
+      "label": "Afstand tussen de ondersteunende strijklijnen",
+      "tooltip": "De afstand tussen de strijklijnen"
+    },
+    "support_ironing_speed": {
+      "label": "Ondersteuning strijksnelheid",
+      "tooltip": "Afdruksnelheid van strijklijnen"
+    },
+    "support_line_width": {
+      "label": "Support",
+      "tooltip": "Lijn dikte van support"
+    },
+    "support_multi_bed_types": {
+      "label": "Ondersteuning voor meerdere bedtypen"
+    },
+    "support_object_first_layer_gap": {
+      "label": "Tussenruimte voor ondersteuning/object eerste laag",
+      "tooltip": "XY-scheiding tussen een object en zijn ondersteuning op de eerste laag."
+    },
+    "support_object_xy_distance": {
+      "label": "Support/object XY afstand",
+      "tooltip": "XY-afstand tussen een object en zijn steun"
+    },
+    "support_on_build_plate_only": {
+      "label": "Alleen op het printbed",
+      "tooltip": "Maak geen support op het modeloppervlak, alleen op de printplaat"
+    },
+    "support_remove_small_overhang": {
+      "label": "Kleine uitsteeksels verwijderen",
+      "tooltip": "Verwijder kleine overstekken die mogelijk geen steun nodig hebben."
+    },
+    "support_speed": {
+      "label": "Support",
+      "tooltip": "Snelheid van ondersteuning"
+    },
+    "support_style": {
+      "label": "Stijl",
+      "tooltip": "Stijl en vorm van de ondersteuning. Voor normale ondersteuning zorgt het projecteren van de steunen in een regelmatig raster voor stabielere steunen (standaard), terwijl nauwsluitende steuntorens materiaal besparen en littekens op het object verminderen.\nVoor boomondersteuning zal de slanke stijl takken agressiever samenvoegen en veel materiaal besparen, de sterke stijl zal een grotere en sterkere ondersteuningsstructuur maken en meer materiaal gebruiken, terwijl de hybride stijl de combinatie is van slanke boom- en normale ondersteuning met normale knooppunten onder grote platte overhangen. Organische stijl zal een meer organisch gevormde boomstructuur produceren en minder interfaces waardoor het gemakkelijker te verwijderen is. De standaardstijl is organische boom voor de meeste gevallen, en hybride boom als adaptieve laaghoogte of oplosbare interface is ingeschakeld.",
+      "enum_labels": [
+        "Standaard",
+        "Rooster",
+        "Nauwsluitend",
+        "Tree Slim",
+        "Tree Strong",
+        "Tree Hybrid",
+        "Boom organisch"
+      ]
+    },
+    "support_threshold_angle": {
+      "label": "Drempel hoek",
+      "tooltip": "Er wordt ondersteuning gegenereerd voor overstekken waarvan de hellingshoek kleiner is dan de drempel."
+    },
+    "support_top_z_distance": {
+      "label": "Top Z afstand",
+      "tooltip": "De z-spleet tussen de bovenste ondersteuningsinterface en het object"
+    },
+    "support_type": {
+      "label": "Type",
+      "tooltip": "normal(auto) en tree(auto) wordt gebruikt om automatisch ondersteuning te genereren. Als normaal(handmatig) of boom(handmatig) is geselecteerd, worden alleen ondersteuningsuitvoerders gegenereerd",
+      "enum_labels": [
+        "normaal (automatisch)",
+        "tree(auto)",
+        "normaal (handmatig)",
+        "tree (handmatig)"
+      ]
+    },
+    "symmetric_infill_y_axis": {
+      "label": "Symmetrische invulling y-as",
+      "tooltip": "Als het model twee delen heeft die symmetrisch zijn over de y-as, en je wilt dat deze delen symmetrische texturen hebben, klik dan op deze optie op een van de delen."
+    },
+    "temperature_vitrification": {
+      "label": "Verzachtingstemperatuur",
+      "tooltip": "Het materiaal wordt zachter bij deze temperatuur. Wanneer de bedtemperatuur hieraan gelijk of hoger is, wordt het ten zeerste aangeraden om de voordeur te openen en/of het bovenste glas te verwijderen om verstoppingen te voorkomen. Waarschuwing: Met Polar Cooler ingeschakeld, houd de PLA-kamertemperatuur ≤45°C om de printkwaliteit te waarborgen en filamentproblemen te voorkomen."
+    },
+    "template_custom_gcode": {
+      "label": "Aangepaste G-code",
+      "tooltip": "Deze G-code wordt gebruikt als een aangepaste code"
+    },
+    "textured_plate_temp": {
+      "label": "Andere lagen",
+      "full_label": "Printbed temperatuur",
+      "tooltip": "Bedtemperatuur voor lagen behalve de eerste. Waarde 0 betekent dat het filament niet geschikt is om op de PEI-textuurplaat af te drukken."
+    },
+    "textured_plate_temp_initial_layer": {
+      "label": "Eerste laag",
+      "full_label": "Initiële laag bed temperatuur",
+      "tooltip": "Bedtemperatuur van de eerste laag. Waarde 0 betekent dat het filament niet geschikt is om op de getextureerde PEI-plaat af te drukken."
+    },
+    "thick_bridges": {
+      "label": "Dikke bruggen",
+      "tooltip": "Indien ingeschakeld zijn bruggen betrouwbaarder, kunnen ze langere afstanden overbruggen, maar zien ze er slechter uit. Indien uitgeschakeld, zien bruggen er beter uit maar zijn ze alleen betrouwbaar voor kortere overbrugde afstanden."
+    },
+    "thumbnail_size": {
+      "label": "G-code miniaturen",
+      "tooltip": "Afmetingen van afbeeldingen om op te slaan in .gcode- en .sl1 / .sl1s-bestanden, in het volgende formaat: \"XxY, XxY, ...\""
+    },
+    "thumbnails_formats": {
+      "label": "Formaat van G-code miniaturen",
+      "tooltip": "Formaat van G-code miniaturen: PNG voor de beste kwaliteit, JPG voor de kleinste grootte"
+    },
+    "time_lapse_gcode": {
+      "label": "Time-lapse G-code"
+    },
+    "timelapse_type": {
+      "label": "Timelapse",
+      "tooltip": "Als de gladde of traditionele modus is geselecteerd, wordt voor elke afdruk een timelapse-video gegenereerd. Nadat elke laag is afgedrukt, wordt er een momentopname gemaakt met de kamercamera. Al deze momentopnamen worden samengevoegd tot een timelapse-video wanneer het afdrukken is voltooid. Als de vloeiende modus is geselecteerd, beweegt de gereedschapskop naar de overtollige glijbaan nadat elke laag is geprint en maakt dan een momentopname. Omdat het smeltfilament uit de nozzle kan lekken tijdens het maken van een momentopname, is voor de gladde modus een prime tower nodig om de nozzle schoon te vegen.",
+      "enum_labels": [
+        "Traditioneel",
+        "Vloeiend"
+      ]
+    },
+    "top_area_threshold": {
+      "label": "Bovenste gebiedsdrempel",
+      "tooltip": "De min. breedte van de bovenste gebieden in percentage van de breedte van de omtreklijn."
+    },
+    "top_color_penetration_layers": {
+      "label": "Bovenste verfdoorlatende lagen",
+      "tooltip": "Dit is het aantal lagen van de bovenste verfdoordringing."
+    },
+    "top_one_wall_type": {
+      "label": "Slechts één wand op de bovenste oppervlakken",
+      "tooltip": "Gebruik slechts één wand op een vlak bovenvlak om meer ruimte te geven aan het bovenste invulpatroon. Kan worden toegepast op het bovenste oppervlak of op alle bovenste oppervlakken",
+      "enum_labels": [
+        "Niet van toepassing",
+        "Bovenste oppervlakken",
+        "Bovenste oppervlak"
+      ]
+    },
+    "top_shell_layers": {
+      "label": "Aantal lagen bovenkant",
+      "full_label": "Aantal bovenste solide lagen",
+      "tooltip": "Dit is het aantal solide lagen van de bovenkant, inclusief de bovenste oppervlaktelaag. Wanneer de door deze waarde berekende dikte dunner is dan de dikte van de bovenste laag, worden de bovenste lagen vergroot"
+    },
+    "top_shell_thickness": {
+      "label": "Dikte bovenkant",
+      "full_label": "Dikte bovenkant",
+      "tooltip": "Het aantal bovenste solide lagen wordt verhoogd tijdens het slicen als de totale dikte van de bovenste lagen lager is dan deze waarde. Dit zorgt ervoor dat de schaal niet te dun is bij een lage laaghoogte. 0 betekend dat deze instelling niet actief is en dat de dikte van de bovenkant bepaald wordt door het aantal bodem lagen."
+    },
+    "top_solid_infill_flow_ratio": {
+      "label": "Flowratio bovenoppervlak",
+      "tooltip": "Deze factor beïnvloedt de hoeveelheid materiaal voor de bovenste vaste vulling. Je kunt het iets verminderen om een glad oppervlak te krijgen."
+    },
+    "top_surface_acceleration": {
+      "label": "Bovenvlak",
+      "tooltip": "Versnelling van de topoppervlakte-invulling. Gebruik van een lagere waarde kan de kwaliteit van de bovenlaag verbeteren."
+    },
+    "top_surface_density": {
+      "label": "Dichtheid van bovenste oppervlak",
+      "tooltip": "Dichtheid van de bovenste oppervlaktevulling, 100% betekent een volledig gevulde bovenste laag. Lagere waarden creëren een gestructureerd bovenoppervlak, bij 0% worden alleen de wanden op de bovenste laag gemaakt. Bedoeld voor esthetische of functionele doeleinden, niet om problemen zoals overextrusie op te lossen."
+    },
+    "top_surface_jerk": {
+      "label": "Bovenvlak",
+      "tooltip": "Jerk van de oppervlakte aan bovenkant"
+    },
+    "top_surface_line_width": {
+      "label": "Bovenvlak",
+      "tooltip": "Lijn dikte voor bovenste lagen"
+    },
+    "top_surface_pattern": {
+      "label": "Patroon bovenvlak",
+      "tooltip": "Lijnpatroon van de bovenste oppervlaktevulling",
+      "enum_labels": [
+        "Concentrisch",
+        "Rechtlijning",
+        "Monotoon",
+        "Monotone lijn",
+        "Uitgelijnd Rechtlijnig",
+        "Hilbert Curve",
+        "Archimedean Chords",
+        "Octagram Spiraal"
+      ]
+    },
+    "top_surface_speed": {
+      "label": "Bovenvlak",
+      "tooltip": "Snelheid van de bovenkant vulling, die massief is"
+    },
+    "top_z_overrides_xy_distance": {
+      "label": "Z overschrijft X/Y",
+      "tooltip": "Wanneer de bovenste z-afstand de xy-afstand van het steunpunt/object overschrijdt, moet er prioriteit worden gegeven aan het genereren van steunpunten onder overhangen en moet er een opening van dezelfde grootte als de bovenste z-afstand in het model worden gelaten. In het tegenovergestelde geval volgt de opening tussen steunpunten en het model altijd de xy-afstand van het steunpunt/object. Alleen aanbevolen om in te schakelen bij gebruik van HybridTree."
+    },
+    "travel_acceleration": {
+      "label": "Verplaatsen",
+      "tooltip": "De reisversnelling behalve de beginlaag"
+    },
+    "travel_jerk": {
+      "label": "Verplaatsen",
+      "tooltip": "Jer van travel"
+    },
+    "travel_short_distance_acceleration": {
+      "label": "Korte reis",
+      "tooltip": "Versnellingsfactor gebruikt voor korte verplaatsingen in de buurt van de buitenrand. Korte verplaatsingen zijn verplaatsingen korter dan de 'Minimale intrekafstand'.\n\nLagere waarden (bijv. 250-500 mm/s²) verminderen ringing-artefacten op scherpe hoeken zonder de printtijd significant te beïnvloeden.\n\nStel in op 0 om uit te schakelen (gebruikt normale verplaatsingsversnelling)."
+    },
+    "travel_speed": {
+      "label": "Verplaatsen",
+      "tooltip": "Reissnelheid die sneller is en zonder extrusie"
+    },
+    "tree_support_branch_angle": {
+      "label": "De hoek van de tak",
+      "tooltip": "Deze instelling bepaalt de maximale overhangende hoek die de takken van de boomondersteuning mogen maken. Als de hoek groter is, kunnen de takken meer horizontaal worden afgedrukt, waardoor ze verder kunnen reiken."
+    },
+    "tree_support_branch_diameter": {
+      "label": "Takdiameter",
+      "tooltip": "Deze instelling bepaalt de initiële diameter van support knooppunten."
+    },
+    "tree_support_branch_diameter_angle": {
+      "label": "Hoek van de takdiameter",
+      "tooltip": "De hoek van de diameter van de takken naarmate ze geleidelijk dikker worden naar de bodem. Een hoek van 0 zorgt ervoor dat de takken over hun lengte een uniforme dikte hebben. Een beetje een hoek kan de stabiliteit van de boomsteun vergroten."
+    },
+    "tree_support_branch_distance": {
+      "label": "Tak afstand",
+      "tooltip": "Deze instelling bepaald de afstand tussen naastliggende tree support knooppunten."
+    },
+    "tree_support_wall_count": {
+      "label": "Steunmuurlussen",
+      "tooltip": "Deze instelling specificeert het aantal steunmuren in het bereik van [-1,2]. -1 betekent automatisch en 0 betekent het toestaan van een modus voor alleen vulling waar de ondersteuning dik genoeg is."
+    },
+    "upward_compatible_machine": {
+      "label": "opwaarts compatibele machine"
+    },
+    "use_firmware_retraction": {
+      "label": "Gebruik firmware retractie",
+      "tooltip": "Converteer de terugtrekbewegingen naar G10 en G11 gcode"
+    },
+    "use_relative_e_distances": {
+      "label": "Relatieve E-afstanden gebruiken",
+      "tooltip": "Als je firmware relatieve E-waarden vereist, vink dit dan aan, laat het anders uitgevinkt. Moet relatieve e-afstand gebruiken voor QIDI-printer"
+    },
+    "vertical_shell_speed": {
+      "label": "Verticale schaalsnelheid",
+      "tooltip": "Snelheid voor verticale schalen met overhangende gebieden. Indien uitgedrukt als percentage (bijvoorbeeld: 80%) wordt deze berekend op de interne massieve vulsnelheid boven"
+    },
+    "volumetric_speed_coefficients": {
+      "label": "Maximale volumetrische snelheid multinomiale coëfficiënten"
+    },
+    "wall_distribution_count": {
+      "label": "Aantal wandverdelingen",
+      "tooltip": "Het aantal wanden, geteld vanuit het midden, waarover de variatie moet worden verdeeld. Lagere waarden betekenen dat de buitenwanden niet in breedte veranderen."
+    },
+    "wall_filament": {
+      "label": "Wanden filament",
+      "tooltip": "Filament om wanden te printen"
+    },
+    "wall_generator": {
+      "label": "Wandgenerator",
+      "tooltip": "Klassieke wandgenerator produceert wanden met constante extrusiebreedte en voor zeer dunne gebieden wordt gap-fill gebruikt. Arachne engine produceert wanden met variabele extrusiebreedte",
+      "enum_labels": [
+        "Klassiek",
+        "Arachne"
+      ]
+    },
+    "wall_loops": {
+      "label": "Wanden",
+      "tooltip": "Aantal wanden van elke laag"
+    },
+    "wall_sequence": {
+      "label": "Volgorde van muren",
+      "tooltip": "Druk de volgorde van de binnenmuur en de buitenmuur af. ",
+      "enum_labels": [
+        "binnen/buiten",
+        "buiten/binnen",
+        "binnenwand/buitenwand/binnenwand"
+      ]
+    },
+    "wall_transition_angle": {
+      "label": "Drempelhoek voor wandovergang",
+      "tooltip": "Wanneer moet u overgangen maken tussen even en oneven aantallen muren? Een wigvorm met een hoek groter dan deze instelling heeft geen overgangen en er worden in het midden geen muren afgedrukt om de resterende ruimte te vullen. Als u deze instelling verlaagt, worden het aantal en de lengte van deze middenwanden beperkt, maar kunnen er openingen ontstaan of overextruderen"
+    },
+    "wall_transition_filter_deviation": {
+      "label": "Marge van het filter voor wandovergang",
+      "tooltip": "Voorkom heen en weer schakelen tussen een extra wand en een wand minder. Deze marge breidt het bereik van extrusiebreedten uit dat volgt op [Minimum wandbreedte - marge, 2 * Minimale wandbreedte + marge]. Door deze marge te vergroten, wordt het aantal overgangen verminderd, waardoor het aantal extrusie-starts/-stops en travel tijd wordt verminderd. Grote variaties in de extrusiebreedte kunnen echter leiden tot onder- of overextrusieproblemen. Het wordt uitgedrukt als een percentage over de diameter van de nozzle"
+    },
+    "wall_transition_length": {
+      "label": "Lengte wandovergang",
+      "tooltip": "Bij de overgang tussen verschillende aantallen wanden naarmate het werkstuk dunner wordt, wordt een bepaalde hoeveelheid ruimte toegewezen om de wandsegmenten te splitsen of samen te voegen. Dit wordt uitgedrukt als een percentage van de nozzle diameter."
+    },
+    "wipe": {
+      "label": "Vegen tijdens intrekken (retracting)",
+      "tooltip": "Beweeg de nozzle langs het laatste extrusiepad bij het terugtrekken om gelekt materiaal op de nozzle te verwijderen. Dit kan blobs minimaliseren bij het printen van nieuwe onderdelen na het reizen."
+    },
+    "wipe_distance": {
+      "label": "Veeg afstand",
+      "tooltip": "Beschrijf hoe lang de nozzle over het laatste traject beweegt bij het intrekken"
+    },
+    "wipe_speed": {
+      "label": "Veegsnelheid",
+      "tooltip": "De veegsnelheid wordt bepaald door de snelheidsinstelling die in deze configuratie is opgegeven.Als de waarde wordt uitgedrukt als percentage (bijv. 80%), wordt deze berekend op basis van de bovenstaande instelling van de rijsnelheid.De standaardwaarde voor deze parameter is 80%."
+    },
+    "wrapping_detection_gcode": {
+      "label": "G-code voor klonteringdetectie"
+    },
+    "wrapping_detection_layers": {
+      "label": "Lagen voor klonteringdetectie",
+      "tooltip": "Lagen voor klonterdetectie."
+    },
+    "wrapping_exclude_area": {
+      "label": "Proberen gebied van klontering uitsluiten",
+      "tooltip": "Uitsluitingsgebied van ophoping aan het onderzoeken."
+    },
+    "xy_contour_compensation": {
+      "label": "X-Y contourcompensatie",
+      "tooltip": "De contour van het object wordt vergroot of verkleind in het XY-vlak met de geconfigureerde waarde. Een positieve waarde maakt de contour groter. Een negatieve waarde maakt de contour kleiner. Deze functie wordt gebruikt om de grootte enigszins aan te passen wanneer het object een assemblageprobleem heeft."
+    },
+    "xy_hole_compensation": {
+      "label": "X-Y-gaten compensatie",
+      "tooltip": "Gaten in het object worden vergroot of verkleind in het XY-vlak met de geconfigureerde waarde. Positieve waarde maakt gaten groter. Een negatieve waarde maakt gaten kleiner. Deze functie wordt gebruikt om de grootte enigszins aan te passen wanneer het object een assemblageprobleem heeft."
+    },
+    "z_direction_outwall_speed_continuous": {
+      "label": "Afvlakken wandsnelheid langs Z(experimenteel)",
+      "tooltip": "Gladstrijken van de buitenwand-snelheid in z-richting om een betere oppervlaktekwaliteit te bereiken. De afdruktijd zal toenemen. Dit werkt niet in de spiraalvormige vaasmodus."
+    },
+    "z_hop": {
+      "label": "Z hop bij intrekken",
+      "tooltip": "Telkens wanneer de nozzle teruggetrokken wordt, wordt deze een beetje opgetild om speling te creëren tussen de nozzle en de afdruk. Dit voorkomt dat de nozzle tijdens het rijden de print raakt. Als je een spiraallijn gebruikt om z op te tillen, kun je slierten voorkomen."
+    },
+    "z_hop_types": {
+      "label": "Z Hop Type",
+      "enum_labels": [
+        "Automatisch",
+        "Normaal",
+        "Helling",
+        "Spiraal"
+      ]
+    }
+  },
+  "ui": {
+    "Acceleration": "Versnelling",
+    "Acceleration limitation": "Versnellingsbeperking",
+    "Accessory": "Accessoire",
+    "Advanced": "Geavanceerd",
+    "Auxiliary part cooling fan": "Extra koel ventilator",
+    "Basic information": "Basis informatie",
+    "Bed adhension": "Printbed hechting",
+    "Change filament G-code": "Filament G-code aanpassen",
+    "Clumping Detection G-code": "G-code voor klonteringdetectie",
+    "Cooling": "Koeling",
+    "Exhaust fan": "Uitlaatventilator",
+    "Extruder": "Extruder",
+    "Extruder Clearance": "Extruder ruimte",
+    "Filament": "Filament",
+    "Filament end G-code": "Filament einde G-code",
+    "Filament scarf seam settings": "Filament scarf seam instellingen",
+    "Filament start G-code": "Filament start G-code",
+    "Flush options": "Flush-opties",
+    "G-code output": "G-code uitvoer",
+    "Initial layer speed": "Initiële laagsnelheid",
+    "Ironing": "Strijken",
+    "Jerk limitation": "Jerk beperking",
+    "Jerk(XY)": "Jerk(XY)",
+    "Layer change G-code": "G-code laag wijzigen",
+    "Layer height": "Laaghoogte",
+    "Layer height limits": "Limieten voor laaghoogte",
+    "Line width": "Lijn dikte",
+    "Machine end G-code": "Machine einde G-code",
+    "Machine gcode": "Machine G-code",
+    "Machine start G-code": "Machine start G-code",
+    "Motion ability": "Bewegingsvermogen",
+    "Multi Filament": "Multifilament",
+    "Notes": "Opmerkingen",
+    "Other layers speed": "Snelheid voor andere lagen",
+    "Others": "Andere",
+    "Part cooling fan": "Prinkop ventilator",
+    "Pause G-code": "Pauzeer G-code",
+    "Position": "Positie",
+    "Post-processing scripts": "Scripts voor nabewerking",
+    "Precision": "Precisie",
+    "Prime tower": "Prime toren",
+    "Print temperature": "Print temperatuur",
+    "Printable space": "Ruimte waarbinnen geprint kan worden",
+    "Printing by object G-code": "Afdrukken met object G-code",
+    "Quality": "Kwaliteit",
+    "Raft": "Vlot",
+    "Resonance avoidance": "Resonantie vermijden",
+    "Retraction": "Terugtrekken (retraction)",
+    "Retraction when switching material": "Terugtrekken (retraction) bij het wisselen van filament",
+    "Seam": "Naad",
+    "Setting Overrides": "Overschrijvingen instellen",
+    "Sparse infill": "Dunne vulling (infill)",
+    "Special mode": "Speciale modus",
+    "Speed": "Snelheid",
+    "Speed limitation": "Snelheids limiet",
+    "Strength": "Sterkte",
+    "Support": "Support",
+    "Support filament": "Support filament",
+    "Support ironing": "Ondersteund strijken",
+    "Template Custom G-code": "Sjabloon Aangepaste G-code",
+    "Time lapse G-code": "Time-lapse G-code",
+    "Top/bottom shells": "Boven-/onderlagen",
+    "Travel speed": "Verplaatsing-sneleheid",
+    "Volumetric speed limitation": "Volumetrische snelheidsbeperking",
+    "Wall generator": "Wandgenerator",
+    "Walls": "Wanden"
+  }
+}
