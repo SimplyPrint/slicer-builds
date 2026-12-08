@@ -59,7 +59,8 @@ def canonical_locale(value: str) -> str:
 
 
 def po_literal(value: str) -> str:
-    parsed = ast.literal_eval(value)
+    # QIDIStudio's catalogs leave zero-width spaces after some closing quotes.
+    parsed = ast.literal_eval(value.strip().strip("\u200b\ufeff"))
     if not isinstance(parsed, str):
         raise ValueError(f"PO literal is not a string: {value!r}")
     return parsed
@@ -202,9 +203,11 @@ def build_catalog(
 
 
 def generate(source: Path, output: Path, domain: str) -> None:
-    localization = source / "localization" / "i18n"
-    if not localization.is_dir():
-        raise SystemExit(f"Missing gettext source directory: {localization}")
+    # QIDIStudio keeps its catalogs in qdt/i18n.
+    candidates_dirs = [source / "localization" / "i18n", source / "qdt" / "i18n"]
+    localization = next((path for path in candidates_dirs if path.is_dir()), None)
+    if localization is None:
+        raise SystemExit(f"Missing gettext source directory: {candidates_dirs[0]}")
 
     definitions_path = output / "print_config_def.json"
     definitions = read_json(definitions_path)

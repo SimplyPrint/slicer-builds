@@ -6,7 +6,8 @@ strip_args=()
 [[ "${SLICER_STRIP:-1}" == 0 ]] || strip_args+=(--strip)
 
 if [[ -z "${SLICER_RESOURCE_INCLUDES+x}" ]]; then
-  export SLICER_RESOURCE_INCLUDES=$'info/**\nprofiles/Q Series.json\nprofiles/Q Series/**/*.json\nprofiles/X 3 Series.json\nprofiles/X 3 Series/**/*.json\nprofiles/X 4 Series.json\nprofiles/X 4 Series/**/*.json\nshaders/**'
+  # Every vendor directory is a QIDI series; new series (X 5 in v2.07.02.73) must not be left out.
+  export SLICER_RESOURCE_INCLUDES=$'info/**\nprofiles/*.json\nprofiles/*/**/*.json\nshaders/**'
 fi
 
 python3 tools/stage_bundle.py \

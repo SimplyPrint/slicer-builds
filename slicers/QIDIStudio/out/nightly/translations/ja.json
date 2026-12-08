@@ -1,0 +1,2506 @@
+{
+  "schema_version": 1,
+  "locale": "ja",
+  "source_locale": "en",
+  "messages": {},
+  "settings": {
+    "accel_to_decel_enable": {
+      "label": "加減速制御を有効にする",
+      "tooltip": "Klipperの max_accel_to_decel は自動的に調整されます。"
+    },
+    "accel_to_decel_factor": {
+      "label": "加減速",
+      "tooltip": "Klipperの max_accel_to_decel は、加速度のこのパーセンテージに調整されます。"
+    },
+    "activate_air_filtration": {
+      "label": "エアフィルター有効化",
+      "tooltip": "より良い空気清浄のために有効化してください。"
+    },
+    "additional_cooling_fan_speed": {
+      "label": "回転速度",
+      "tooltip": "補助パーツ冷却ファンの速度を設定します。印刷中、この速度で動作しますが、冷却なしのレイヤーとして定義された最初の数層は除きます。"
+    },
+    "additional_cooling_fan_speed_unseal": {
+      "label": "未封のファンの速度",
+      "tooltip": "未封状態での補助部品冷却ファンの速度です。最初の数層を除いて、印刷中にこの速度で補助ファンが動作します。これらの層には冷却層がないと定義されています。"
+    },
+    "additional_fan_full_speed_layer": {
+      "label": "最大回転速度の積層",
+      "tooltip": "補助ファンの速度は、「最初の層」から「フルファン速度の層」まで線形に増加します。「フルファン速度の層」が「最初の層」より小さい場合は無視され、その場合は「最初の層 + 1」から最大速度で動作します。"
+    },
+    "alternate_extra_wall": {
+      "label": "代替エクストラウォール",
+      "tooltip": "永久エクストラウォールほどのコストをかけずに、層の接着とパーツの強度を向上させるために、交互の層にエクストラウォールを追加します。"
+    },
+    "apply_scarf_seam_on_circles": {
+      "label": "補正サークル上のスカーフ継ぎ目",
+      "tooltip": "スカーフ継ぎ目は、より良い寸法精度のために円形に適用されます。"
+    },
+    "auxiliary_fan": {
+      "label": "パーツ補助冷却ファン",
+      "tooltip": "パーツ補助冷却ファンがある場合、このオプションを有効にしてください。"
+    },
+    "avoid_crossing_wall_includes_support": {
+      "label": "壁越え回避（サポートを含む）",
+      "tooltip": "壁を避けながらサポートも含める"
+    },
+    "bed_custom_model": {
+      "label": "カスタムベッドモデル"
+    },
+    "bed_custom_texture": {
+      "label": "カスタムベッドテクスチャ"
+    },
+    "bed_exclude_area": {
+      "label": "ベッド除外領域",
+      "tooltip": "XY方向の除外領域"
+    },
+    "bed_temperature_formula": {
+      "label": "ベッド温度タイプ",
+      "tooltip": "このオプションは、スライス時のベッド温度の設定方法を決定します。最初のフィラメントの温度に基づくか、印刷するフィラメントの最高温度に基づくかを選択できます。",
+      "enum_labels": [
+        "最初のフィラメントの順序",
+        "最高温度順"
+      ]
+    },
+    "before_layer_change_gcode": {
+      "label": "積層変更前のG-code",
+      "tooltip": "Zを持ち上げる前、各層の変更直前に実行されるG-codeです。"
+    },
+    "best_object_pos": {
+      "label": "最適なオブジェクト位置",
+      "tooltip": "ベッド形状に対する最適な自動配置位置（範囲 [0,1]）を設定します。"
+    },
+    "bottom_color_penetration_layers": {
+      "label": "下塗りの浸透層数",
+      "tooltip": "これはボトムの塗り処理における浸透層数です。"
+    },
+    "bottom_shell_layers": {
+      "label": "底面層数",
+      "full_label": "底面層数",
+      "tooltip": "底面に使用するソリッド層数です。この値が底面の厚みより小さい場合、層数を増やして厚みに合わせます。"
+    },
+    "bottom_shell_thickness": {
+      "label": "底面厚さ",
+      "full_label": "底面厚さ",
+      "tooltip": "スライス時、ボトムシェルの層数によって計算された厚みがこの値より薄い場合、ボトムソリッドレイヤーの数が増加します。これにより、積層ピッチが小さい場合にシェルが極端に薄くなるのを防ぎます。0 に設定すると、この機能は無効になり、ボトムシェルの厚みはボトムシェルの層数によって決定されます。"
+    },
+    "bottom_surface_density": {
+      "label": "ボトム表面密度",
+      "tooltip": "ボトム表面のインフィル密度です。100%% ではボトム層が完全にソリッドになり、値を下げるとテクスチャ状の表面になります。これは見た目や機能上の目的のための設定で、押出過多などの問題を解決するためのものではありません。\n警告：この値を下げると、ベッド密着性が低下する可能性があります。"
+    },
+    "bottom_surface_pattern": {
+      "label": "底面パターン",
+      "tooltip": "底面のインフィル パターンです、ブリッジインフィルが含まれていません。",
+      "enum_labels": [
+        "同心",
+        "直線",
+        "単調",
+        "単調線",
+        "整列直線",
+        "ヒルベルト曲線",
+        "アルキメデス螺旋",
+        "オクタグラムスパイラル"
+      ]
+    },
+    "box_temperature": {
+      "label": "ボックス温度",
+      "full_label": "ボックス温度",
+      "tooltip": "印刷中のチャンバー温度を設定します。0に設定（オフ）"
+    },
+    "box_temperature_range_high": {
+      "label": "最大"
+    },
+    "box_temperature_range_low": {
+      "label": "最小"
+    },
+    "bridge_angle": {
+      "label": "ブリッジ方向",
+      "tooltip": "ブリッジ角度のオーバーライドです。0 のままにすると、ブリッジ角度は自動計算されます。それ以外の場合、指定した角度が外部ブリッジに適用されます。ゼロ角度として 180° を使用してください。"
+    },
+    "bridge_flow": {
+      "label": "ブリッジ流量",
+      "tooltip": "この値をわずかに下げる（例：0.9）と、ブリッジに使用する材料量が減り、たるみが改善されます。"
+    },
+    "bridge_no_support": {
+      "label": "ブリッジにサポートしない",
+      "tooltip": "サポートの使用を抑えるため、ブリッジ全体をサポートしません。短いブリッジは通常、サポートなしでも直接印刷できます。"
+    },
+    "bridge_speed": {
+      "label": "ブリッジ",
+      "tooltip": "ブリッジおよび完全オーバーハング壁面を造形する時の速度"
+    },
+    "brim_object_gap": {
+      "label": "ブリムとオブジェクトの間隔",
+      "tooltip": "最内側のブリムラインとオブジェクトの間に隙間があると、ブリムがより簡単に取り外せるようになります。"
+    },
+    "brim_type": {
+      "label": "ブリムタイプ",
+      "tooltip": "モデルの外側および/または内側にブリムを生成するかを制御します。「自動」に設定すると、ブリムの幅が解析され、自動的に計算されます。",
+      "enum_labels": [
+        "自動",
+        "塗装済み",
+        "外側のブリムのみ",
+        "内側のブリムのみ",
+        "外側と内側のブリム",
+        "ブリム無し"
+      ]
+    },
+    "brim_width": {
+      "label": "ブリム幅",
+      "tooltip": "モデルから一番外側のブリム線までの距離"
+    },
+    "chamber_temperatures": {
+      "label": "チャンバー温度",
+      "full_label": "チャンバー温度",
+      "tooltip": "高いチャンバー温度は、ABS、ASA、PC、PA などの高温材料において反りを抑制したり、層間接着強度を向上させるのに役立ちます。ただし、その一方で、ABS や ASA の空気ろ過性能が悪化する可能性があります。PLA、PETG、TPU、PVA などの低温材料においては、実際のチャンバー温度が高すぎるとノズルの詰まりを引き起こす可能性があるため、温度は高く設定しない方が良いです。そのため、0（オフ）に設定することを強くお勧めします。"
+    },
+    "change_filament_gcode": {
+      "label": "フィラメント変更G-code",
+      "tooltip": "このG-codeは、フィラメントを切り替える時に挿入され、Tコマンドを含みツール変更をトリガーします。"
+    },
+    "circle_compensation_manual_offset": {
+      "label": "ユーザーカスタマイズオフセット",
+      "tooltip": "よりきつめやゆるめの組み立てにしたい場合は、この値を設定できます。正の値にするときつくなり、負の値にするとゆるくなります。"
+    },
+    "circle_compensation_speed": {
+      "label": "円補正速度",
+      "tooltip": "円_補正_速度"
+    },
+    "close_additional_fan_first_x_layers": {
+      "label": "最初に",
+      "tooltip": "最初の指定層に対して補助冷却ファンを設定します。"
+    },
+    "close_fan_the_first_x_layers": {
+      "label": "最初に",
+      "tooltip": "最初の数層に対して、専用の冷却ファン設定を行います。一層目では、ビルドプレートへの密着性を高めるため、パーツ冷却ファンは通常オフになり、その後は自動冷却機能が使用されます。"
+    },
+    "compatible_printers": {
+      "label": "対応機種"
+    },
+    "compatible_printers_condition": {
+      "label": "対応機種条件"
+    },
+    "compatible_prints": {
+      "label": "互換性のあるプロセスプロファイル"
+    },
+    "compatible_prints_condition": {
+      "label": "互換性のあるプロセスプロファイル条件"
+    },
+    "complete_print_exhaust_fan_speed": {
+      "label": "回転速度",
+      "tooltip": "印刷完了後の排気ファンの速度"
+    },
+    "cool_plate_temp": {
+      "label": "他の層",
+      "full_label": "ベッド温度",
+      "tooltip": "ベッドの温度です（1層目以外）。値が0の場合、フィラメントが常温プレートで使用できないという意味です。"
+    },
+    "cool_plate_temp_initial_layer": {
+      "label": "1層目",
+      "full_label": "1層目ベッド温度",
+      "tooltip": "これは1層目のベッド温度です。値が0の場合、フィラメントは常温プレートで使用できないことを意味します。"
+    },
+    "cooling_filter_enabled": {
+      "label": "冷却フィルターを使用",
+      "tooltip": "プリンターが冷却フィルターに対応している場合は有効にする"
+    },
+    "cooling_perimeter_transition_distance": {
+      "label": "外周の遷移距離",
+      "tooltip": "減速された外周の終了手前から、元の造形速度へ徐々に戻す距離（mm）です。減速部分から高速な外周造形へ切り替わる際の品質低下を抑えます。\n\n「表面品質優先」を選択した場合にのみ適用されます。\n推奨値：5～10 mm。0 に設定すると無効になります。"
+    },
+    "cooling_slowdown_logic": {
+      "label": "冷却時の減速ロジック",
+      "tooltip": "最小レイヤー時間に達しない場合に、プリンターをどのように減速させるかを設定します。\n\n「均一冷却」は、すべての造形要素を均等に減速します（現在のデフォルト動作）。\n\n「表面品質優先」は、まずインフィルと内周の減速を優先し、外周の速度を維持することで、光沢フィラメントの表面仕上がりを向上させます。これにより、VFA（Vertical Fine Artifacts：縦方向の微細アーティファクト）を低減し、表面の光沢を均一に保ちます。",
+      "enum_labels": [
+        "均一冷却",
+        "表面品質優先"
+      ]
+    },
+    "counter_coef_1": {
+      "label": "カウンター係数1"
+    },
+    "counter_coef_2": {
+      "label": "輪郭係数 2"
+    },
+    "counter_coef_3": {
+      "label": "輪郭係数 3"
+    },
+    "counter_limit_max": {
+      "label": "輪郭上限"
+    },
+    "counter_limit_min": {
+      "label": "輪郭下限"
+    },
+    "curr_bed_type": {
+      "label": "プレート",
+      "tooltip": "適応ベッド種類",
+      "enum_labels": [
+        "常温プレート",
+        "エンジニアリングプレート",
+        "スムースPEIプレート/高温プレート",
+        "テクスチャ PEIプレート",
+        "常温プレート SuperTack"
+      ]
+    },
+    "default_acceleration": {
+      "label": "通常造形",
+      "tooltip": "1層目を除く通常の印刷および移動時のデフォルト加速度です。"
+    },
+    "default_filament_colour": {
+      "label": "デフォルト色",
+      "tooltip": "フィラメントのデフォルト色"
+    },
+    "default_filament_profile": {
+      "label": "デフォルト フィラメント プロファイル",
+      "tooltip": "マシン切替時のデフォルトフィラメント設定"
+    },
+    "default_jerk": {
+      "label": "デフォルト",
+      "tooltip": "デフォルトジャーク"
+    },
+    "default_nozzle_volume_type": {
+      "label": "デフォルトノズルボリュームタイプ",
+      "enum_labels": [
+        "標準",
+        "大流量",
+        "ハイブリッド",
+        "TPUハイフロー"
+      ]
+    },
+    "default_print_profile": {
+      "label": "デフォルト プロセスプロファイル",
+      "tooltip": "マシン切替時のデフォルト加工プロファイル"
+    },
+    "deretraction_speed": {
+      "label": "リトラクション解除速度",
+      "full_label": "リトラクション解除速度",
+      "tooltip": "エクストルーダーへのフィラメント再ロード速度を設定します。0 にすると、引き込みと同じ速度になります。"
+    },
+    "detect_floating_vertical_shell": {
+      "label": "浮遊する垂直シェルを検出",
+      "tooltip": "垂直シェル内のオーバーハングパスを検出し、ブリッジ速度で速度を遅くします。"
+    },
+    "detect_narrow_internal_solid_infill": {
+      "label": "薄いソリッド インフィル検出",
+      "tooltip": "このオプションは、狭い内部ソリッドインフィル領域を自動検出し、その部分に同心円パターンを適用して印刷速度を向上させます。無効の場合、デフォルトで直線パターンが使用されます。"
+    },
+    "detect_overhang_wall": {
+      "label": "オーバーハング壁を検出",
+      "tooltip": "線幅に対するオーバーハング率を検出し、状況に応じて印刷速度を調整します。オーバーハング率が100％の場合は、ブリッジ速度が適用されます。"
+    },
+    "detect_thin_wall": {
+      "label": "薄い壁面を検出",
+      "tooltip": "2本分の線幅が収まらない薄い壁面を検出し、単一ラインで印刷します。ただし、閉じたループになっていないため、仕上がりが悪くなる可能性があります。"
+    },
+    "diameter_limit": {
+      "label": "直径制限"
+    },
+    "draft_shield": {
+      "enum_labels": [
+        "無効化",
+        "Limited",
+        "有効"
+      ]
+    },
+    "during_print_exhaust_fan_speed": {
+      "label": "回転速度",
+      "tooltip": "印刷中の排気ファンの速度。この速度は、フィラメントのカスタムG-code内の設定を上書きします。"
+    },
+    "elefant_foot_compensation": {
+      "label": "象足補正",
+      "tooltip": "象足補正のため、1層目を縮小してコーナーのはみ出しを軽減します。"
+    },
+    "embedding_wall_into_infill": {
+      "label": "壁をインフィルに埋め込む",
+      "tooltip": "壁ループが存在しない部分に壁を埋め込むことで、インフィルと壁がシームレスに接続されます。"
+    },
+    "enable_arc_fitting": {
+      "label": "曲線フィッティング",
+      "tooltip": "この設定を有効にすると、G2 および G3 の動作を含む G-code ファイルを出力できます。適合誤差は解像度と同じです。"
+    },
+    "enable_circle_compensation": {
+      "label": "自動円輪郭穴補正",
+      "tooltip": "円穴および円形輪郭を補正する実験的機能です。この機能は、直径50mm以下の円穴および輪郭の精度を向上させるために使用されます。対応材料は、PLA Basic、PLA CF、PET CF、PETG CF、PETG HF のみです。"
+    },
+    "enable_height_slowdown": {
+      "label": "高さに応じて減速",
+      "tooltip": "このオプションを有効にすると、高さに応じて造形速度を低下させます。"
+    },
+    "enable_mixed_color_sublayer": {
+      "label": "混色サブレイヤー",
+      "tooltip": "混色サブレイヤー分割を有効にします。有効にすると、混色フィラメントを含む層がサブレイヤーに分割され、色の混合効果を実現します。"
+    },
+    "enable_order_independent_overlap_carving": {
+      "label": "順序に依存しない重なり部分の切り抜き",
+      "tooltip": "有効にすると、重なっているモデル部分はバウンディングボックスのサイズに基づいて切り抜かれます。これにより、体積順の影響で小さな埋め込み部品が大きな部品に削除されるのを防げます。"
+    },
+    "enable_overhang_bridge_fan": {
+      "label": "オーバーハングとブリッジの強制冷却",
+      "tooltip": "この設定により、パーツ冷却ファンの回転速度が最適化されます。オーバーハングやブリッジの冷却に効果的です。"
+    },
+    "enable_overhang_speed": {
+      "label": "オーバーハング減速",
+      "tooltip": "このオプションを有効にすると、オーバーハング部分の印刷時に速度が遅くなります。異なるオーバーハング割合に対する速度は以下に設定されています。"
+    },
+    "enable_pressure_advance": {
+      "label": "圧力進行を有効にする"
+    },
+    "enable_prime_tower": {
+      "label": "有効化",
+      "tooltip": "ワイピングタワーは、ノズルの残留物を除去し、ノズル内部のチャンバー圧を安定させることで、印刷時の外観不良を防ぐために使用されます。"
+    },
+    "enable_support": {
+      "label": "有効化",
+      "tooltip": "サポート生成を有効にします。"
+    },
+    "enable_support_ironing": {
+      "label": "サポートインターフェースのアイロニングを有効化",
+      "tooltip": "アイロニングは、同じ高さの表面を低い流量で上からもう一度なぞり、表面をより滑らかにする機能です。\nこの設定は、サポートインターフェースまたはラフトインターフェースに対してアイロニングを適用するかどうかを制御します。サポートアイロニングを使用するには、インターフェースがソリッドである必要があります。つまり、サポートインターフェース間隔 が 0 で、サポートインターフェースパターンがグリッド以外である必要があります。"
+    },
+    "enable_tower_interface_features": {
+      "label": "プライムタワーのインターフェース機能を有効化",
+      "tooltip": "有効にすると、プライムタワーのインターフェース層（異なる材料が接する部分）に対して、専用の温度・事前押出・パージ設定を使用し、マルチマテリアル造形時のツール切り替え品質を向上させます。"
+    },
+    "enable_wrapping_detection": {
+      "label": "クラミング検出を有効にする",
+      "tooltip": "クラミング検出を有効にする"
+    },
+    "eng_plate_temp": {
+      "label": "他の層",
+      "full_label": "ベッド温度",
+      "tooltip": "ベッドの温度です（1層目以外）。値が0の場合、フィラメントがエンジニアリング プレートで使用できないという意味です。"
+    },
+    "eng_plate_temp_initial_layer": {
+      "label": "1層目",
+      "full_label": "1層目ベッド温度",
+      "tooltip": "これは1層目のベッド温度です。値が0の場合、フィラメントはエンジニアリングプレートで使用できないことを意味します。"
+    },
+    "ensure_vertical_shell_thickness": {
+      "label": "壁の厚さを確保",
+      "tooltip": "傾斜面付近にソリッドインフィルを追加して、垂直シェルの厚さ（トップおよびボトムのソリッド層）を保証します。",
+      "enum_labels": [
+        "無効化",
+        "部分的な",
+        "有効"
+      ]
+    },
+    "exclude_object": {
+      "label": "オブジェクトを除外",
+      "tooltip": "このオプションを有効にすると、Klipperファームウェアで動作するプリンター向けに、G-code内に EXCLUDE OBJECT コマンドが追加されます。"
+    },
+    "expert_mode": {
+      "label": "エキスパートモード",
+      "tooltip": "有効にすると、MQTT対応のローカルデバイスに対して従来のFluidd Web UIを使用します。無効にすると、組み込みのステータスUIを使用します。"
+    },
+    "extruder": {
+      "label": "押出機"
+    },
+    "extruder_clearance_dist_to_rod": {
+      "label": "レールまでの距離",
+      "tooltip": "ノズル先端からレールの遠端までの水平距離。これはオブジェクト印刷時の衝突回避に使用されます。"
+    },
+    "extruder_clearance_height_to_lid": {
+      "label": "蓋までの高さ",
+      "tooltip": "ノズル先端から蓋までの距離。オブジェクト順で造形する際の衝突防止用です。"
+    },
+    "extruder_clearance_height_to_rod": {
+      "label": "レールまでの高さ",
+      "tooltip": "ノズル先端から下のレールまでの距離です。オブジェクト順で造形する時に衝突防止用です。"
+    },
+    "extruder_clearance_max_radius": {
+      "label": "最大半径",
+      "tooltip": "押出機のクリアランス半径。オブジェクト順で造形する時に衝突防止用です。"
+    },
+    "extruder_colour": {
+      "label": "押出機の色",
+      "tooltip": "ビジュアル情報として使用される"
+    },
+    "extruder_nozzle_volume_type": {
+      "enum_labels": [
+        "標準",
+        "大流量",
+        "TPUハイフロー"
+      ]
+    },
+    "extruder_offset": {
+      "label": "押出機オフセット"
+    },
+    "extruder_printable_area": {
+      "label": "エクストルーダーの印刷可能エリア"
+    },
+    "extruder_printable_height": {
+      "label": "エクストルーダーの印刷可能高さ",
+      "tooltip": "このエクストルーダーの最大印刷高さ（プリンタの機構により制限されます）"
+    },
+    "extruder_type": {
+      "label": "タイプ",
+      "enum_labels": [
+        "ダイレクトドライブ",
+        "Bowden"
+      ]
+    },
+    "fan_cooling_layer_time": {
+      "label": "積層時間",
+      "tooltip": "推定時間がこの値より短い層では、パーツ冷却ファンが有効になります。ファン速度は、積層造形時間に応じて、最小および最大ファン速度の間で補間されます。"
+    },
+    "fan_direction": {
+      "label": "ファンの向き",
+      "tooltip": "プリンターの冷却ファンの向き",
+      "enum_labels": [
+        "未定義",
+        "左側",
+        "右側",
+        "両方"
+      ]
+    },
+    "fan_max_speed": {
+      "label": "回転速度",
+      "tooltip": "自動冷却が有効な場合、パーツ冷却ファンの回転数を上げることができます。これはパーツ冷却ファンの最大回転速度です。"
+    },
+    "fan_min_speed": {
+      "label": "回転速度",
+      "tooltip": "パーツ冷却ファンの最低回転数"
+    },
+    "filament_adaptive_volumetric_speed": {
+      "label": "適応体積速度",
+      "tooltip": "有効にすると、押出フローは「ライン幅とレイヤー高さから計算された適合値」と「ユーザーが設定した最大フロー値」のうち小さい方で制限されます。無効にした場合は、ユーザー設定の最大フロー値のみが適用されます。"
+    },
+    "filament_adhesiveness_category": {
+      "label": "粘着性カテゴリー",
+      "tooltip": "フィラメントカテゴリ"
+    },
+    "filament_bridge_speed": {
+      "label": "ブリッジ",
+      "tooltip": "ブリッジおよび完全オーバーハング壁面を造形する時の速度"
+    },
+    "filament_change_length": {
+      "label": "押出機の変更",
+      "tooltip": "押出機を交換する際は、元の押出機から一定長さのフィラメントを押し出すことをお勧めします。これにより、ノズルのオーズを最小限に抑えることができます。"
+    },
+    "filament_change_length_nc": {
+      "label": "ホットエンドの変更",
+      "tooltip": "ホットエンドを切り替える際、元のノズルから一定量のフィラメントを押し出すことを推奨します。これにより、ノズルの垂れを最小限に抑えられます。"
+    },
+    "filament_colour": {
+      "label": "色",
+      "tooltip": "ビジュアル情報として使用される"
+    },
+    "filament_cooling_before_tower": {
+      "label": "ワイプタワー冷却",
+      "tooltip": "フィラメントタワーに入る前に温度を下げる"
+    },
+    "filament_cost": {
+      "label": "価格",
+      "tooltip": "フィラメント価格（統計用途のみ）"
+    },
+    "filament_density": {
+      "label": "密度",
+      "tooltip": "フィラメント密度（統計用途のみ）"
+    },
+    "filament_deretraction_speed": {
+      "label": "リトラクション解除速度",
+      "full_label": "リトラクション解除速度",
+      "tooltip": "エクストルーダーへのフィラメント再ロード速度を設定します。0 にすると、引き込みと同じ速度になります。"
+    },
+    "filament_diameter": {
+      "label": "直径",
+      "tooltip": "フィラメントの直径はG-code内の押出し計算に使用されるため、重要であり正確である必要があります。"
+    },
+    "filament_enable_overhang_speed": {
+      "label": "オーバーハング減速",
+      "tooltip": "このオプションを有効にすると、オーバーハング部分の印刷時に速度が遅くなります。異なるオーバーハング割合に対する速度は以下に設定されています。"
+    },
+    "filament_end_gcode": {
+      "label": "終了G-code",
+      "tooltip": "このフィラメントの印刷完了G-code"
+    },
+    "filament_extruder_compatibility": {
+      "label": "フィラメントと押出機の互換性",
+      "tooltip": "最大10個の押出機に対するフィラメントの互換性レベルを、32ビット整数で表します。各押出機ごとに3ビットが割り当てられます（押出機 i に対して [3i, 3i+2]）。\n0：造形可能\n1：エラー\n2：重大な警告\n3：警告\n4〜7：予約"
+    },
+    "filament_flow_ratio": {
+      "label": "流量比",
+      "tooltip": "この材料は、溶融状態と結晶状態の切り替えによって体積が変化する可能性があります。この設定は、G-codeoverflow内のこのフィラメントの押出フロー全体を比例的に調整します。推奨値の範囲は0.95～1.05です。この値を調整することで、わずかなオーバーフローやアンダーフローがあっても、平らな表面を得ることができます。"
+    },
+    "filament_flush_temp": {
+      "label": "フラッシュ温度",
+      "tooltip": "フィラメントをフラッシュする際の温度です。0を指定すると、ノズルの推奨温度範囲の上限が使用されます。"
+    },
+    "filament_flush_temp_fast": {
+      "label": "フラッシュ温度",
+      "tooltip": "高速パージモードで使用されるフラッシュ温度。"
+    },
+    "filament_flush_volumetric_speed": {
+      "label": "フラッシュの体積速度",
+      "tooltip": "フィラメントをフラッシュする際の体積速度です。0を指定すると、最大体積速度が使用されます。"
+    },
+    "filament_is_mixed": {
+      "label": "混合フィラメントとして設定",
+      "tooltip": "このフィラメントスロットが、複数の実フィラメントで構成された混合フィラメントかどうかを指定します。"
+    },
+    "filament_is_support": {
+      "label": "サポート材料",
+      "tooltip": "サポート素材は、サポート又はサポート接触面の造形によく使われます。"
+    },
+    "filament_long_retractions_when_cut": {
+      "label": "カット時の長い引っ込み（実験的）",
+      "tooltip": "実験的機能:フィラメント交換時に引き込み距離を長くし、フィラメントをカットすることでパージを最小限に抑えます。これによりフラッシュの量は大幅に減少しますが、ノズル詰まりやその他の印刷トラブルのリスクが高まる可能性があります。"
+    },
+    "filament_map": {
+      "label": "フィラメントのエクストルーダー対応付け",
+      "tooltip": "フィラメントのエクストルーダー対応付け"
+    },
+    "filament_map_mode": {
+      "label": "フィラメントマッピングモード",
+      "enum_labels": [
+        "自動フラッシュ",
+        "自動マッチング",
+        "手動",
+        "デフォルト",
+        "ノズルマニュアル"
+      ]
+    },
+    "filament_max_volumetric_speed": {
+      "label": "最大体積速度",
+      "tooltip": "この設定は、1秒あたりに溶かして押し出せるフィラメントの体積を示します。印刷速度が高すぎたり、不適切な設定にならないように、最大体積速度によって制限されます。0には設定できません。"
+    },
+    "filament_metal_stickiness": {
+      "label": "金属への付着性",
+      "tooltip": "フィラメントが金属ノズルにどの程度付着し、残留物を残しやすいかを示します。\nなし（None）：未検証またはカスタムフィラメント（Low と同様に扱われます）\n低（Low）：例：PLA — インフィル領域ではリトラクションを省略可能\n中（Medium）：中程度の付着性 — 注意して使用してください\n高（High）：例：PETG — 外壁での糸引きを防ぐため、リトラクションを省略しないでください",
+      "enum_labels": [
+        "無し",
+        "低い",
+        "中位",
+        "高い"
+      ]
+    },
+    "filament_minimal_purge_on_wipe_tower": {
+      "label": "プライムタワー上最小フラッシュ量"
+    },
+    "filament_mixed_components": {
+      "label": "混合フィラメントの構成要素",
+      "tooltip": "構成フィラメントのインデックス（1始まり）をカンマ区切りで指定します（例：\"1,3\"）。"
+    },
+    "filament_mixed_gradient": {
+      "label": "混合フィラメントのグラデーション",
+      "tooltip": "混合フィラメントのサブレイヤーに対して、Z方向グラデーションモードを有効にします。有効にすると、サブレイヤーの比率が層方向に沿って線形に変化します。"
+    },
+    "filament_mixed_gradient_curve": {
+      "label": "混合フィラメント勾配曲線",
+      "tooltip": "Photoshopスタイルのオプションのカスタムカーブにより、Z方向の進行度を第1成分の比率にマッピングできます。パイプ区切りのコントロールポイントとしてエンコードされ、従来形式の「x,y」、または接線の上書きが必要な場合は「x,y,m_in,m_out」のいずれかを使用します（空のトークンまたは「nan」はPCHIPデフォルトを使用することを意味します）。xは[0,1]の範囲内であり、yは設定された比率範囲（例：「0,0.15|0.5,0.50|1,0.85」）にクランプされます。空の場合は、代わりに線形のgradient_rangeが使用されます。"
+    },
+    "filament_mixed_gradient_per_part": {
+      "label": "パーツごとの混合フィラメントグラデーション",
+      "tooltip": "グラデーションモードが有効になっている場合、アセンブリ全体を1つのZ範囲として扱うのではなく、アセンブリの各パーツに個別にグラデーションを適用します。"
+    },
+    "filament_mixed_gradient_range": {
+      "label": "混合フィラメントのグラデーション範囲",
+      "tooltip": "グラデーションモードにおける第1構成要素の開始比率と終了比率を指定します。カンマ区切りで指定します（例：\"0.10,0.90\" は 10% から 90%を意味します）。"
+    },
+    "filament_mixed_sublayer_ratios": {
+      "label": "混合フィラメントのサブレイヤー比率",
+      "tooltip": "合計が 1.0 になる比率をカンマ区切りで指定します（例：\"0.7,0.3\"）。"
+    },
+    "filament_notes": {
+      "label": "フィラメントノート",
+      "tooltip": "フィラメントに関するメモをここに記入できます。"
+    },
+    "filament_overhang_totally_speed": {
+      "label": "100％",
+      "full_label": "100％",
+      "tooltip": "下層と重ならない100%%オーバーハング壁面の造形速度"
+    },
+    "filament_pre_cooling_temperature": {
+      "label": "押出機の変更",
+      "tooltip": "糸引きを防ぐため、ラム動作中にノズル温度が冷却されます。そのため、ラム動作時間は冷却時間より長く設定する必要があります。0を指定すると、この機能は無効になります。"
+    },
+    "filament_pre_cooling_temperature_nc": {
+      "label": "ホットエンドの変更",
+      "tooltip": "ノズルの垂れを防ぐため、ラミング中にノズル温度を冷却します。注：冷却指示とファンの作動のみが行われ、目標温度に達することは保証されません。0を設定すると無効になります。"
+    },
+    "filament_preheat_temperature_delta": {
+      "label": "予熱温度差",
+      "tooltip": "工具交換前の予熱中に適用される温度差。"
+    },
+    "filament_prime_volume": {
+      "label": "フィラメント交換",
+      "tooltip": "ホットエンドの変更を伴わない場合に、プライムタワー上で押出機を初期化するために必要な材料量です。"
+    },
+    "filament_prime_volume_nc": {
+      "label": "ホットエンドの変更",
+      "tooltip": "ホットエンド変更を伴う場合に、プライムタワー上で押出機を初期化するために必要な材料量です。"
+    },
+    "filament_printable": {
+      "label": "造形可能なフィラメント",
+      "tooltip": "このフィラメントは、現在の押出機設定で造形に対応しています。"
+    },
+    "filament_ramming_travel_time": {
+      "label": "押出機の変更",
+      "tooltip": "糸引きを防ぐために、ラム動作の完了後にノズルが一定時間逆方向へ移動します。この設定では、その移動時間を定義します。"
+    },
+    "filament_ramming_travel_time_nc": {
+      "label": "ホットエンドの変更",
+      "tooltip": "糸引きを防ぐために、ラム動作の完了後にノズルが一定時間逆方向へ移動します。この設定では、その移動時間を定義します。"
+    },
+    "filament_ramming_volumetric_speed": {
+      "label": "押出機の変更",
+      "tooltip": "押出機切り替え前のラミングにおける最大体積流量です。-1 を設定すると、最大体積流量が使用されます。"
+    },
+    "filament_ramming_volumetric_speed_nc": {
+      "label": "ホットエンドの変更",
+      "tooltip": "ホットエンド変更前のラミングにおける最大体積流量です。-1 を設定すると、最大体積流量が使用されます。"
+    },
+    "filament_retract_before_wipe": {
+      "label": "拭き上げ前のリトラクション量",
+      "tooltip": "引き込み長さに対するワイプ前の高速引き込みの長さ"
+    },
+    "filament_retract_length_nc": {
+      "label": "ノズル切替時のリトラクト長さ",
+      "tooltip": "このリトラクション値を変更すると、ホットエンドを切り替える前にノズル内で引き戻すフィラメントの長さとして使用されます。"
+    },
+    "filament_retract_lift_above": {
+      "label": "Zホップ下限",
+      "tooltip": "Z ホップは、Z がこの値より大きく、かつ「Z ホップ上限境界」パラメーターを下回る場合にのみ有効になります。"
+    },
+    "filament_retract_lift_below": {
+      "label": "Zホップ上限",
+      "tooltip": "この値が正の場合、Zホップは「Zホップ下限境界」の上で、かつこの値以下のZの場合にのみ効果を発揮します。"
+    },
+    "filament_retract_restart_extra": {
+      "label": "再開時の追加長さ",
+      "tooltip": "移動後にリトラクションが補正される際、押出機はこの追加量のフィラメントを押し出します。この設定が必要になるケースはほとんどありません。"
+    },
+    "filament_retract_when_changing_layer": {
+      "label": "積層変更時に引き込む",
+      "tooltip": "層変更時に強制的に引っ込める"
+    },
+    "filament_retraction_distances_when_cut": {
+      "label": "カット時の後退距離",
+      "tooltip": "実験的機能: フィラメント交換時の切断前の引き込み長さ"
+    },
+    "filament_retraction_length": {
+      "label": "長さ",
+      "full_label": "引き込み長さ",
+      "tooltip": "長時間の移動中にオーズを防ぐために、押出機内の材料がいくらか引き戻されます。引き込みを無効にするにはゼロに設定してください。"
+    },
+    "filament_retraction_minimum_travel": {
+      "label": "移動距離閾値",
+      "tooltip": "移動距離が閾値以上の場合のみ、引き込みを作動します。"
+    },
+    "filament_retraction_speed": {
+      "label": "引き込み速度",
+      "full_label": "引き込み速度",
+      "tooltip": "引き込みの速度"
+    },
+    "filament_scarf_gap": {
+      "label": "スカーフ斜面ギャップ",
+      "tooltip": "閉ループで継ぎ目の視認性を減らすため、内壁と外壁は指定された量だけ短縮されます。"
+    },
+    "filament_scarf_height": {
+      "label": "スカーフ開始高さ",
+      "tooltip": "この値は、ミリメートル単位または現在の積層ピッチのパーセンテージとして指定できます。"
+    },
+    "filament_scarf_length": {
+      "label": "スカーフの長さ",
+      "tooltip": "斜め継ぎ目の長さ。このパラメータをゼロに設定すると、斜め継ぎ目は実質的に無効になります。"
+    },
+    "filament_scarf_seam_type": {
+      "label": "スカーフ継ぎ目タイプ",
+      "tooltip": "このフィラメントのスカーフ継ぎ目タイプを設定してください。この設定により、継ぎ目の目立ちを最小限に抑えることができます。",
+      "enum_labels": [
+        "無し",
+        "輪郭",
+        "輪郭と穴"
+      ]
+    },
+    "filament_shrink": {
+      "label": "収縮",
+      "tooltip": "フィラメントが冷却後に収縮する割合を入力してください（100mm の代わりに 94mm を測定した場合は 94%）。XY 方向で補正するためにパーツがスケーリングされます。補正は外周用のフィラメントのみを対象とします。\nこの補正はチェック後に適用されるため、オブジェクト間に十分なスペースを確保してください。"
+    },
+    "filament_soluble": {
+      "label": "可溶性材料",
+      "tooltip": "可溶性材料は、サポート又はサポート接触面の造形によく使われます。"
+    },
+    "filament_start_gcode": {
+      "label": "スタートG-code",
+      "tooltip": "このフィラメントを使用開始時のG-code"
+    },
+    "filament_tower_interface_pre_extrusion_dist": {
+      "label": "インターフェース層の事前押出し距離",
+      "tooltip": "異なる材料が接するプライムタワーのインターフェース層における、事前押出し距離です。"
+    },
+    "filament_tower_interface_pre_extrusion_length": {
+      "label": "インターフェース層の事前押出し長さ",
+      "tooltip": "異なる材料が接するプライムタワーのインターフェース層における、事前押出しの長さです。"
+    },
+    "filament_tower_interface_print_temp": {
+      "label": "インターフェース層の造形温度",
+      "tooltip": "異なる材料が接するプライムタワーのインターフェース層に使用する造形温度です。-1 に設定すると、推奨ノズル温度の最大値が使用されます。"
+    },
+    "filament_tower_interface_purge_volume": {
+      "label": "インターフェース層のパージ長さ",
+      "tooltip": "異なる材料が接するプライムタワーのインターフェース層における、パージの長さです。"
+    },
+    "filament_tower_ironing_area": {
+      "label": "タワーアイロニング領域",
+      "tooltip": "異なる材料が接するプライムタワーのインターフェース層に適用される、アイロニングの領域です。"
+    },
+    "filament_type": {
+      "label": "タイプ",
+      "tooltip": "フィラメントの素材タイプ"
+    },
+    "filament_velocity_adaptation_factor": {
+      "label": "速度適応係数",
+      "tooltip": "このパラメーターは、材料がある状態から別の状態へと変化する速度を表します。スムーズ係数とともに、遷移ゾーンの最終的な長さを決定する役割を持ちます。値が大きいほど短い遷移ゾーンで済み、値が小さい場合はフローの不安定を避けるために、より長い遷移ゾーンが必要になります。"
+    },
+    "filament_vendor": {
+      "label": "ベンダー",
+      "tooltip": "フィラメントのベンダー（表示専用）"
+    },
+    "filament_wipe": {
+      "label": "リトラクション時に拭き上げ",
+      "tooltip": "リトラクション時にノズルを最後の押出経路に沿って移動させ、ノズルに付着した余分な材料を除去します。これにより、移動後に新しいパーツを印刷する際のブロブを最小限に抑えます。"
+    },
+    "filament_wipe_distance": {
+      "label": "拭き上げ距離",
+      "tooltip": "リトラクション時、ノズルが最後のパスに沿って移動する距離を指定します。"
+    },
+    "filament_z_hop": {
+      "label": "リトラクト時のZホップ",
+      "tooltip": "引き込みが発生するたびに、ノズルをわずかに持ち上げて、ノズルと印刷物の間にクリアランスを作ります。これにより、移動時にノズルが印刷物に当たるのを防ぎます。Z軸をスパイラル状にリフトすることで、糸引きを防ぐことができます。"
+    },
+    "filament_z_hop_types": {
+      "label": "Z方向調整タイプ",
+      "enum_labels": [
+        "自動",
+        "普通",
+        "スロープ",
+        "スパイラル"
+      ]
+    },
+    "filename_format": {
+      "label": "ファイル名形式",
+      "tooltip": "エクスポート時にプロジェクトファイル名を自由に設定可能です。"
+    },
+    "fill_multiline": {
+      "label": "複数ラインで充填",
+      "tooltip": "充填パターンが対応している場合は、複数のラインを使って充填します。"
+    },
+    "filter_out_gap_fill": {
+      "label": "微小な隙間を除外",
+      "tooltip": "指定したしきい値より小さい隙間を除外します。このしきい値未満の隙間は無視されます。"
+    },
+    "first_layer_print_sequence": {
+      "label": "1層目の印刷順序"
+    },
+    "first_layer_sequence_choice": {
+      "label": "1層目のフィラメント順序",
+      "enum_labels": [
+        "自動",
+        "カスタマイズ"
+      ]
+    },
+    "first_x_layer_fan_speed": {
+      "label": "回転速度",
+      "tooltip": "最初の x 層にのみ有効な、補助冷却ファンの回転速度"
+    },
+    "first_x_layer_part_fan_speed": {
+      "label": "回転速度",
+      "tooltip": "最初の数層におけるパーツ冷却ファンの速度を設定します。0 に設定すると、初期層でファンが無効になり、ベッドへの密着性が向上します。"
+    },
+    "flush_into_infill": {
+      "label": "インフィルにフラッシュ",
+      "tooltip": "フィラメント変更後のパージはオブジェクトのインフィル内で行われます。これにより、廃料の量が減り、造形時間が短縮される可能性があります。壁面の色が透明フィラメントで印刷されている場合、混ざった色のインフィルが外側に見えてしまうことがあります。プライムタワーが有効でない限り、この効果は適用されません。"
+    },
+    "flush_into_objects": {
+      "label": "このオブジェクトにフラッシュする",
+      "tooltip": "このオブジェクトは、フィラメント変更後にノズルをパージするために使用され、フィラメントを節約し、印刷時間を短縮できます。その影響で、オブジェクトの色が混ざることがあります。プライムタワーが有効でない場合、この設定は適用されません。"
+    },
+    "flush_into_support": {
+      "label": "サポートにフラッシュ",
+      "tooltip": "フィラメント変更後のパージはオブジェクトのサポート内で行われます。これにより、廃料の量が減り、造形時間が短縮される可能性があります。プライムタワーが有効でない限り、この効果は適用されません。"
+    },
+    "flush_multiplier": {
+      "label": "フラッシュ倍率",
+      "tooltip": "実際のフラッシュ量は、フラッシュ倍率と表内のフラッシュ量を掛けた値になります。"
+    },
+    "flush_multiplier_fast": {
+      "label": "フラッシュ倍率（高速モード）",
+      "tooltip": "高速パージモードで使用されるフラッシュ倍率。"
+    },
+    "flush_volumes_matrix": {
+      "label": "フラッシュ体積"
+    },
+    "full_fan_speed_layer": {
+      "label": "最大回転速度の積層"
+    },
+    "fuzzy_skin": {
+      "label": "ファジースキン",
+      "tooltip": "この設定により、壁面を造形時にノズルがランダムで軽微な振動を加えます。これにより、表面にザラザラ感が出来上がります。",
+      "enum_labels": [
+        "なし（ペイント可）",
+        "輪郭",
+        "輪郭と穴",
+        "すべての壁",
+        "無効化"
+      ]
+    },
+    "fuzzy_skin_first_layer": {
+      "label": "一層目にファジースキンを適用",
+      "tooltip": "一層目にファジースキンを適用するかどうかを指定します。"
+    },
+    "fuzzy_skin_mode": {
+      "label": "ファジースキンの生成モード",
+      "tooltip": "Displacement: 元の経路からノズルを横方向にずらしてパターンを生成します。\nExtrusion: 押出量を変化させてパターンを生成します（ノズルの経路は直線のままです）。\nCombined: Displacement と Extrusion を組み合わせたモードです。見た目は Displacement に近く、外周間の隙間も埋めます。",
+      "enum_labels": [
+        "Displacement",
+        "Extrusion",
+        "Combined"
+      ]
+    },
+    "fuzzy_skin_noise_type": {
+      "label": "ファジースキンのノイズタイプ",
+      "tooltip": "ファジースキン生成に使用するノイズタイプを選択します：\nClassic：均一なランダムノイズ\nPerlin：より滑らかで一貫性のあるノイズ\nBillow：Perlin に似ていますが、より塊状の表現\nRidged Multifractal：鋭くギザギザした特徴を持つノイズ（大理石のような質感）\nVoronoi：表面をボロノイセルに分割し、各セルをランダムに変位（パッチワーク状の質感）",
+      "enum_labels": [
+        "クラシック",
+        "Perlin",
+        "Billow",
+        "Ridged Multifractal",
+        "Voronoi"
+      ]
+    },
+    "fuzzy_skin_octaves": {
+      "label": "ファジースキンのノイズオクターブ数",
+      "tooltip": "使用するノイズのオクターブ数。値を大きくするとディテールが増えますが、計算時間も増加します。"
+    },
+    "fuzzy_skin_persistence": {
+      "label": "ファジースキンのノイズ減衰率",
+      "tooltip": "高次オクターブにおけるノイズの減衰率を指定します。値を小さくすると、より滑らかなノイズになります。"
+    },
+    "fuzzy_skin_point_distance": {
+      "label": "ポイント距離",
+      "tooltip": "各線分上に導入されたランダムな点間の平均距離"
+    },
+    "fuzzy_skin_scale": {
+      "label": "ファジースキンの特徴サイズ",
+      "tooltip": "ノイズパターンの基本サイズ（mm）。値を大きくすると、より大きなパターンになります。"
+    },
+    "fuzzy_skin_thickness": {
+      "label": "厚さ",
+      "tooltip": "ジッターの幅：外壁の線幅より小さくしないことを推奨します。"
+    },
+    "gap_infill_speed": {
+      "label": "隙間インフィル",
+      "tooltip": "ギャップを充填時の速度です。ギャップの幅が不規則なので、遅くするのが推奨です。"
+    },
+    "gcode_add_line_number": {
+      "label": "行番号を追加",
+      "tooltip": "これを有効にすると、各G-code行の先頭に行番号 (Nx) が追加されます。"
+    },
+    "gcode_flavor": {
+      "label": "G-codeスタイル",
+      "tooltip": "プリンタが対応するgcodeの種類",
+      "enum_labels": [
+        "Marlin(legacy)",
+        "Klipper"
+      ]
+    },
+    "grab_length": {
+      "label": "取り込み長さ"
+    },
+    "hole_coef_1": {
+      "label": "穴係数 1",
+      "tooltip": "穴_係数_1"
+    },
+    "hole_coef_2": {
+      "label": "穴係数 2",
+      "tooltip": "穴_係数_2"
+    },
+    "hole_coef_3": {
+      "label": "穴係数 3",
+      "tooltip": "穴_係数_3"
+    },
+    "hole_limit_max": {
+      "label": "穴制限最大",
+      "tooltip": "穴_制限_最大"
+    },
+    "hole_limit_min": {
+      "label": "穴制限最小",
+      "tooltip": "穴_制限_最小"
+    },
+    "host_type": {
+      "label": "ホストタイプ",
+      "tooltip": "ホストタイプを入力してください。",
+      "enum_labels": [
+        "PrusaLink",
+        "OctoPrint",
+        "Duet",
+        "FlashAir",
+        "AstroBox",
+        "Repetier",
+        "MKS"
+      ]
+    },
+    "hot_plate_temp": {
+      "label": "他の層",
+      "full_label": "ベッド温度",
+      "tooltip": "ベッドの温度です（1層目以外）。値が0の場合、フィラメントが高温プレートで使用できないという意味です。"
+    },
+    "hot_plate_temp_initial_layer": {
+      "label": "1層目",
+      "full_label": "1層目ベッド温度",
+      "tooltip": "これは1層目のベッド温度です。値が0の場合、フィラメントは高温プレートで使用できないことを意味します。"
+    },
+    "impact_strength_z": {
+      "label": "積層間衝撃強度 - Z 方向"
+    },
+    "independent_support_layer_height": {
+      "label": "独立サポート層ピッチ",
+      "tooltip": "サポート層はオブジェクト層と異なる積層ピッチを使用します。これにより、Zギャップのカスタマイズが可能になり、印刷時間を短縮することができます。このオプションは、プライムタワーが有効な場合は無効になります。"
+    },
+    "infill_combination": {
+      "label": "インフィル マージ",
+      "tooltip": "複数層のスパースインフィルを自動的に結合し、一緒に印刷することで時間を短縮します。ウォールは元の積層ピッチので印刷されます。"
+    },
+    "infill_direction": {
+      "label": "インフィル方向",
+      "tooltip": "スパースインフィルパターンの角度：線の開始または主な方向を制御します。"
+    },
+    "infill_instead_top_bottom_surfaces": {
+      "label": "上下面の代わりにインフィルを使用",
+      "tooltip": "上面および下面の代わりにインフィルを使用します。"
+    },
+    "infill_jerk": {
+      "label": "インフィル",
+      "tooltip": "インフィルのジャーク"
+    },
+    "infill_lock_depth": {
+      "label": "インフィルの固定深さ",
+      "tooltip": "このパラメーターは、内部とスキンが重なる深さを設定します。"
+    },
+    "infill_rotate_step": {
+      "label": "インフィル回転ステップ",
+      "tooltip": "このパラメータは、インフィルの各層にわずかな回転を加え、十字のテクスチャを作成します。"
+    },
+    "infill_shift_step": {
+      "label": "インフィルシフトステップ",
+      "tooltip": "このパラメータは、インフィルの各層にわずかな変位を加え、クロステクスチャを作成します。"
+    },
+    "infill_wall_overlap": {
+      "label": "インフィル/壁面の重なり",
+      "tooltip": "インフィルエリアは、より良い接着のためにわずかに拡大され、壁と重なるようになります。この割合は、スパースインフィルの線幅に対する相対的な値です。"
+    },
+    "initial_layer_acceleration": {
+      "label": "1層目",
+      "tooltip": "1層目の造形加速度です。加速度を遅くすると、ビルドプレートとの接着性が向上します。"
+    },
+    "initial_layer_flow_ratio": {
+      "label": "一層目の流量比",
+      "tooltip": "この係数は、一層目の材料の量に影響します。"
+    },
+    "initial_layer_infill_speed": {
+      "label": "1層目のインフィル",
+      "tooltip": "1層目のソリッド インフィルの造形速度"
+    },
+    "initial_layer_jerk": {
+      "label": "1層目",
+      "tooltip": "一層目のジャーク"
+    },
+    "initial_layer_line_width": {
+      "label": "1層目",
+      "tooltip": "1層目の線幅"
+    },
+    "initial_layer_print_height": {
+      "label": "1層目の高さ",
+      "tooltip": "初層の積層ピッチ。初層の高さをやや厚くすることで、ビルドプレートへの密着性を向上させることができます。"
+    },
+    "initial_layer_speed": {
+      "label": "1層目",
+      "tooltip": "1層目を造形時に、ソリッド インフィル以外の部分の造形速度"
+    },
+    "initial_layer_travel_acceleration": {
+      "label": "1層目の移動動作",
+      "tooltip": "1層目の移動加速度"
+    },
+    "inner_wall_acceleration": {
+      "label": "内壁",
+      "tooltip": "内壁の加速度です。「0」は通常の印刷加速度を使用することを意味します。"
+    },
+    "inner_wall_jerk": {
+      "label": "内壁",
+      "tooltip": "内壁のジャーク"
+    },
+    "inner_wall_line_width": {
+      "label": "内壁",
+      "tooltip": "内壁の線幅"
+    },
+    "inner_wall_speed": {
+      "label": "内壁",
+      "tooltip": "内壁の造形速度"
+    },
+    "interface_shells": {
+      "label": "インターフェースシェル",
+      "tooltip": "隣接する材料やボリューム間にソリッドシェルを強制的に生成します。これは、半透明な材料を使用したマルチエクストルーダー印刷や、手動での水溶性サポート材の使用時に便利です。"
+    },
+    "interlocking_beam": {
+      "label": "梁のインターロックを使用",
+      "tooltip": "異なるフィラメントが接する箇所に、かみ合わせ式のビーム構造を生成します。これにより、特に異なる材料で印刷されたモデルのフィラメント間の接着性が向上します。"
+    },
+    "interlocking_beam_layer_count": {
+      "label": "かみ合わせビームレイヤー",
+      "tooltip": "インターロック構造の梁の高さ（層数単位）。層数が少ないほど強度は増しますが、欠陥が発生しやすくなります。"
+    },
+    "interlocking_beam_width": {
+      "label": "かみ合わせビーム幅",
+      "tooltip": "インターロック構造の梁の幅。"
+    },
+    "interlocking_boundary_avoidance": {
+      "label": "かみ合わせ境界回避",
+      "tooltip": "連動構造が生成されないモデルの外側からの距離をセル単位で指定すします。"
+    },
+    "interlocking_depth": {
+      "label": "かみ合わせ深さ",
+      "tooltip": "フィラメント間の境界から、インターロック構造を生成する距離（セル単位）。セル数が少なすぎると、接着が不十分になります。"
+    },
+    "interlocking_orientation": {
+      "label": "かみ合わせ方向",
+      "tooltip": "インターロックビームの向き"
+    },
+    "internal_bridge_support_thickness": {
+      "label": "内部ブリッジサポート厚さ",
+      "tooltip": "スパースインフィルの密度が低い場合、内部ソリッドインフィルや内部ブリッジのライン端にアンカーがなくなり、印刷時に落下や品質低下の原因となることがあります。この機能を有効にすると、下層のスパースインフィルにループパスを追加し、特定の厚みを持たせることで、内部ブリッジのアンカーを強化します。0 に設定すると、この機能は無効になります。"
+    },
+    "internal_solid_infill_line_width": {
+      "label": "内部ソリッド インフィル",
+      "tooltip": "ソリッド インフィルの線幅"
+    },
+    "internal_solid_infill_pattern": {
+      "label": "内部ソリッドインフィルパターン",
+      "tooltip": "内部ソリッドインフィルのラインパターン：「狭い内部ソリッドインフィルを検出」が有効になっている場合、小さなエリアには同心円パターンが使用されます。",
+      "enum_labels": [
+        "同心",
+        "直線",
+        "単調",
+        "単調線",
+        "整列直線",
+        "ヒルベルト曲線",
+        "アルキメデス螺旋",
+        "オクタグラムスパイラル"
+      ]
+    },
+    "internal_solid_infill_speed": {
+      "label": "内部ソリッド インフィル",
+      "tooltip": "トップ面と底面を除く、内部ソリッドインフィルの造形速度"
+    },
+    "ironing_direction": {
+      "label": "アイロニング方向",
+      "tooltip": "アイロン処理の角度：トップ面とアイロン処理の間の相対角度を制御します。"
+    },
+    "ironing_fan_speed": {
+      "label": "アイロニング時のファン速度",
+      "tooltip": "このパーツ冷却ファン速度は、アイロニング時に適用されます。通常より低い値に設定することで、吐出量が少ない条件でもノズル詰まりの発生を抑え、より滑らかな仕上がりになります。-1 に設定すると無効になります。"
+    },
+    "ironing_flow": {
+      "label": "アイロン時の流量比率",
+      "tooltip": "アイロニング時の押出量です。通常の積層ピッチのフローに対する相対値です。値が高すぎると、表面の過押出しが発生します。"
+    },
+    "ironing_inset": {
+      "label": "アイロニングインセット",
+      "tooltip": "アイロンラインの端から端までの距離。0は適用しません。"
+    },
+    "ironing_pattern": {
+      "label": "アイロニングパターン",
+      "enum_labels": [
+        "同心",
+        "直線"
+      ]
+    },
+    "ironing_spacing": {
+      "label": "アイロン時にライン間隔",
+      "tooltip": "アイロン時の線間隔です。"
+    },
+    "ironing_speed": {
+      "label": "アイロン時の移動速度",
+      "tooltip": "アイロン時の造形速度です。"
+    },
+    "ironing_type": {
+      "label": "アイロンタイプ",
+      "tooltip": "アイロニングは、少量のフローで同じ高さの表面を再度印刷し、平らな面をより滑らかにする機能です。この設定は、アイロニングを適用するレイヤーを制御します。",
+      "enum_labels": [
+        "しない",
+        "トップ面",
+        "最上面",
+        "全レイヤーソリッド"
+      ]
+    },
+    "is_infill_first": {
+      "label": "最初にインフィルを印刷する",
+      "tooltip": "ウォールとインフィルの印刷順序。この設定を無効にすると、ウォールがインフィルより先に印刷されます。"
+    },
+    "layer_change_gcode": {
+      "label": "積層変更時のG-code",
+      "tooltip": "このG-codeは、Zリフト後の各層の変更時に挿入されます。"
+    },
+    "layer_height": {
+      "label": "積層ピッチ",
+      "tooltip": "各層のスライス高さ。小さい層高さはより精度が高くなりますが、造形時間も長くなります。"
+    },
+    "line_width": {
+      "label": "デフォルト",
+      "tooltip": "線幅が0に設定された時のデフォルト線幅"
+    },
+    "locked_skeleton_infill_pattern": {
+      "label": "スケルトン充填パター",
+      "tooltip": "スケルトンのラインパターン",
+      "enum_labels": [
+        "同心",
+        "直線",
+        "グリッド",
+        "直線",
+        "キュービック",
+        "三角形",
+        "六角形",
+        "ジャイロイド",
+        "ハニカム",
+        "整列直線",
+        "3D ハニカム",
+        "ヒルベルト曲線",
+        "アルキメデス螺旋",
+        "オクタグラムスパイラル",
+        "クロスハッチ",
+        "ジグザグ",
+        "クロスザグ"
+      ]
+    },
+    "locked_skin_infill_pattern": {
+      "label": "スキン充填パターン",
+      "tooltip": "ラインパターン",
+      "enum_labels": [
+        "同心",
+        "直線",
+        "グリッド",
+        "直線",
+        "キュービック",
+        "三角形",
+        "六角形",
+        "ジャイロイド",
+        "ハニカム",
+        "整列直線",
+        "3D ハニカム",
+        "ヒルベルト曲線",
+        "アルキメデス螺旋",
+        "オクタグラムスパイラル",
+        "クロスハッチ",
+        "ジグザグ",
+        "クロスザグ"
+      ]
+    },
+    "long_retractions_when_cut": {
+      "label": "カット時の長い引っ込み（実験的）",
+      "tooltip": "実験的機能:フィラメント交換時に引き込み距離を長くし、フィラメントをカットすることでパージを最小限に抑えます。これによりフラッシュの量は大幅に減少しますが、ノズル詰まりやその他の印刷トラブルのリスクが高まる可能性があります。"
+    },
+    "long_retractions_when_ec": {
+      "label": "押出機切り替え時のロングリトラクション"
+    },
+    "machine_bed_mass_Y": {
+      "full_label": "Y軸のベッド質量",
+      "tooltip": "Y軸のマシンベッド質量"
+    },
+    "machine_end_gcode": {
+      "label": "終了G-code",
+      "tooltip": "造形完了G-code"
+    },
+    "machine_hotend_change_time": {
+      "label": "ホットエンド交換時間",
+      "tooltip": "ホットエンドの切り替えにかかる時間です。"
+    },
+    "machine_load_filament_time": {
+      "label": "フィラメントロード時間",
+      "tooltip": "フィラメント切り替え時の新しいフィラメントのロード時間です（統計用のみ）。"
+    },
+    "machine_max_acceleration_e": {
+      "full_label": "最大加速度 E",
+      "tooltip": "E軸最大加速度"
+    },
+    "machine_max_acceleration_extruding": {
+      "full_label": "押出最大加速度",
+      "tooltip": "押出最大加速度 (M204 P)"
+    },
+    "machine_max_acceleration_retracting": {
+      "full_label": "リトラクション最大加速度",
+      "tooltip": "リトラクション最大加速度 (M204 R)"
+    },
+    "machine_max_acceleration_travel": {
+      "full_label": "移動最大加速度",
+      "tooltip": "移動最大加速度 (M204 T)"
+    },
+    "machine_max_acceleration_x": {
+      "full_label": "最大加速度 X",
+      "tooltip": "X軸最大加速度"
+    },
+    "machine_max_acceleration_y": {
+      "full_label": "最大加速度 Y",
+      "tooltip": "Y軸最大加速度"
+    },
+    "machine_max_acceleration_z": {
+      "full_label": "最大加速度 Z",
+      "tooltip": "Z軸最大加速度"
+    },
+    "machine_max_force_Y": {
+      "full_label": "Y軸の最大力",
+      "tooltip": "Y軸の許容最大出力"
+    },
+    "machine_max_jerk_e": {
+      "full_label": "最大振動 E",
+      "tooltip": "最大振動 E"
+    },
+    "machine_max_jerk_x": {
+      "full_label": "最大振動 X",
+      "tooltip": "最大振動 X"
+    },
+    "machine_max_jerk_y": {
+      "full_label": "最大振動 Y",
+      "tooltip": "最大振動 Y"
+    },
+    "machine_max_jerk_z": {
+      "full_label": "最大振動 Z",
+      "tooltip": "最大振動 Z"
+    },
+    "machine_max_printed_mass": {
+      "full_label": "印刷可能な最大質量",
+      "tooltip": "プレートに印刷できる最大質量"
+    },
+    "machine_max_speed_e": {
+      "full_label": "最大速度 E"
+    },
+    "machine_max_speed_x": {
+      "full_label": "最大速度 X"
+    },
+    "machine_max_speed_y": {
+      "full_label": "最大速度 Y"
+    },
+    "machine_max_speed_z": {
+      "full_label": "最大速度 Z"
+    },
+    "machine_min_extruding_rate": {
+      "full_label": "押出最低速度",
+      "tooltip": "押出最低速度（M205 S）"
+    },
+    "machine_min_travel_rate": {
+      "full_label": "最小移動速度",
+      "tooltip": "最小移動速度（M205 T）"
+    },
+    "machine_pause_gcode": {
+      "label": "G-codeを一時停止",
+      "tooltip": "このG-codeは一時停止印刷のコードとして使用されます。ユーザーはgcode viewerで一時停止G-codeを挿入することができます。"
+    },
+    "machine_start_gcode": {
+      "label": "スタートG-code",
+      "tooltip": "造形開始時のG-code"
+    },
+    "machine_switch_extruder_time": {
+      "label": "エクストルーダーの切り替え時間",
+      "tooltip": "押出機を切り替える時間です（統計用のみ）。"
+    },
+    "machine_unload_filament_time": {
+      "label": "フィラメントアンロード時間",
+      "tooltip": "フィラメント切り替え時の古いフィラメントのアンロード時間です（統計用のみ）。"
+    },
+    "max_bridge_length": {
+      "label": "最大ブリッジ長さ",
+      "tooltip": "これはサポートが不要なブリッジの最大長さです。すべてのブリッジにサポートを付けたい場合は0に設定し、サポートなしでブリッジを作りたくない場合は非常に大きな値に設定してください。"
+    },
+    "max_layer_height": {
+      "label": "最大",
+      "tooltip": "エクストルーダーで印刷可能な最大積層ピッチ。適応積層ピッチを使用する際の最大値を制限します。"
+    },
+    "max_resonance_avoidance_speed": {
+      "label": "最大"
+    },
+    "max_travel_detour_distance": {
+      "label": "ウォールの交差を回避 - 最大迂回距離",
+      "tooltip": "ウォールを横切らないようにするための最大迂回距離。この値を超える場合は迂回しません。迂回距離は、絶対値または直接移動経路の長さに対するパーセンテージ（例：50%）で指定できます。0 に設定すると、この機能は無効になります。"
+    },
+    "min_bead_width": {
+      "label": "最小壁幅",
+      "tooltip": "モデルの薄いフィーチャー（最小フィーチャーサイズに基づく）を置き換えるウォールの幅を設定します。最小ウォール幅がフィーチャーの厚さよりも薄い場合、ウォールはそのフィーチャーの厚さと同じになります。この値はノズル直径に対するパーセンテージで表現されます。"
+    },
+    "min_feature_size": {
+      "label": "最小サイズ",
+      "tooltip": "薄い特徴の最小厚さ。この値より薄いモデルの特徴は印刷されませんが、最小特徴サイズより厚い特徴は最小壁幅に広げられます。これはノズル径のパーセンテージで表されます。"
+    },
+    "min_layer_height": {
+      "label": "最小",
+      "tooltip": "エクストルーダーで印刷可能な最小積層ピッチ。アダプティブ積層ピッチを使用する際の最小値を制限します。"
+    },
+    "min_resonance_avoidance_speed": {
+      "label": "最小"
+    },
+    "minimum_sparse_infill_area": {
+      "label": "スパース インフィルの下閾値",
+      "tooltip": "しきい値より小さいスパースインフィル領域は、内部ソリッドインフィルに置き換えられます。"
+    },
+    "mmu_segmented_region_interlocking_depth": {
+      "label": "分割領域のかみ合わせ深さ",
+      "tooltip": "分割領域のかみ合わせ深さ。0にするとこの機能が無効になります。"
+    },
+    "mmu_segmented_region_max_width": {
+      "label": "分割領域の最大幅",
+      "tooltip": "セグメント化された領域の最大幅。値が 0 の場合、この機能は無効になります。"
+    },
+    "monotonic_travel_into_wall": {
+      "label": "モノトニックラインの移動距離拡張",
+      "tooltip": "このオプションを有効にすると、ライン間の移動距離を延長し、モノトニックラインインフィルと壁との接着性を向上させます。"
+    },
+    "no_slow_down_for_cooling_on_outwalls": {
+      "label": "外周壁の速度を低下させない",
+      "tooltip": "この設定を有効にすると、最小レイヤー時間を満たすために外周壁の速度が低下するのを防ぎます。以下のようなケースで特に効果的です：\n1. 光沢フィラメントの印刷時に、艶のムラを防ぐため\n2. 外周壁の速度変化によって発生する、Zバンディングのような微細なアーティファクトを防ぐため\n3. 外周壁にVFAs（微細なアーティファクト）が出る原因となる低速印刷を避けるため"
+    },
+    "nozzle_diameter": {
+      "label": "ノズル直径",
+      "tooltip": "ノズルの直径"
+    },
+    "nozzle_height": {
+      "label": "ノズルの高さ",
+      "tooltip": "ノズル先端の高さ"
+    },
+    "nozzle_temperature": {
+      "label": "他の層",
+      "full_label": "ノズル温度",
+      "tooltip": "1層目後のノズル温度"
+    },
+    "nozzle_temperature_initial_layer": {
+      "label": "1層目",
+      "full_label": "1層目のノズル温度",
+      "tooltip": "このフィラメントを使用した場合の一層目を印刷するノズル温度"
+    },
+    "nozzle_temperature_range_high": {
+      "label": "最大"
+    },
+    "nozzle_temperature_range_low": {
+      "label": "最小"
+    },
+    "nozzle_type": {
+      "label": "ノズルタイプ",
+      "tooltip": "ノズルの金属材料：これはノズルの摩耗耐性と、使用可能なフィラメントの種類を決定します。",
+      "enum_labels": [
+        "未定義",
+        "焼入れスチール",
+        "ステンレススチール",
+        "炭化タングステン",
+        "真鍮"
+      ]
+    },
+    "nozzle_volume": {
+      "label": "内腔容積",
+      "tooltip": "ノズル先端とフィラメントカッターの間の体積"
+    },
+    "nozzle_volume_type": {
+      "label": "ノズル容量タイプ",
+      "enum_labels": [
+        "標準",
+        "大流量",
+        "ハイブリッド",
+        "TPUハイフロー"
+      ]
+    },
+    "only_one_wall_first_layer": {
+      "label": "1層目に壁面が1つだけ",
+      "tooltip": "モデルの一層目では壁を1本のみ使用"
+    },
+    "ooze_prevention": {
+      "label": "有効化"
+    },
+    "other_layers_print_sequence": {
+      "label": "その他の層の印刷順序"
+    },
+    "other_layers_print_sequence_nums": {
+      "label": "他の層の印刷順序を設定する数"
+    },
+    "other_layers_sequence_choice": {
+      "label": "その他の層のフィラメント配列",
+      "enum_labels": [
+        "自動",
+        "カスタマイズ"
+      ]
+    },
+    "outer_wall_acceleration": {
+      "label": "外壁",
+      "tooltip": "外壁の加速度です。加速度を低く設定することで、品質が向上します。"
+    },
+    "outer_wall_jerk": {
+      "label": "外壁",
+      "tooltip": "外壁のジャーク"
+    },
+    "outer_wall_line_width": {
+      "label": "外壁",
+      "tooltip": "外壁の線幅"
+    },
+    "outer_wall_speed": {
+      "label": "外壁",
+      "tooltip": "これはパーツの外壁の造形速度です。普段は内壁より遅い速度を指定し、仕上がりが良くなります。"
+    },
+    "overhang_fan_speed": {
+      "label": "オーバーハング時のファン速度",
+      "tooltip": "オーバーハング角度が大きいブリッジやオーバーハングウォールを印刷する際、パーツ冷却ファンをこの速度で強制的に動作させます。ブリッジやオーバーハングの冷却を強化することで、これらの部分の印刷品質を向上させることができます。"
+    },
+    "overhang_fan_threshold": {
+      "label": "オーバーハングの冷却閾値",
+      "tooltip": "印刷部分のオーバーハング角度がこの値を超えた場合、冷却ファンを特定の速度で強制的に動作させます。この値は、下のレイヤーからのサポートがない線の幅の割合（%%）として表されます。0%%に設定すると、オーバーハング角度に関係なく、すべての外壁の冷却が強制されます。",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "95%"
+      ]
+    },
+    "overhang_threshold_participating_cooling": {
+      "label": "冷却に参加するためのオーバーハングしきい値",
+      "tooltip": "どのオーバーハング部分が冷却機能により速度低下の対象となるかを決定します。これは、下層にサポートがない場合の線幅をパーセンテージで表現しており、100%%の場合はオーバーハングの程度に関係なくすべての外壁が強制的に冷却されることを意味します。",
+      "enum_labels": [
+        "0%",
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "100％"
+      ]
+    },
+    "overhang_totally_speed": {
+      "label": "100％",
+      "full_label": "100％",
+      "tooltip": "下層と重ならない100%%オーバーハング壁面の造形速度"
+    },
+    "override_filament_scarf_seam_setting": {
+      "label": "フィラメントのスカーフ継ぎ目設定を上書き",
+      "tooltip": "フィラメントのスカーフ継ぎ目設定を上書きし、モディファイアで制御できます。"
+    },
+    "override_process_overhang_speed": {
+      "label": "オーバーハング速度を上書きする",
+      "tooltip": "プロセスページでオーバーハング速度を上書きします"
+    },
+    "post_process": {
+      "label": "後処理スクリプト",
+      "tooltip": "出力G-codeをカスタムスクリプトで処理したい場合は、ここにそれらの絶対パスをリストしてください。複数のスクリプトはセミコロンで区切ります。スクリプトには、G-codeファイルの絶対パスが最初の引数として渡され、設定の変数も読み取ることができます。"
+    },
+    "pre_start_fan_time": {
+      "label": "プリスタートファン時間",
+      "tooltip": "オーバーハングに遭遇した際に、ファンを早めに起動（0～5秒）させます。これは、ファンが物理的に回転速度を上げるのに時間がかかるためです。"
+    },
+    "precise_outer_wall": {
+      "label": "精密ウォール",
+      "tooltip": "外壁の間隔を調整することで、シェル精度を向上させます。レイヤーの一貫性も改善されます。"
+    },
+    "precise_z_height": {
+      "label": "正確なZの高さ",
+      "tooltip": "これを有効にすると、スライス後のオブジェクトの正確なZ高さを取得できます。最後の数レイヤーの積層ピッチを微調整することで、オブジェクトの高さを正確にします。注意: これは実験的なパラメータです。"
+    },
+    "preset_names": {
+      "label": "プリセット名",
+      "tooltip": "プリンターに関連するプリセット名"
+    },
+    "pressure_advance": {
+      "label": "圧力進行"
+    },
+    "prime_tower_brim_width": {
+      "label": "ブリム幅",
+      "tooltip": "プライムタワーのブリム幅を設定します。負の値を指定すると、プライムタワーの高さに基づいて自動計算されます。"
+    },
+    "prime_tower_enable_framework": {
+      "label": "内部リブ",
+      "tooltip": "プライムタワーの安定性を高めるために内部リブを有効にします。"
+    },
+    "prime_tower_extra_rib_length": {
+      "label": "追加リブ長さ",
+      "tooltip": "正の値はリブ壁のサイズを増加させ、負の値はサイズを減少させます。ただし、リブ壁のサイズはクリーニングボリュームで決定されたサイズより小さくすることはできません。"
+    },
+    "prime_tower_fillet_wall": {
+      "label": "丸み付き壁",
+      "tooltip": "プライムタワーの壁にフィレットが適用されます。"
+    },
+    "prime_tower_infill_gap": {
+      "label": "インフィルの隙間",
+      "tooltip": "インフィルの隙間"
+    },
+    "prime_tower_max_speed": {
+      "label": "最高速度",
+      "tooltip": "ラム動作を除いたプライムタワーでの最大造形速度です。"
+    },
+    "prime_tower_rib_wall": {
+      "label": "リブ壁",
+      "tooltip": "プライムタワーの壁面には4本のリブが追加され、断面形状が可能な限り正方形に近づくようになります。そのため、幅は固定されます。"
+    },
+    "prime_tower_rib_width": {
+      "label": "リブ幅",
+      "tooltip": "リブの幅は常にプライムタワーの一辺の長さの半分未満になります。"
+    },
+    "prime_tower_skip_points": {
+      "label": "ポイントをスキップ",
+      "tooltip": "プライムタワーの壁は、ワイプパスの開始点をスキップします。"
+    },
+    "prime_tower_width": {
+      "label": "幅",
+      "tooltip": "プライムタワーの幅"
+    },
+    "prime_volume_mode": {
+      "enum_labels": [
+        "デフォルト",
+        "保存中...",
+        "高速"
+      ]
+    },
+    "print_flow_ratio": {
+      "label": "対象物の流量比",
+      "tooltip": "オブジェクトごとに設定された流量比は、流量比と同じ意味です。"
+    },
+    "print_host": {
+      "label": "Hostname、IPまたはURL",
+      "tooltip": "ホスト名、IPアドレス、URLを入力してください。ユーザ名とパスワードがある場合、下記形式を参照してください https://username:password@your-octopi-address/"
+    },
+    "print_host_webui": {
+      "label": "デバイスUI",
+      "tooltip": "print_hostと同じでない場合は、デバイスのユーザーインターフェースのURLを指定してください。"
+    },
+    "print_in_clockwise": {
+      "label": "ループを時計回りで造形",
+      "tooltip": "有効時は時計回り、無効時は反時計回りで造形します。スパイラルベースモードでは適用されません。"
+    },
+    "print_sequence": {
+      "label": "造形シーケンス",
+      "tooltip": "造形の順番を設定します、積層順かオブジェクト順にしてください。",
+      "enum_labels": [
+        "積層順",
+        "オブジェクト順"
+      ]
+    },
+    "printable_area": {
+      "label": "造形可能領域"
+    },
+    "printable_height": {
+      "label": "造形可能高さ",
+      "tooltip": "造形可能の最大高さはプリンタの機構により制限されます。"
+    },
+    "printer_notes": {
+      "label": "プリンターメモ",
+      "tooltip": "プリンターに関するメモをここに記入できます。"
+    },
+    "printer_structure": {
+      "label": "プリンタ構造",
+      "tooltip": "印刷装置の物理的な構成およびコンポーネント",
+      "enum_labels": [
+        "未定義",
+        "CoreXY",
+        "I3",
+        "Hbot",
+        "Delta"
+      ]
+    },
+    "printhost_apikey": {
+      "label": "APIキー/パスワード",
+      "tooltip": "APIキーとパスワードを入力してください。"
+    },
+    "printhost_authorization_type": {
+      "label": "認証タイプ",
+      "enum_labels": [
+        "APIキー",
+        "HTTP digest"
+      ]
+    },
+    "printhost_cafile": {
+      "label": "CA証書ファイル",
+      "tooltip": "カスタムCA証書を指定できます（フォーマット:CRT/PEM）"
+    },
+    "printhost_password": {
+      "label": "パスワード"
+    },
+    "printhost_port": {
+      "label": "プリンター",
+      "tooltip": "プリンター名"
+    },
+    "printhost_ssl_ignore_revoke": {
+      "label": "HTTPS証書失効を無視",
+      "tooltip": "配布ポイントが欠落しているかオフラインの場合、HTTPS証明書の取り消しチェックを無視します。接続が失敗した場合、自己署名証明書の場合はこのオプションを有効にすることをお勧めします。"
+    },
+    "printhost_user": {
+      "label": "ユーザ"
+    },
+    "printing_by_object_gcode": {
+      "label": "オブジェクト間 G-code",
+      "tooltip": "オブジェクト間にG-codeを挿入します。このパラメータは、モデルをオブジェクトごとに印刷する場合にのみ有効になります。"
+    },
+    "process_notes": {
+      "label": "プロセスノート",
+      "tooltip": "プロセスに関するメモをここに記入できます。"
+    },
+    "raft_contact_distance": {
+      "label": "ラフト接触面Z間隔",
+      "tooltip": "ラフトとオブジェクトのZ方向の間隔。可溶性材料を使用する場合、この設定は無効になります。"
+    },
+    "raft_expansion": {
+      "label": "ラフト拡張",
+      "tooltip": "すべてのラフトレイヤーをXY平面で拡張"
+    },
+    "raft_first_layer_density": {
+      "label": "1層目の密度",
+      "tooltip": "最初のラフトまたはサポート層の密度です。"
+    },
+    "raft_first_layer_expansion": {
+      "label": "1層目の拡張",
+      "tooltip": "最初のラフトまたはサポート層を拡張して、ビルドプレートへの密着性を向上させます。-1は自動設定を意味します。"
+    },
+    "raft_layers": {
+      "label": "ラフト",
+      "tooltip": "オブジェクトは、このサポート層数だけ浮き上がります。ABSで印刷する場合、反りを避けるためにこの機能を使用します。"
+    },
+    "reduce_crossing_wall": {
+      "label": "ウォールの交差を回避",
+      "tooltip": "壁を横切る移動による表面のブロブを防ぐため、迂回して移動します。（移動距離が「トラベル距離しきい値」を超えた場合に適用）"
+    },
+    "reduce_fan_stop_start_freq": {
+      "label": "ファン常時ON",
+      "tooltip": "この設定を有効にすると、パーツ冷却ファンは停止せず、最小速度で継続的に動作し、頻繁な起動・停止を抑えます。"
+    },
+    "reduce_infill_retraction_mode": {
+      "label": "ｲﾝﾌｨﾙのﾘﾄﾗｸｼｮﾝ低減",
+      "tooltip": "インフィル内を移動する際に、リトラクションを省略するかどうかを制御します。\n自動（Auto）：金属への付着性が低いフィラメント（例：PLA）の場合はリトラクションを省略し、中〜高の付着性（例：PETG）の場合は糸引きを防ぐため無効にします。\n有効（Enabled）：フィラメントの種類に関係なく、常にインフィル内でリトラクションを省略します。\n無効（Disabled）：常に通常どおりリトラクションを行います。",
+      "enum_labels": [
+        "無効化",
+        "自動",
+        "有効"
+      ]
+    },
+    "required_nozzle_HRC": {
+      "label": "ノズルHRC",
+      "tooltip": "フィラメントを印刷するために必要なノズルの最小HRC。ゼロの場合、ノズルのHRCは確認しません。"
+    },
+    "resolution": {
+      "label": "分解能",
+      "tooltip": "G-code パスは、モデルの輪郭を簡略化することで生成されます。これにより、G-code ファイル内のポイント数やコード行数を削減します。値を小さくすると解像度が向上しますが、スライス時間が長くなります。"
+    },
+    "resonance_avoidance": {
+      "label": "共振回避",
+      "tooltip": "外壁の速度を減少させることでプリンターの共鳴ゾーンを避け、モデルの表面のリンギングを避けることができます。\nリンギングをテストする際には、このオプションをオフにしてください。"
+    },
+    "retract_before_wipe": {
+      "label": "拭き上げ前のリトラクション量",
+      "tooltip": "引き込み長さに対するワイプ前の高速引き込みの長さ"
+    },
+    "retract_length_toolchange": {
+      "label": "長さ"
+    },
+    "retract_lift_above": {
+      "label": "Zホップ下限",
+      "tooltip": "Z ホップは、Z がこの値より大きく、かつ「Z ホップ上限境界」パラメーターを下回る場合にのみ有効になります。"
+    },
+    "retract_lift_below": {
+      "label": "Zホップ上限",
+      "tooltip": "この値が正の場合、Zホップは「Zホップ下限境界」の上で、かつこの値以下のZの場合にのみ効果を発揮します。"
+    },
+    "retract_restart_extra": {
+      "label": "再開時の追加長さ",
+      "tooltip": "移動後にリトラクションが補正される際、押出機はこの追加量のフィラメントを押し出します。この設定が必要になるケースはほとんどありません。"
+    },
+    "retract_restart_extra_toolchange": {
+      "label": "再開時の追加長さ",
+      "tooltip": "ツール変更後にリトラクションが補正される際、押出機はこの追加量のフィラメントを押し出します。"
+    },
+    "retract_when_changing_layer": {
+      "label": "積層変更時に引き込む",
+      "tooltip": "層変更時に強制的に引っ込める"
+    },
+    "retraction_distances_when_cut": {
+      "label": "カット時の後退距離",
+      "tooltip": "実験的機能: フィラメント交換時の切断前の引き込み長さ"
+    },
+    "retraction_distances_when_ec": {
+      "label": "押出機切替時のリトラクション距離"
+    },
+    "retraction_length": {
+      "label": "長さ",
+      "full_label": "引き込み長さ",
+      "tooltip": "長時間の移動中にオーズを防ぐために、押出機内の材料がいくらか引き戻されます。引き込みを無効にするにはゼロに設定してください。"
+    },
+    "retraction_minimum_travel": {
+      "label": "移動距離閾値",
+      "tooltip": "移動距離が閾値以上の場合のみ、引き込みを作動します。"
+    },
+    "retraction_speed": {
+      "label": "引き込み速度",
+      "full_label": "引き込み速度",
+      "tooltip": "引き込みの速度"
+    },
+    "role_base_wipe_speed": {
+      "label": "ロール別拭き上げ速度",
+      "tooltip": "拭き上げ速度は、現在の押出動作の速度によって決まります。例えば、拭き上げ動作が外壁の押出直後に実行される場合、外壁の押出速度が拭き上げ動作にも適用されます。"
+    },
+    "scan_first_layer": {
+      "label": "1層目を検査",
+      "tooltip": "これを有効にすると、プリンタのカメラを使用してファ1層目の品質を確認できます。"
+    },
+    "scarf_angle_threshold": {
+      "label": "スカーフ適用角度しきい値",
+      "tooltip": "このオプションは、条件付き斜め継ぎ目を適用するためのしきい値角度を設定します。\n外周ループ内のシーム角がこの値を超えると（鋭角がないと判断される場合）、斜め継ぎ目が適用されます。デフォルト値は155°です。"
+    },
+    "seam_gap": {
+      "label": "継ぎ目ギャップ",
+      "tooltip": "閉ループ押出しで継ぎ目の視認性を減らすため、ループは指定された量だけ中断され、短縮されます。この量は現在のエクストルーダー直径の割合で表されます。このパラメータのデフォルト値は15です。"
+    },
+    "seam_placement_away_from_overhangs": {
+      "label": "継ぎ目をオーバーハングから離して配置（実験的）",
+      "tooltip": "整列モードと裏当てモードで、継ぎ目がオーバーハングを避けるように配置します。"
+    },
+    "seam_position": {
+      "label": "継ぎ目位置",
+      "tooltip": "外壁の各部分を印刷する開始位置",
+      "enum_labels": [
+        "最寄り",
+        "整列",
+        "背面",
+        "ランダム"
+      ]
+    },
+    "seam_slope_conditional": {
+      "label": "スマートスカーフ継ぎ目の適用",
+      "tooltip": "従来のシームが鋭角部でシームを十分に隠せない場合にのみ、滑らかな外周にスカーフ継手を適用してください。"
+    },
+    "seam_slope_entire_loop": {
+      "label": "壁全体にスカーフを巻く",
+      "tooltip": "斜め継ぎ目は壁の全長にわたって延長されます。"
+    },
+    "seam_slope_gap": {
+      "label": "スカーフ斜面ギャップ",
+      "tooltip": "閉ループで継ぎ目の視認性を減らすため、内壁と外壁は指定された量だけ短縮されます。"
+    },
+    "seam_slope_inner_walls": {
+      "label": "内壁用のスカーフ継ぎ目",
+      "tooltip": "内壁にも斜め継ぎ目を使用"
+    },
+    "seam_slope_min_length": {
+      "label": "スカーフの長さ",
+      "tooltip": "斜め継ぎ目の長さ。このパラメータをゼロに設定すると、斜め継ぎ目は実質的に無効になります。"
+    },
+    "seam_slope_start_height": {
+      "label": "スカーフ開始高さ",
+      "tooltip": "この値は、ミリメートル単位または現在の積層ピッチのパーセンテージとして指定できます。"
+    },
+    "seam_slope_steps": {
+      "label": "スカーフのステップ",
+      "tooltip": "各斜め継ぎ目の最小セグメント数"
+    },
+    "seam_slope_type": {
+      "label": "スカーフ継ぎ目タイプ",
+      "tooltip": "このフィラメントのスカーフ継ぎ目タイプを設定してください。この設定により、継ぎ目の目立ちを最小限に抑えることができます。",
+      "enum_labels": [
+        "無し",
+        "輪郭",
+        "輪郭と穴"
+      ]
+    },
+    "silent_mode": {
+      "label": "サイレントモード対応",
+      "tooltip": "サイレントモード有無"
+    },
+    "skeleton_infill_density": {
+      "label": "スケルトンインフィル密度",
+      "tooltip": "モデル表面から一定の深さを取り除いたあとの輪郭部分は「スケルトン」と呼ばれます。このパラメーターでは、そのスケルトン部分の密度を調整できます。同じスパースインフィル設定が適用されていても、スケルトン密度が異なる場合、スケルトン領域同士が重なって出力されます。\n初期設定では、インフィル密度と同じ値が使用されます。"
+    },
+    "skeleton_infill_line_width": {
+      "label": "スケルトンの線幅",
+      "tooltip": "選択したスケルトンパスの線幅を調整します。"
+    },
+    "skin_infill_density": {
+      "label": "スキンインフィル密度",
+      "tooltip": "モデルの外側表面のうち、一定の深さ範囲にある部分は「スキン」と呼ばれます。このパラメーターでは、そのスキン部分の密度を調整できます。スパース インフィル同じスパースインフィル設定が適用されていても、スキン密度が異なるだけでは領域が分割されることはありません。\n初期設定では、インフィル密度と同じ値が使用されます。"
+    },
+    "skin_infill_depth": {
+      "label": "スキンインフィル深さ",
+      "tooltip": "このパラメーターはスキンの深さを設定します。"
+    },
+    "skin_infill_line_width": {
+      "label": "スキン線幅",
+      "tooltip": "選択したスキンパスの線幅を調整します。"
+    },
+    "skirt_distance": {
+      "label": "スカート距離",
+      "tooltip": "スカートからブリムまたはオブジェクトまでの距離"
+    },
+    "skirt_height": {
+      "label": "スカートの高さ",
+      "tooltip": "スカートは何層ですか？ 通常は1層だけです。"
+    },
+    "skirt_loops": {
+      "label": "スカートのループ数",
+      "full_label": "スカートのループ数",
+      "tooltip": "スカートのループ数です、値が0の場合、スカートが無効になります。"
+    },
+    "skirt_per_object": {
+      "label": "オブジェクトごとにスカートを生成",
+      "tooltip": "シーケンシャル印刷モードでは、各オブジェクトの周囲に独立したスカートを生成します。無効にすると、すべてのオブジェクトの周囲に単一のスカートが描画されます。"
+    },
+    "slice_closing_radius": {
+      "label": "隙間充填半径",
+      "tooltip": "Cracks smaller than 2x gap closing radius are being filled during the triangle mesh slicing. The gap closing operation may reduce the final print resolution, therefore it is advisable to keep the value reasonably low."
+    },
+    "slicing_mode": {
+      "label": "スライシングモード",
+      "tooltip": "Use \"Even-odd\" for 3DLabPrint airplane models. Use \"Close holes\" to close all holes in the model.",
+      "enum_labels": [
+        "レギュラー",
+        "Even-odd",
+        "穴を閉じる"
+      ]
+    },
+    "slow_down_for_layer_cooling": {
+      "label": "冷却の為減速",
+      "tooltip": "このオプションを有効にすると、「最大ファンスピードのしきい値」に設定されたレイヤー時間のしきい値より短くならないように、印刷速度を低下させます。これにより、レイヤーの冷却時間が長くなり、細部の印刷品質が向上します。"
+    },
+    "slow_down_layer_time": {
+      "label": "積層時間",
+      "tooltip": "エクスポートされたGcode内の造形速度は、推定積層造形時間がこの値より短い場合、冷却を改善するために速度を低下させます。"
+    },
+    "slow_down_min_speed": {
+      "label": "最小造形速度",
+      "tooltip": "冷却のために速度を落とす場合の最低造形速度"
+    },
+    "slowdown_end_acc": {
+      "label": "終了高さでの加速度"
+    },
+    "slowdown_end_height": {
+      "label": "終了高さ",
+      "tooltip": "減速が終了する高さです。終了高さは開始高さより大きく設定してください。そうでないと減速が適用されません。"
+    },
+    "slowdown_end_speed": {
+      "label": "終了高さでの速度"
+    },
+    "slowdown_start_acc": {
+      "label": "開始高さでの加速度"
+    },
+    "slowdown_start_height": {
+      "label": "開始高さ",
+      "tooltip": "減速を開始する高さ"
+    },
+    "slowdown_start_speed": {
+      "label": "開始高さでの速度"
+    },
+    "small_perimeter_speed": {
+      "label": "小さな周囲",
+      "tooltip": "この設定は、半径が小さい外周しきい値以下（通常は穴）の外周速度に影響します。パーセンテージ（例：80%）で指定すると、上記の外壁速度設定に基づいて計算されます。0に設定すると自動になります。"
+    },
+    "small_perimeter_threshold": {
+      "label": "小さな外周のしきい値",
+      "tooltip": "小さい外周の長さのしきい値を設定します。デフォルトのしきい値は0mmです。"
+    },
+    "smooth_coefficient": {
+      "label": "平滑係数",
+      "tooltip": "数値が小さいほど、速度遷移パスは長くなります。0 は適用されないことを意味します。"
+    },
+    "smooth_speed_discontinuity_area": {
+      "label": "滑らかな速度不連続領域",
+      "tooltip": "不連続エリア間の速度遷移を追加"
+    },
+    "solid_infill_filament": {
+      "label": "ソリッドインフィル用フィラメント",
+      "tooltip": "ソリッドインフィルを造形するためのフィラメント"
+    },
+    "sparse_infill_acceleration": {
+      "label": "スパース インフィル",
+      "tooltip": "スパースインフィルの加速度です。値がパーセンテージ（例：100%）で指定された場合、デフォルトの加速度を基に計算されます。"
+    },
+    "sparse_infill_anchor": {
+      "label": "スパースインフィルアンカーの長さ",
+      "tooltip": "追加パーリメータの短いセグメントを用いて、スパースインフィルラインを内部パーリメータに接続します。パーセンテージ（例:15%）で指定した場合は、スパースインフィル線幅を基準に計算されます。スライサーは、近接する2本のインフィルラインを短いパーリメータセグメントに接続しようと試みますが、もし infill_anchor_max より短いパーリメータセグメントが見つからない場合、インフィルラインは片側のパーリメータにのみ接続され、その接続長はこのパラメータで制限され（ただし anchor_length_max を超えません）、このパラメータを0に設定すると、1本のインフィルラインに接続されるパーリメータのアンカリングが無効になります。"
+    },
+    "sparse_infill_anchor_max": {
+      "label": "スパースインフィルアンカーの最大長さ",
+      "tooltip": "追加パーリメータの短いセグメントを用いて、スパースインフィルラインを内部パーリメータに接続します。パーセンテージ（例:15%）で指定された場合は、スパースインフィル線幅を基準に計算されます。スライサーは、近接する2本のインフィルラインを短いパーリメータセグメントに接続しようと試みますが、このパラメータより短いパーリメータセグメントが見つからない場合、インフィルラインは片側のパーリメータにのみ接続され、その接続長はinfill_anchorで制限されますが、このパラメータを超えることはありません。このパラメータを0に設定すると、アンカリングが無効になります。"
+    },
+    "sparse_infill_density": {
+      "label": "充填密度",
+      "tooltip": "内部スパース インフィルの密度です。100%%の場合、全体がソリッドになります。"
+    },
+    "sparse_infill_filament": {
+      "label": "スパースインフィル用フィラメント",
+      "tooltip": "内部スパースインフィルの造形に使用するフィラメントです。"
+    },
+    "sparse_infill_lattice_angle_1": {
+      "label": "ラティス角度 1",
+      "tooltip": "Z方向における、最初の2Dラティス要素の角度です。0° は垂直を示します。"
+    },
+    "sparse_infill_lattice_angle_2": {
+      "label": "ラティス角度 2",
+      "tooltip": "Z方向における、2番目の2Dラティス要素の角度です。0° は垂直を示します。"
+    },
+    "sparse_infill_line_width": {
+      "label": "スパース インフィル",
+      "tooltip": "スパース インフィルの線幅"
+    },
+    "sparse_infill_pattern": {
+      "label": "充填パターン",
+      "tooltip": "内部スパースインフィルのラインパターン",
+      "enum_labels": [
+        "同心",
+        "直線",
+        "グリッド",
+        "直線",
+        "キュービック",
+        "三角形",
+        "六角形",
+        "ジャイロイド",
+        "ハニカム",
+        "アダプティブ キュービック",
+        "整列直線",
+        "3D ハニカム",
+        "ヒルベルト曲線",
+        "アルキメデス螺旋",
+        "オクタグラムスパイラル",
+        "キュービックサポート",
+        "ライトニング",
+        "クロスハッチ",
+        "ジグザグ",
+        "クロスザグ",
+        "ロックされたザグ",
+        "2Dラティス"
+      ]
+    },
+    "sparse_infill_speed": {
+      "label": "スパース インフィル",
+      "tooltip": "内部スパース インフィルの造形速度"
+    },
+    "spiral_mode": {
+      "label": "スパイラル",
+      "tooltip": "スパイラルモードでは、輪郭面を一筆書きで造形します。また、ソリッドモデルをソリッドな底層を持つ単層壁の造形に変えます。Z方向の移動に段差がないので、最終的に生成されるモデルには継ぎ目がありません。"
+    },
+    "spiral_mode_max_xy_smoothing": {
+      "label": "最大XYスムージング",
+      "tooltip": "スムーズなスパイラルを実現するために、XY平面上でポイントを移動できる最大距離を設定します。パーセンテージで指定した場合、ノズル直径を基準に計算されます。"
+    },
+    "spiral_mode_smooth": {
+      "label": "スムーススパイラル",
+      "tooltip": "スムーススパイラルは、XとYの動きも滑らかにし、垂直でない壁面のXY方向でも、継ぎ目がまったく見えなくなリます。"
+    },
+    "standby_temperature_delta": {
+      "label": "軟化温度"
+    },
+    "start_end_points": {
+      "label": "終始点",
+      "tooltip": "カッターエリアからゴミ箱までの始点と終点。"
+    },
+    "supertack_plate_temp": {
+      "label": "他の層",
+      "full_label": "ベッド温度",
+      "tooltip": "ベッドの温度です（1層目以外）。値が0の場合、フィラメントが常温プレートで使用できないという意味です。"
+    },
+    "supertack_plate_temp_initial_layer": {
+      "label": "1層目",
+      "full_label": "1層目ベッド温度",
+      "tooltip": "初層のベッド温度を設定します。値が 「0 」の場合、そのフィラメントは QIDI クールプレート SuperTack 上での印刷に対応していません。"
+    },
+    "support_air_filtration": {
+      "label": "空気清浄強化",
+      "tooltip": "Enable this if printer support air filtration enhancement."
+    },
+    "support_angle": {
+      "label": "パターン角度",
+      "tooltip": "この設定でサポートのパターンを回転させます。"
+    },
+    "support_base_pattern": {
+      "label": "基本パターン",
+      "tooltip": "サポートのサターン",
+      "enum_labels": [
+        "デフォルト",
+        "直線",
+        "直線グリッド",
+        "ハニカム",
+        "ライトニング",
+        "中空"
+      ]
+    },
+    "support_base_pattern_spacing": {
+      "label": "基本パターン間隔",
+      "tooltip": "サポートの線の間隔"
+    },
+    "support_bottom_interface_spacing": {
+      "label": "底部接触面間隔",
+      "tooltip": "底部接触面の造形時の線間距離です。0に設定すると、ソリッド接触面になります。"
+    },
+    "support_bottom_z_distance": {
+      "label": "底面とのZ間隔",
+      "tooltip": "サポート底面とオブジェクトのZ方向間隔"
+    },
+    "support_box_temp_control": {
+      "label": "サポート制御ボックス温度"
+    },
+    "support_chamber_temp_control": {
+      "label": "チャンバー温度の制御サポート",
+      "tooltip": "このオプションは、マシンがチャンバー温度の制御をサポートしている場合に有効になります。"
+    },
+    "support_critical_regions_only": {
+      "label": "必須領域のみ",
+      "tooltip": "造形しにくい部分だけサポートを生成します、例えば細長いしっぽ、ハリなど"
+    },
+    "support_expansion": {
+      "label": "通常サポート拡大",
+      "tooltip": "+/-でサポートの水平サイズを調整します"
+    },
+    "support_fast_purge_mode": {
+      "label": "高速パージモードに対応",
+      "tooltip": "このプリンターが、最適化された温度と倍率を使用する高速パージモードに対応しているかどうかを示します。"
+    },
+    "support_filament": {
+      "label": "サポート/ラフトベース",
+      "tooltip": "サポートベースおよびラフトの造形に使用するフィラメント。「デフォルト」を選択すると、サポート専用のフィラメントは使用せず、現在のフィラメントが使用されます。"
+    },
+    "support_interface_bottom_layers": {
+      "label": "底部接触面層数",
+      "tooltip": "底面インターフェースレイヤーの数"
+    },
+    "support_interface_filament": {
+      "label": "サポート/ラフトインターフェース",
+      "tooltip": "サポートインターフェースの造形に使用するフィラメント。「デフォルト」を選択すると、サポートインターフェース専用のフィラメントは使用せず、現在のフィラメントが使用されます。"
+    },
+    "support_interface_loop_pattern": {
+      "label": "インターフェースをループパターンにする",
+      "tooltip": "これにより、サポートの上部接触層がループで覆われます。デフォルトでは無効になっています。"
+    },
+    "support_interface_not_for_body": {
+      "label": "ベース用のインターフェイスフィラメントを回避",
+      "tooltip": "可能な場合、サポートベースの印刷にサポートインターフェイスフィラメントを使用しないようにします。"
+    },
+    "support_interface_pattern": {
+      "label": "接触面パターン",
+      "tooltip": "サポートインターフェースのラインパターン。サポートインターフェースのデフォルトパターンは直線的なインターレースパターンです。",
+      "enum_labels": [
+        "デフォルト",
+        "直線",
+        "同心",
+        "直線インターレース",
+        "グリッド"
+      ]
+    },
+    "support_interface_spacing": {
+      "label": "トップ接触面間隔",
+      "tooltip": "インターフェースラインの間隔です。0 にするとソリッドのインターフェースになります。また、サポートアイロニングを有効化するには 0 の設定が必要です。"
+    },
+    "support_interface_speed": {
+      "label": "サポート接触面",
+      "tooltip": "サポート接触面の造形速度"
+    },
+    "support_interface_top_layers": {
+      "label": "トップ接触面の層数",
+      "tooltip": "トップ接触面の層数"
+    },
+    "support_ironing_direction": {
+      "label": "サポートアイロニング方向",
+      "tooltip": "アイロン処理の角度：トップ面とアイロン処理の間の相対角度を制御します。"
+    },
+    "support_ironing_flow": {
+      "label": "サポートアイロニング流量",
+      "tooltip": "アイロニング時の押出量です。通常の積層ピッチのフローに対する相対値です。値が高すぎると、表面の過押出しが発生します。"
+    },
+    "support_ironing_inset": {
+      "label": "サポートアイロニングのインセット",
+      "tooltip": "アイロンラインの端から端までの距離。0は適用しません。"
+    },
+    "support_ironing_pattern": {
+      "label": "サポートアイロニングパターン",
+      "enum_labels": [
+        "同心",
+        "直線"
+      ]
+    },
+    "support_ironing_spacing": {
+      "label": "サポートアイロニングライン間隔",
+      "tooltip": "アイロン時の線間隔です。"
+    },
+    "support_ironing_speed": {
+      "label": "サポートアイロニング速度",
+      "tooltip": "アイロン時の造形速度です。"
+    },
+    "support_line_width": {
+      "label": "サポート",
+      "tooltip": "サポートの線幅"
+    },
+    "support_multi_bed_types": {
+      "label": "複数のベッドタイプをサポート"
+    },
+    "support_object_first_layer_gap": {
+      "label": "サポート／オブジェクト一層目のギャップ",
+      "tooltip": "1層目でのオブジェクトとサポートの間のXY方向の間隔"
+    },
+    "support_object_xy_distance": {
+      "label": "水平間隔",
+      "tooltip": "オブジェクトとサポートの間のXY方向の間隔"
+    },
+    "support_on_build_plate_only": {
+      "label": "ビルドプレートのみ",
+      "tooltip": "モデルの表面にはサポートを作成せず、ビルドプレートにのみ作成します。"
+    },
+    "support_remove_small_overhang": {
+      "label": "小さなオーバーハングを削除",
+      "tooltip": "サポート不要な小さなオーバーハングを削除します。"
+    },
+    "support_speed": {
+      "label": "サポート",
+      "tooltip": "サポートの造形速度"
+    },
+    "support_style": {
+      "label": "スタイル",
+      "tooltip": "サポートのスタイルと形状。通常のサポートでは、サポートを規則的なグリッドに投影することで、より安定したサポートを作成します（デフォルト）。一方、スナッグサポートタワーは材料を節約し、オブジェクトの傷を減らします。\nツリーサポートでは、スリムスタイルは枝をより積極的に統合し、材料を大幅に節約します。強いスタイルは、より大きくて強いサポート構造を作り、より多くの材料を使用します。ハイブリッドスタイルは、スリムツリーと通常のサポートを組み合わせ、広い平坦なオーバーハングの下に通常のノードを配置します。オーガニックスタイルは、より有機的な形状のツリー構造を作成し、インターフェースが少なくなり、取り外しが容易になります。デフォルトのスタイルは、ほとんどのケースでオーガニックツリーであり、アダプティブ積層ピッチや溶解性インターフェースが有効になっている場合はハイブリッドツリーになります。",
+      "enum_labels": [
+        "デフォルト",
+        "グリッド",
+        "Snug",
+        "ツリースリム",
+        "ツリーストロング",
+        "ツリーハイブリッド",
+        "ツリーオーガニック"
+      ]
+    },
+    "support_threshold_angle": {
+      "label": "閾値角度",
+      "tooltip": "傾斜角度がしきい値を下回るオーバーハングに対してサポートが生成されます。"
+    },
+    "support_top_z_distance": {
+      "label": "トップ面とのZ間隔",
+      "tooltip": "サポート接触面とオブジェクトのZ方向の間隔"
+    },
+    "support_type": {
+      "label": "タイプ",
+      "tooltip": "通常（自動）およびツリー（自動）は、サポートを自動的に生成するために使用されます。通常（手動）またはツリー（手動）が選択された場合、サポート強制オブジェクトのみが生成されます。",
+      "enum_labels": [
+        "通常 (自動)",
+        "ツリー (自動)",
+        "通常 (手動)",
+        "ツリー (手動)"
+      ]
+    },
+    "symmetric_infill_y_axis": {
+      "label": "Y軸対称のインフィル",
+      "tooltip": "モデルにY軸を中心に対称な2つのパーツがあり、それらのパーツに対して対称的なテクスチャを適用したい場合は、1つのパーツでこのオプションをクリックしてください。"
+    },
+    "temperature_vitrification": {
+      "label": "軟化温度",
+      "tooltip": "この温度で材料は柔らかくなるため、ベッド温度がこれ以上の場合、詰まりを避けるために前面ドアを開ける、または上部ガラスを取り外すことを強くお勧めします。警告：ポーラー冷却器有効時、PLAチャンバー温度を45℃以下に保ち、印刷品質を確保しフィラメントの問題を防止してください。"
+    },
+    "template_custom_gcode": {
+      "label": "カスタム G-code",
+      "tooltip": "このG-codeがカスタム用です。"
+    },
+    "textured_plate_temp": {
+      "label": "他の層",
+      "full_label": "ベッド温度",
+      "tooltip": "初層以外のレイヤーのベッド温度を設定します。値が「 0 」の場合、そのフィラメントはテクスチャ PEI プレート上での印刷に対応していません。"
+    },
+    "textured_plate_temp_initial_layer": {
+      "label": "1層目",
+      "full_label": "1層目ベッド温度",
+      "tooltip": "初層のベッド温度を設定します。値が 「0 」の場合、そのフィラメントはテクスチャ PEI プレート上での印刷に対応していません。"
+    },
+    "thick_bridges": {
+      "label": "厚いブリッジ",
+      "tooltip": "これを有効にすると、ブリッジはより信頼性が高く、長い距離をブリッジできますが、仕上がりが劣る場合があります。無効にすると、ブリッジは見た目が良くなりますが、短い距離のブリッジにしか信頼性がありません。"
+    },
+    "thumbnail_size": {
+      "label": "Gコードサムネイル",
+      "tooltip": ".gcode および .sl1 / .sl1s ファイルに保存される画像サイズは、以下の形式で保存されます: \"XxY, XxY, ...\""
+    },
+    "thumbnails_formats": {
+      "label": "G-code サムネイルの形式",
+      "tooltip": "G-code サムネイルのフォーマット: 最高品質のための PNG、最小サイズのための JPG"
+    },
+    "time_lapse_gcode": {
+      "label": "タイムラプスG-code"
+    },
+    "timelapse_type": {
+      "label": "タイムラプス",
+      "tooltip": "スムーズモードまたは従来のモードが選択されると、各印刷に対してタイムラプス動画が生成されます。各レイヤーの印刷後、チャンバーカメラでスナップショットが撮影され、すべてのスナップショットが印刷完了後にタイムラプス動画として組み合わされます。スムーズモードが選択されている場合、各レイヤー印刷後にツールヘッドが余剰チュートに移動し、その後スナップショットを撮影します。スナップショットを撮る過程でノズルから溶けたフィラメントが漏れる可能性があるため、スムーズモードではノズルの拭き取り用にプライムタワーが必要です。",
+      "enum_labels": [
+        "通常",
+        "滑らか目"
+      ]
+    },
+    "top_area_threshold": {
+      "label": "トップエリアのしきい値",
+      "tooltip": "トップエリアの最小幅（外周線幅のパーセンテージ）"
+    },
+    "top_color_penetration_layers": {
+      "label": "トップ塗装の浸透層数",
+      "tooltip": "これは、トップ面の塗り処理における浸透層数です。"
+    },
+    "top_one_wall_type": {
+      "label": "トップ面に1層",
+      "tooltip": "平坦なトップ面に対して、ウォールを1本のみにし、トップインフィルパターンのスペースを確保します。最上面のみ、またはすべてのトップ面に適用できます。",
+      "enum_labels": [
+        "適用されていません",
+        "トップ面",
+        "最上面"
+      ]
+    },
+    "top_shell_layers": {
+      "label": "トップ面層数",
+      "full_label": "トップソリッド層",
+      "tooltip": "これはトップシェルのソリッド層数で、トップ面層も含まれます。この値で計算された厚さがトップシェルの厚さより薄い場合、トップシェル層が増加して厚みに合わせます。"
+    },
+    "top_shell_thickness": {
+      "label": "トップ面厚さ",
+      "full_label": "トップ面厚さ",
+      "tooltip": "スライシング時に、トップシェル層数によって計算された厚さがこの値より薄い場合、トップ面層数が増加します。これにより、積層ピッチが小さい場合にシェルが薄すぎるのを防ぐことができます。0に設定すると、この設定は無効になり、トップシェルの厚さは単にトップシェル層数で決まります。"
+    },
+    "top_solid_infill_flow_ratio": {
+      "label": "トップ面の流量比率",
+      "tooltip": "この係数は、トップソリッドインフィルの材料量に影響します。表面を滑らかにするために、わずかに減らすことができます。"
+    },
+    "top_surface_acceleration": {
+      "label": "トップ面",
+      "tooltip": "トップ面のインフィル加速度です。遅くすると表面の仕上がりが向上させることができます"
+    },
+    "top_surface_density": {
+      "label": "トップ表面密度",
+      "tooltip": "トップ表面のインフィル密度です。100% ではトップ層が完全にソリッドになり、値を下げるとテクスチャ状の表面になります。0% の場合、トップ層には外周のみが作成されます。この設定は見た目や機能上の目的で使用され、押出過多などの問題を解決するためのものではありません。"
+    },
+    "top_surface_jerk": {
+      "label": "トップ面",
+      "tooltip": "トップ面のジャーク"
+    },
+    "top_surface_line_width": {
+      "label": "トップ面",
+      "tooltip": "トップ面の線幅"
+    },
+    "top_surface_pattern": {
+      "label": "トップ面パターン",
+      "tooltip": "トップ面のインフィルのパターン",
+      "enum_labels": [
+        "同心",
+        "直線",
+        "単調",
+        "単調線",
+        "整列直線",
+        "ヒルベルト曲線",
+        "アルキメデス螺旋",
+        "オクタグラムスパイラル"
+      ]
+    },
+    "top_surface_speed": {
+      "label": "トップ面",
+      "tooltip": "トップ面のインフィルの造形速度"
+    },
+    "top_z_overrides_xy_distance": {
+      "label": "Z が X/Y を上書きする",
+      "tooltip": "Z方向距離がサポート/モデル間のXY距離を上書きする場合、オーバーハングの下にサポートが確実に生成されるように優先され、モデルとの間にZ方向距離と同じ間隔のギャップが作られます。逆に、Z距離が上書きしない場合は、常にXY距離がギャップとして使用されます。HybridTreeを使用する場合のみ有効にすることを推奨します。"
+    },
+    "travel_acceleration": {
+      "label": "移動",
+      "tooltip": "1層目を除く移動動作の加速度"
+    },
+    "travel_jerk": {
+      "label": "移動",
+      "tooltip": "移動のジャーク"
+    },
+    "travel_short_distance_acceleration": {
+      "label": "短距離移動",
+      "tooltip": "外周付近での短距離移動に使用される移動加速度です。短距離移動とは、「リトラクション最小移動距離」より短い移動を指します。\n\n値を低く設定（例：250～500 mm/s²）すると、鋭い角で発生しやすいリンギング（振動）アーティファクトを抑えつつ、造形時間への影響を最小限に抑えられます。\n\n0 に設定すると無効になり、通常の移動加速度が使用されます。"
+    },
+    "travel_speed": {
+      "label": "移動",
+      "tooltip": "押出しなしの速い移動速度"
+    },
+    "tree_support_branch_angle": {
+      "label": "分岐角度",
+      "tooltip": "この設定は、ツリーサポートの枝が支えられる最大オーバーハング角度を決定します。角度を大きくすると、枝はより水平に印刷され、より遠くまで届くようになります。"
+    },
+    "tree_support_branch_diameter": {
+      "label": "枝径",
+      "tooltip": "サポートノードの初期直径です。"
+    },
+    "tree_support_branch_diameter_angle": {
+      "label": "枝径角度",
+      "tooltip": "枝の直径が下部に向かって徐々に太くなる角度です。角度を0にすると、枝の太さが全体に均一になります。少し角度をつけることで、ツリーサポートの安定性が向上します。"
+    },
+    "tree_support_branch_distance": {
+      "label": "枝角度",
+      "tooltip": "サポートタイプがツリーの時、隣接するノードの距離です。"
+    },
+    "tree_support_wall_count": {
+      "label": "サポートウォールループ",
+      "tooltip": "この設定では、サポートウォールの数を[-1～2]の範囲で指定します。\n-1は自動設定、0はサポートが十分に厚ければインフィルのみのモードを許可することを意味します。"
+    },
+    "upward_compatible_machine": {
+      "label": "互換性のあるデバイス"
+    },
+    "use_firmware_retraction": {
+      "label": "ファームウェアリトラクションを使用",
+      "tooltip": "引き込み動作を G10 および G11 の G-code に変換"
+    },
+    "use_relative_e_distances": {
+      "label": "相対E距離を使用",
+      "tooltip": "ファームウェアが相対的なE値を必要とする場合は、このオプションをチェックしてください。そうでなければ、チェックを外してください。QIDIStudioプリンタでは相対E距離を使用する必要があります。"
+    },
+    "vertical_shell_speed": {
+      "label": "垂直シェル速度",
+      "tooltip": "オーバーハング領域を持つ垂直シェルの速度です。パーセンテージ（例：80%）で表現された場合、上記の内部ソリッドインフィル速度を基に計算されます。"
+    },
+    "volumetric_speed_coefficients": {
+      "label": "最大体積速度の多項式係数"
+    },
+    "wall_distribution_count": {
+      "label": "壁面分布カウント",
+      "tooltip": "壁の層数"
+    },
+    "wall_filament": {
+      "label": "壁用フィラメント",
+      "tooltip": "壁を造形するためのフィラメント"
+    },
+    "wall_generator": {
+      "label": "壁面生成器",
+      "tooltip": "クラシックウォールジェネレーターは、一定の押出幅でウォールを生成し、非常に薄い部分ではギャップフィルを適用します。アラクネエンジンは、押出幅が可変のウォールを生成します。",
+      "enum_labels": [
+        "クラシック",
+        "Arachne"
+      ]
+    },
+    "wall_loops": {
+      "label": "壁面層数",
+      "tooltip": "各レイヤーの壁面の数"
+    },
+    "wall_sequence": {
+      "label": "壁面の順序",
+      "tooltip": "内壁と外壁の印刷順序。 ",
+      "enum_labels": [
+        "内 / 外",
+        "外側/内側",
+        "内壁 / 外壁 / 内壁"
+      ]
+    },
+    "wall_transition_angle": {
+      "label": "角度閾値",
+      "tooltip": "偶数と奇数のウォール間で遷移を作成するタイミングを設定します。この設定を超える角度を持つ楔形の場合、遷移は作成されず、残りのスペースを埋めるために中央にウォールが印刷されません。この設定を減らすと、中央ウォールの数と長さが減少しますが、ギャップが残ったり、過剰押出が発生する可能性があります。"
+    },
+    "wall_transition_filter_deviation": {
+      "label": "フィルタマージン",
+      "tooltip": "1本多いウォールと1本少ないウォールの間を行き来しないようにします。このマージンは、次の押出幅の範囲を [最小ウォール幅 - マージン, 2 * 最小ウォール幅 + マージン] に拡張します。このマージンを増やすことで、遷移回数が減少し、押出の開始/停止回数や移動時間が短縮されます。ただし、押出幅の変動が大きくなると、過剰押出や不足押出の問題が発生する可能性があります。この値はノズル直径に対するパーセンテージで表現されます。"
+    },
+    "wall_transition_length": {
+      "label": "壁面遷移長さ",
+      "tooltip": "パーツが薄くなるにつれて、異なる壁の数に遷移する際、壁のセグメントを分割または結合するために一定のスペースが割り当てられます。これはノズル径に対する割合で表されます。"
+    },
+    "wipe": {
+      "label": "リトラクション時に拭き上げ",
+      "tooltip": "リトラクション時にノズルを最後の押出経路に沿って移動させ、ノズルに付着した余分な材料を除去します。これにより、移動後に新しいパーツを印刷する際のブロブを最小限に抑えます。"
+    },
+    "wipe_distance": {
+      "label": "拭き上げ距離",
+      "tooltip": "リトラクション時、ノズルが最後のパスに沿って移動する距離を指定します。"
+    },
+    "wipe_speed": {
+      "label": "拭き上げ速度",
+      "tooltip": "拭き上げ速度は、この設定で指定された速度設定によって決まります。値がパーセンテージ（例：80%）で指定されている場合、上記の移動速度設定に基づいて計算されます。デフォルト値は80%です。"
+    },
+    "wrapping_detection_gcode": {
+      "label": "クラミング検出G-code"
+    },
+    "wrapping_detection_layers": {
+      "label": "クラミング検出レイヤー",
+      "tooltip": "クラミング検出レイヤー"
+    },
+    "wrapping_exclude_area": {
+      "label": "クラッピング用プロービング除外エリア",
+      "tooltip": "クラッピング用プロービング除外エリア"
+    },
+    "xy_contour_compensation": {
+      "label": "輪郭補正 X-Y",
+      "tooltip": "オブジェクトの輪郭は、設定値に従ってXY平面上で拡大または縮小されます。正の値なら輪郭が大きく、負の値なら小さくなります。この機能は、組み立て時のサイズの微調整に使用されます。"
+    },
+    "xy_hole_compensation": {
+      "label": "ホール補正 X-Y",
+      "tooltip": "オブジェクトの穴は、設定された値に基づいてXY平面で拡大または縮小されます。正の値は穴を大きくし、負の値は穴を小さくします。この機能は、オブジェクトに組み立ての問題がある場合にサイズを微調整するために使用されます。"
+    },
+    "z_direction_outwall_speed_continuous": {
+      "label": "Z に沿った壁面速度の平滑化(実験的)",
+      "tooltip": "Z方向の外壁速度をスムーズにして表面品質を向上させます。造形時間は長くなります。この機能はスパイラルベースモードでは無効です。"
+    },
+    "z_hop": {
+      "label": "リトラクト時のZホップ",
+      "tooltip": "引き込みが発生するたびに、ノズルをわずかに持ち上げて、ノズルと印刷物の間にクリアランスを作ります。これにより、移動時にノズルが印刷物に当たるのを防ぎます。Z軸をスパイラル状にリフトすることで、糸引きを防ぐことができます。"
+    },
+    "z_hop_types": {
+      "label": "Z方向調整タイプ",
+      "enum_labels": [
+        "自動",
+        "普通",
+        "スロープ",
+        "スパイラル"
+      ]
+    }
+  },
+  "ui": {
+    "Acceleration": "加速度",
+    "Acceleration limitation": "加速制限",
+    "Accessory": "アクセサリー",
+    "Advanced": "高度な設定",
+    "Auxiliary part cooling fan": "パーツ補助冷却ファン",
+    "Basic information": "基本情報",
+    "Bed adhension": "ベッド接着",
+    "Change filament G-code": "フィラメント変更G-code",
+    "Clumping Detection G-code": "クラミング検出用Gコード",
+    "Cooling": "冷却",
+    "Exhaust fan": "排気ファン",
+    "Extruder": "押出機",
+    "Extruder Clearance": "押出機クリアランス",
+    "Filament": "フィラメント",
+    "Filament end G-code": "フィラメント終了G-code",
+    "Filament scarf seam settings": "フィラメント斜め継ぎ目設定",
+    "Filament start G-code": "フィラメント開始G-code",
+    "Flush options": "フラッシュオプション",
+    "G-code output": "G-code出力",
+    "Initial layer speed": "1層目の速度",
+    "Ironing": "アイロン",
+    "Jerk limitation": "振動特性",
+    "Jerk(XY)": "ジャーク (XY)",
+    "Layer change G-code": "積層変更時のG-code",
+    "Layer height": "積層ピッチ",
+    "Layer height limits": "積層ピッチの制限",
+    "Line width": "線幅",
+    "Machine end G-code": "プリンター終了G-code",
+    "Machine gcode": "マシンG-code",
+    "Machine start G-code": "プリンター開始G-code",
+    "Motion ability": "移動能力",
+    "Multi Filament": "マルチフィラメント",
+    "Notes": "メモ",
+    "Other layers speed": "他の層の速度",
+    "Others": "その他",
+    "Part cooling fan": "パーツ冷却ファン",
+    "Pause G-code": "G-codeを一時停止",
+    "Position": "位置",
+    "Post-processing scripts": "後処理スクリプト",
+    "Precision": "精度",
+    "Prime tower": "プライムタワー",
+    "Print temperature": "造形温度",
+    "Printable space": "造形可能領域",
+    "Printing by object G-code": "オブジェクトG-code順で印刷",
+    "Quality": "品質",
+    "Raft": "ラフト",
+    "Resonance avoidance": "共振回避",
+    "Retraction": "リトラクション",
+    "Retraction when switching material": "材料切り替え時の引き込み",
+    "Seam": "継ぎ目",
+    "Setting Overrides": "上書き設定",
+    "Sparse infill": "スパース インフィル",
+    "Special mode": "特別モード",
+    "Speed": "速度",
+    "Speed limitation": "速度制限",
+    "Strength": "強度",
+    "Support": "サポート",
+    "Support filament": "サポート用フィラメント",
+    "Support ironing": "サポートアイロニング",
+    "Template Custom G-code": "カスタムG-code雛形",
+    "Time lapse G-code": "タイムラプスG-code",
+    "Top/bottom shells": "トップ面/底面",
+    "Travel speed": "移動速度",
+    "Tree Support": "ツリーサポート",
+    "Volumetric speed limitation": "体積速度制限",
+    "Wall generator": "壁面生成器",
+    "Walls": "壁面"
+  }
+}
